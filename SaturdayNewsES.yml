@@ -1,102 +1,134 @@
-date: 2026-11-21
+date: 2026-11-28
 day: Saturday
 news:
-- title: Macron advierte que Rusia está escalando imprudentemente su agresión en Europa.
-  source: Proto Thema
-  url: https://en.protothema.gr/2026/11/21/macron-russia-is-escalating-its-aggression-in-europe-and-playing-a-reckless-game/
+- title: Zelenski insta a EE. UU. a presionar a Rusia y cuestiona que Trump llame amigo a Putin
+  source: The Hindu
+  url: https://www.thehindu.com/news/international/zelenskyy-urges-us-to-pressure-russia-and-questions-trump-referring-putin-as-friend/article71753434.ece
   good: false
   trending: false
-  why: La seguridad europea y la estabilidad regional afectan directamente a la seguridad diaria de los ciudadanos.
+  why: Las decisiones de política de EE. UU. afectan directamente a la defensa de Ucrania y a los costos actuales de la guerra.
   cat: CONFLICT
   visual:
     type: map
-    country: France
-    place: París
-    lat: 48.8566
-    lon: 2.3522
-    span: 25
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Karlsruhe_Palace_Flag_of_Europe_2025-05-09_01.jpg/1280px-Karlsruhe_Palace_Flag_of_Europe_2025-05-09_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Entbert · CC BY 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Karlsruhe_Palace_Flag_of_Europe_2025-05-09_01.jpg
-    query: European Union flag
-- title: La OTAN condena los misiles rusos que impactaron en Polonia durante unas maniobras militares cercanas.
-  source: WTOP
-  url: https://wtop.com/world/2026/11/russian-attacks-on-kyiv-kill-3-cripple-bridges-and-cut-power/
-  good: false
-  trending: false
-  why: Los incidentes de seguridad fronteriza amenazan la paz regional y la seguridad de los ciudadanos.
-  cat: CONFLICT
-  visual:
-    type: map
-    country: Poland
-    place: Polonia
-    lat: 51.9194
-    lon: 19.1451
-    span: 25
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Disused_military_installation_connected_with_radar_-_geograph.org.uk_-_6001748.jpg/1280px-Disused_military_installation_connected_with_radar_-_geograph.org.uk_-_6001748.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Adrian S Pye · CC BY-SA 2.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Disused_military_installation_connected_with_radar_-_geograph.org.uk_-_6001748.jpg
-    query: military radar installation
-- title: Un tribunal holandés prohíbe un todoterreno chino en Europa por parecerse demasiado a un Land Rover.
-  source: MarketScreener
-  url: https://www.marketscreener.com/news/dutch-court-bars-chinese-suv-in-europe-over-resemblance-to-land-rover-defender-ce785ed3dc8af32d
+    country: United States of America
+    place: Washington
+    lat: 38.8951
+    lon: -77.0364
+    span: 12
+- title: El préstamo a Ucrania se retrasa tras encallarse las negociaciones del presupuesto de la UE y los líderes se reunirán en tres semanas
+  source: Daily Excelsior
+  url: https://www.dailyexcelsior.com/ukraine-loan-in-limbo-after-eu-budget-talks-stall-leaders-will-try-again-in-3-weeks/
   good: false
   trending: false
   why: ''
-  cat: BUSINESS
-  visual:
-    type: map
-    country: Netherlands
-    place: Países Bajos
-    lat: 52.1326
-    lon: 5.2913
-    span: 25
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Tehran_hosts_the_first_fleet_of_all-electric_SUV_taxis_34_%282025_-_Tehran_Picture_Agency%29.jpg/1280px-Tehran_hosts_the_first_fleet_of_all-electric_SUV_taxis_34_%282025_-_Tehran_Picture_Agency%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Sobhan Farajvan · CC BY 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Tehran_hosts_the_first_fleet_of_all-electric_SUV_taxis_34_(2025_-_Tehran_Picture_Agency).jpg
-    query: modern electric SUV
-- title: La UE quiere multiplicar por cinco su fondo para la industria espacial para impulsar la competencia.
-  source: EUROPE SAYS
-  url: https://www.europesays.com/3384717/
-  good: false
-  trending: false
-  why: ''
-  cat: TECH
+  cat: ECONOMY
   visual:
     type: map
     country: Belgium
     place: Bruselas
     lat: 50.8503
     lon: 4.3517
-    span: 25
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/North_America_from_low_orbiting_satellite_Suomi_NPP.jpg/1280px-North_America_from_low_orbiting_satellite_Suomi_NPP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: NASA/NOAA/GSFC/Suomi NPP/VIIRS/Norman Kuring · Public domain · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:North_America_from_low_orbiting_satellite_Suomi_NPP.jpg
-    query: satellite in orbit
+    span: 12
   chart_check:
-    result: 'not used: 25 isn''t in the article'
-- title: Cinco naciones europeas planean enviar a Ruanda a los solicitantes de asilo rechazados.
-  source: Los Angeles Times
-  url: https://www.latimes.com/world-nation/story/2026-11-16/5-european-countries-aim-to-send-rejected-asylum-seekers-to-center-in-rwanda
+    result: 'not used: a size comparison needs 2–4 amounts'
+- title: La vivienda, la migración y Gaza marcan las elecciones de alto riesgo de este domingo en España
+  source: EUobserver
+  url: https://euobserver.com/252246/from-housing-to-migration-gaza-renewables-and-the-far-right-the-bigger-picture-behind-spains-sunday-election/
   good: false
   trending: false
   why: ''
   cat: POLITICS
   visual:
-    type: map
-    country: Rwanda
-    place: Ruanda
-    lat: -1.9403
-    lon: 29.8739
-    span: 25
-  photo:
-    url: https://live.staticflickr.com/5213/5453987637_ac1b11cc1b_b.jpg
-    credit: Diana Parkhouse · CC BY 2.0 · Flickr
-    page: https://www.flickr.com/photos/48600099935@N01/5453987637
-    query: passport and documents
+    type: chart
+    chart: bars
+    unit: '%'
+    prefix: ''
+    decimals: 1
+    source: News report
+    hedge: false
+    title_en: Spain election polls (23 November)
+    labels_en:
+    - People's Party (PP)
+    - Far-right Vox
+    - Socialist Party (PSOE)
+    - Frente Amplio + Podemos
+    values:
+    - 31.4
+    - 17.9
+    - 29.1
+    - 6.8
+    title_es: Encuestas electorales en España (23 de noviembre)
+    labels_es:
+    - Partido Popular (PP)
+    - Vox (ultraderecha)
+    - Partido Socialista (PSOE)
+    - Frente Amplio + Podemos
+    fallback:
+      type: map
+      country: Spain
+      place: España
+      lat: 40.4637
+      lon: -3.7492
+      span: 25
   chart_check:
-    result: 'not used: a map needs 3+ places (got 0)'
+    result: ok
+    template: bars
+- title: Europa impulsa tecnología cloud independiente, pero los gigantes tecnológicos de EE. UU. siguen dominando
+  source: The Economic Times
+  url: https://economictimes.indiatimes.com/tech/artificial-intelligence/europes-cloud-sovereignty-push-gains-ground-but-us-hyperscalers-remain-dominant/articleshow/136098755.cms
+  good: false
+  trending: false
+  why: ''
+  cat: TECH
+  visual:
+    type: chart
+    chart: slope
+    unit: '%'
+    prefix: ''
+    decimals: 0
+    source: News report
+    hedge: false
+    title_en: EU cloud provider market share
+    periods:
+    - '2017'
+    - '2022'
+    series:
+    - label_en: EU cloud providers
+      from: 29
+      to: 15
+      label_es: Proveedores de nube de la UE
+    - label_en: AWS, Azure, Google
+      from: null
+      to: 70
+      label_es: AWS, Azure, Google
+    highlight: 0
+    title_es: Cuota de mercado de proveedores de nube en la UE
+    fallback:
+      type: map
+      country: Belgium
+      place: Bruselas
+      lat: 50.8503
+      lon: 4.3517
+      span: 25
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Rear_of_rack_at_NERSC_data_center_-_closeup.jpg/1280px-Rear_of_rack_at_NERSC_data_center_-_closeup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Derrick Coetzee from Berkeley, CA, USA · CC0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Rear_of_rack_at_NERSC_data_center_-_closeup.jpg
+    query: server rack data center
+  chart_check:
+    result: ok
+    template: slope
+- title: La ONU y Senegal instan a una acción regional para desmantelar las redes de tráfico de migrantes
+  source: Africanews
+  url: https://www.africanews.com/2026/11/20/un-senegal-urge-regional-action-to-stop-migrant-traffickers/
+  good: false
+  trending: false
+  why: ''
+  cat: SOCIETY
+  visual:
+    type: map
+    country: Senegal
+    place: Dakar
+    lat: 14.7167
+    lon: -17.4677
+    span: 12
