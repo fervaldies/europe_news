@@ -1,111 +1,100 @@
-date: 2026-11-22
+date: 2026-11-29
 day: Sunday
 news:
-- title: Ketegangan Meningkat Setelah Helikopter Diduga Milik Rusia Masuk Ruang Udara Finlandia
-  source: Times Now
-  url: https://www.timesnownews.com/world/europe/russia-ukraine-war-nato-tensions-helicopter-airspace-breach-finland-article-156548333
+- title: Spanyol Gelar Pemilu Saat Kelompok Sayap Kanan Mendekati Kekuasaan
+  source: CNA
+  url: https://www.channelnewsasia.com/world/spain-election-far-right-pedro-sanchez-6590151
   good: false
   trending: false
-  why: Pelanggaran perbatasan mengancam keamanan regional dan meningkatkan risiko eskalasi langsung.
-  cat: CONFLICT
+  why: Pemilihan tersebut dapat mengubah kebijakan nasional negara secara signifikan.
+  cat: POLITICS
   visual:
     type: map
-    country: Finland
-    place: Finlandia
-    lat: 61.9241
-    lon: 25.7482
+    country: Spain
+    place: Spanyol
+    lat: 40.4637
+    lon: -3.7492
     span: 25
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Airbus_Helicopters_EC725_Super_Cougar_in_Brazilian_flight_in_recife_bay.jpg/1280px-Airbus_Helicopters_EC725_Super_Cougar_in_Brazilian_flight_in_recife_bay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Wilfredor · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Airbus_Helicopters_EC725_Super_Cougar_in_Brazilian_flight_in_recife_bay.jpg
-    query: military helicopter flight
-- title: Pierrakakis Dorong Rencana 6G Sebesar 15 Miliar Euro untuk Dongkrak Investasi Telekomunikasi Eropa
-  source: Pagenews.gr
-  url: https://www.pagenews.gr/2026/11/22/english-edition/pierrakakis-puts-e15bn-6g-plan-on-eu-agenda-spectrum-revenues-and-europes-investment-needs/
-  good: false
-  trending: false
-  why: Pendanaan telekomunikasi tingkat lanjut membentuk infrastruktur digital masa depan dan biaya konektivitas seluler sehari-hari.
-  cat: TECH
-  visual:
-    type: icon
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/A_BSNL_4G_Telecom_Tower_In_Todabhim.jpg/1280px-A_BSNL_4G_Telecom_Tower_In_Todabhim.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Rahulsince93 · CC BY 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:A_BSNL_4G_Telecom_Tower_In_Todabhim.jpg
-    query: telecom network tower
-  chart_check:
-    result: 'not used: a range chart needs 2–8 rows; 0 isn''t in the article'
-- title: Ribuan Orang Protes di Seluruh Eropa karena Lonjakan Biaya Hidup dan Perumahan
-  source: EUROPE SAYS
-  url: https://www.europesays.com/3391457/
-  good: false
-  trending: false
-  why: Protes biaya hidup yang meluas secara langsung mencerminkan tekanan finansial yang dihadapi rumah tangga di seluruh Eropa.
-  cat: ECONOMY
-  visual:
-    type: chart
-    chart: bars
-    unit: ''
-    prefix: ''
-    decimals: 0
-    source: Ministry of Interior
-    hedge: false
-    title_en: Protest turnouts in France
-    labels_en:
-    - Nationwide (Ministry of Interior)
-    - Paris
-    - Nationwide (Organisers)
-    values:
-    - 82500
-    - 21500
-    - 150000
-    title_id: Jumlah peserta protes di Prancis
-    labels_id:
-    - Nasional (Kementerian Dalam Negeri)
-    - Paris
-    - Nasional (Penyelenggara)
-    fallback:
-      type: icon
-  chart_check:
-    result: ok
-    template: bars
-- title: COP31 Mandek Saat EU Menuntut Kesepakatan Kuat di Tengah Perpecahan Mendalam soal Bahan Bakar Fosil dan Pendanaan Iklim
-  source: Pagenews.gr
-  url: https://www.pagenews.gr/2026/11/21/english-edition/cop31-faces-breakdown-eu-demands-good-deal-or-no-deal-as-fossil-fuels-and-120bn-divide-talks/
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Voting_box_for_Senate_elections_in_Madrid.jpg/1280px-Voting_box_for_Senate_elections_in_Madrid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: LauraHale · CC BY-SA 3.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Voting_box_for_Senate_elections_in_Madrid.jpg
+    query: Madrid ballot box
+- title: Serangan Siber Hantam Layanan Daring Departemen Kesejahteraan Inggris
+  source: Business Standard
+  url: https://www.business-standard.com/world-news/cyberattack-hits-uk-pensions-and-welfare-department-s-online-services-126112801004_1.html
   good: false
   trending: false
   why: ''
-  cat: CLIMATE
+  cat: TECH
   visual:
-    type: icon
+    type: map
+    country: United Kingdom
+    place: London
+    lat: 51.5074
+    lon: -0.1278
+    span: 12
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Trans_day_of_Visibility_2024._Activists_hold_banner_saying_%22Sex_Change_not_Climate_Change%22.jpg/1280px-Trans_day_of_Visibility_2024._Activists_hold_banner_saying_%22Sex_Change_not_Climate_Change%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Lua Eva Blue · CC BY 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Trans_day_of_Visibility_2024._Activists_hold_banner_saying_%22Sex_Change_not_Climate_Change%22.jpg
-    query: climate protest banner
-- title: EU dan Indonesia Teken Perjanjian Perdagangan Bebas Utama Setelah 10 Tahun Perundingan
-  source: The News International
-  url: https://www.thenews.com.pk/latest/1424540-eu-and-indonesia-sign-landmark-free-trade-deal-after-10-year-talks
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Abigor · CC BY-SA 3.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg
+    query: computer server rack
+- title: Yunani Rogoh $174 Juta untuk Bisnis Kecil Demi Genjot AI
+  source: iefimerida
+  url: https://www.iefimerida.gr/english/greece-eu-laggard-ai-bets-174-million-small-businesses
   good: false
   trending: false
   why: ''
   cat: BUSINESS
   visual:
     type: map
-    country: Indonesia
-    place: Jakarta
-    lat: -6.2088
-    lon: 106.8456
-    span: 25
-    country2: Belgium
-    place2: Brussels
-    lat2: 50.8503
-    lon2: 4.3517
+    country: Greece
+    place: Athena
+    lat: 37.9838
+    lon: 23.7275
+    span: 12
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Cargo_ship_PONTIAC%2C_ENI_02320416%2C_MMSI_244660959._15-07-2024._%28actm.%29.jpg/1280px-Cargo_ship_PONTIAC%2C_ENI_02320416%2C_MMSI_244660959._15-07-2024._%28actm.%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Agnes Monkelbaan · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Cargo_ship_PONTIAC,_ENI_02320416,_MMSI_244660959._15-07-2024._(actm.).jpg
-    query: cargo ship port
+    url: https://upload.wikimedia.org/wikipedia/commons/2/29/Modern_Office_Building_in_Brussels.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit: Ahmed Abouaiana · CC BY 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Modern_Office_Building_in_Brussels.jpg
+    query: modern office building
   chart_check:
-    result: 'not used: the shares add up to 188.9%, not 100%'
+    result: 'not used: 20 isn''t in the article; 80 isn''t in the article'
+- title: Pria di Wina Unjuk Rasa Hentikan Kekerasan Terhadap Perempuan
+  source: Al Jazeera
+  url: https://www.aljazeera.com/news/2026/11/29/men-in-vienna-rally-against-violence-towards-women
+  good: false
+  trending: false
+  why: ''
+  cat: SOCIETY
+  visual:
+    type: map
+    country: Austria
+    place: Wina
+    lat: 48.2082
+    lon: 16.3738
+    span: 3
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Street_demo_in_Vienna_02.jpg/1280px-Street_demo_in_Vienna_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Sniper Zeta · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Street_demo_in_Vienna_02.jpg
+    query: Vienna street protest
+- title: Musim Salju Longsor Dimulai di Zugspitze Jerman dengan Peringatan Penyelamatan Darurat
+  source: Euronews
+  url: https://www.euronews.com/2026/11/28/avalanche-season-begins-on-germanys-zugspitze-as-experts-urge-swift-rescues
+  good: false
+  trending: false
+  why: ''
+  cat: WEATHER
+  visual:
+    type: map
+    country: Germany
+    place: Zugspitze
+    lat: 47.4211
+    lon: 10.9856
+    span: 3
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Vihren_%26_Kutelo_Pirin_Mountains_Bulgaria_2025.jpg/1280px-Vihren_%26_Kutelo_Pirin_Mountains_Bulgaria_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: kallerna · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Vihren_%26_Kutelo_Pirin_Mountains_Bulgaria_2025.jpg
+    query: snowy mountain peak
