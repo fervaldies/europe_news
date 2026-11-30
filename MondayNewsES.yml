@@ -1,126 +1,124 @@
-date: 2026-11-23
+date: 2026-11-30
 day: Monday
 news:
-- title: Se espera que la India y la UE firmen un acuerdo de libre comercio durante la visita del primer ministro Modi a Europa.
-  source: News18
-  url: https://www.news18.com/business/economy/india-eu-fta-likely-to-be-signed-on-december-16-during-pm-modis-europe-visit-10436682.html
-  good: false
-  trending: false
-  why: El acuerdo comercial podría afectar precios y empleos en ambas regiones.
-  cat: BUSINESS
-  visual:
-    type: map
-    country: European Union
-    place: UE
-    lat: 54.526
-    lon: 15.2551
-    span: 25
-    country2: India
-    place2: India
-    lat2: 20.5937
-    lon2: 78.9629
-    span2: 25
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Business_agreement_handshake_at_coffee_shop.jpg/1280px-Business_agreement_handshake_at_coffee_shop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: rawpixel.com · CC0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Business_agreement_handshake_at_coffee_shop.jpg
-    query: handshake agreement
-- title: La sonda espacial BepiColombo ha comenzado a orbitar Mercurio a pesar de sufrir un fallo técnico.
-  source: The Hindu
-  url: https://www.thehindu.com/sci-tech/science/japan-europe-spacecraft-bepicolombo-begins-orbit-of-mercury-with-a-glitch-reported/article71733234.ece
-  good: false
-  trending: false
-  why: ''
-  cat: SCIENCE
-  visual:
-    type: icon
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Mercury_-_accurate_colour.png/1280px-Mercury_-_accurate_colour.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Sturm 1 · CC BY 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Mercury_-_accurate_colour.png
-    query: Mercury planet space
-  chart_check:
-    result: 'not used: a size comparison needs 2–4 amounts'
-- title: El debilitado mercado energético europeo envía señales de alarma a la economía en general.
-  source: The Japan Times
-  url: https://www.japantimes.co.jp/business/2026/11/23/europe-power-market-economy/
-  good: false
-  trending: false
-  why: El estrés del mercado energético podría aumentar facturas e inflación.
-  cat: ECONOMY
-  visual:
-    type: map
-    country: European Union
-    place: UE
-    lat: 54.526
-    lon: 15.2551
-    span: 25
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Power_Lines-1320872%2C_Wainuiomata%2C_Wellington%2C_New_Zealand.jpg/1280px-Power_Lines-1320872%2C_Wainuiomata%2C_Wellington%2C_New_Zealand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Wainuio · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Power_Lines-1320872,_Wainuiomata,_Wellington,_New_Zealand.jpg
-    query: electrical power lines
-  chart_check:
-    result: 'not used: 0 isn''t in the article'
-- title: Un afortunado jugador de la Lotería de Irlanda acaba de ganar un bote multimillonario en euros.
-  source: Irish Mirror
-  url: https://www.irishmirror.ie/news/irish-news/check-tickets-now-lucky-irish-37902834
-  good: false
-  trending: false
-  why: ''
-  cat: SOCIETY
-  visual:
-    type: map
-    country: Ireland
-    place: Irlanda
-    lat: 53.4129
-    lon: -8.2439
-    span: 25
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Filling_lottery_ticket_20180215.jpg/1280px-Filling_lottery_ticket_20180215.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Santeri Viinamäki · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Filling_lottery_ticket_20180215.jpg
-    query: lottery ticket
-  chart_check:
-    result: 'not used: 0 isn''t in the article'
-- title: El número de manifestantes en Francia disminuye tras semanas de disturbios y un despliegue de seguridad masivo.
-  source: Times Now
-  url: https://www.timesnownews.com/world/europe/france-sees-drop-in-protest-numbers-after-weeks-of-unrest-70000-security-personnel-deployed-article-156551273
+- title: Qué significa para Europa, la OTAN y la política sobre Gaza la derrota del presidente del Gobierno español, Pedro Sánchez
+  source: NDTV.com
+  url: https://www.ndtv.com/world-news/spain-general-elections-what-spain-pm-pedro-sanchezs-defeat-means-for-europe-nato-and-gaza-policy-12394725
   good: false
   trending: false
   why: ''
   cat: POLITICS
   visual:
+    type: map
+    country: Spain
+    place: Madrid
+    lat: 40.4168
+    lon: -3.7038
+    span: 6
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Government_of_Spain_Business_PERTE_Presentation_at_the_Palace_of_Moncloa_%28Madrid%2C_2022%29.jpg/1280px-Government_of_Spain_Business_PERTE_Presentation_at_the_Palace_of_Moncloa_%28Madrid%2C_2022%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Yurrr002 · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Government_of_Spain_Business_PERTE_Presentation_at_the_Palace_of_Moncloa_(Madrid,_2022).jpg
+    query: Moncloa Palace Madrid
+- title: Trump califica de avance la propuesta de alto el fuego de Zelenski
+  source: Republic World
+  url: https://www.republicworld.com/world-news/trump-considers-zelenskyy-s-agreement-for-ceasefire-on-current-line-of-contact-as-progress-2026-11-30-142181
+  good: false
+  trending: false
+  why: Podría moldear el futuro de la ayuda militar de EE. UU. a Ucrania.
+  cat: CONFLICT
+  visual:
+    type: map
+    country: Ukraine
+    place: Kyiv
+    lat: 50.4501
+    lon: 30.5234
+    span: 12
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Ukrainian_flag_on_a_car.png/1280px-Ukrainian_flag_on_a_car.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Ірина Бучнєва · CC0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Ukrainian_flag_on_a_car.png
+    query: Ukrainian flag
+- title: SAP, la mayor empresa tecnológica de Europa, detecta actividad sospechosa pocos días después de planificar 10.000 despidos
+  source: Times of India
+  url: https://timesofindia.indiatimes.com/technology/tech-news/just-a-day-after-reports-of-europes-largest-technology-company-sap-planning-to-cut-10000-jobs-company-says-we-have-identified-suspicious-activity-and-based-on-our-investigation-/articleshow/136240564.cms
+  good: false
+  trending: false
+  why: Afecta directamente a miles de trabajadores tecnológicos que se enfrentan a la pérdida de empleo.
+  cat: TECH
+  visual:
+    type: map
+    country: Germany
+    place: Walldorf
+    lat: 49.3039
+    lon: 8.6417
+    span: 3
+  photo:
+    url: https://upload.wikimedia.org/wikipedia/commons/2/29/Modern_Office_Building_in_Brussels.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit: Ahmed Abouaiana · CC BY 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Modern_Office_Building_in_Brussels.jpg
+    query: modern office building
+- title: Europa apuesta fuerte por los vehículos de combate de infantería CV90
+  source: EUROPE SAYS
+  url: https://www.europesays.com/3405673/
+  good: false
+  trending: false
+  why: ''
+  cat: DEFENCE
+  visual:
     type: chart
     chart: bars
-    unit: ''
+    unit: vehicles
     prefix: ''
-    decimals: 0
-    source: Interior Ministry
+    decimals: 1
+    source: BAE Systems Hägglunds
     hedge: false
-    title_en: French protest turnout estimates
+    title_en: CV90 vehicle acquisition quantities
     labels_en:
-    - Interior Ministry
-    - Organisers
+    - Sweden
+    - Finland
+    - Lithuania
     values:
-    - 82500
-    - 150000
-    title_es: Estimaciones de participación en las protestas francesas
+    - 60
+    - 160
+    - 100
+    title_es: Cantidades de adquisición de vehículos CV90
     labels_es:
-    - Ministerio del Interior
-    - Organizadores
+    - Suecia
+    - Finlandia
+    - Lituania
+    unit_es: vehículos
     fallback:
       type: map
-      country: France
-      place: Francia
-      lat: 46.2276
-      lon: 2.2137
+      country: Sweden
+      place: Suecia
+      lat: 60.1282
+      lon: 18.6435
       span: 25
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Warsaw%2C_demonstration_in_Krakowskie_Przedmie%C5%9Bcie_Street%2C_28_July_2019.jpg/1280px-Warsaw%2C_demonstration_in_Krakowskie_Przedmie%C5%9Bcie_Street%2C_28_July_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Cayambe · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Warsaw,_demonstration_in_Krakowskie_Przedmie%C5%9Bcie_Street,_28_July_2019.jpg
-    query: street protest demonstration
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Armored_Multi-Purpose_Vehicle_-_230921-O-WJ404-2116.jpg/1280px-Armored_Multi-Purpose_Vehicle_-_230921-O-WJ404-2116.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Kevin Larson · Public domain · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Armored_Multi-Purpose_Vehicle_-_230921-O-WJ404-2116.jpg
+    query: military armored vehicle
   chart_check:
     result: ok
     template: bars
+- title: El consejero delegado de ASML advierte a EE. UU. de que no debe cortar el suministro de chips a China
+  source: Times of India
+  url: https://timesofindia.indiatimes.com/technology/tech-news/ceo-of-europes-biggest-tech-company-asml-warns-us-against-cutting-off-chip-supplies-to-china-you-dont-completely-frustrate-a-country-and-invite-that-country-to-/articleshow/136192776.cms
+  good: false
+  trending: false
+  why: ''
+  cat: TECH
+  visual:
+    type: map
+    country: Netherlands
+    place: Veldhoven
+    lat: 51.4167
+    lon: 5.4
+    span: 3
+  photo:
+    url: https://live.staticflickr.com/2301/2389301870_13334fbb9f_b.jpg
+    credit: BotheredByBees · CC BY 2.0 · Flickr
+    page: https://www.flickr.com/photos/87273935@N00/2389301870
+    query: computer microchip
