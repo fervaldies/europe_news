@@ -1,134 +1,91 @@
 date: 2026-12-01
 day: Tuesday
 news:
-- title: Russia strikes Ukraine's power grid across six regions as winter attacks intensify.
-  source: Times Now
-  url: https://www.timesnownews.com/world/europe/russia-ukraine-energy-grid-attack-winter-strikes-putin-zelenskyy-article-156590488
-  good: false
-  trending: false
-  why: It threatens civilian heating and electricity supplies during freezing winter conditions.
-  cat: CONFLICT
-  visual:
-    type: map
-    country: Ukraine
-    place: Ukraine
-    lat: 48.3794
-    lon: 31.1656
-    span: 25
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Fire_damage_at_Ferrybridge_Power_Station_-_geograph.org.uk_-_4105452.jpg/1280px-Fire_damage_at_Ferrybridge_Power_Station_-_geograph.org.uk_-_4105452.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Ian S · CC BY-SA 2.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Fire_damage_at_Ferrybridge_Power_Station_-_geograph.org.uk_-_4105452.jpg
-    query: damaged power station
-- title: Estonia shuts its border with Russia amid the ongoing war in Ukraine.
-  source: NDTV.com
-  url: https://www.ndtv.com/world-news/estonia-closes-border-with-russia-over-ukraine-war-12398763
-  good: false
-  trending: false
-  why: ''
-  cat: CONFLICT
-  visual:
-    type: map
-    country: Estonia
-    place: Estonian Border
-    lat: 58.5953
-    lon: 25.0136
-    span: 12
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/4696_Berastavitsa_checkpoint_garrison_border_Belarus-Poland.JPG/1280px-4696_Berastavitsa_checkpoint_garrison_border_Belarus-Poland.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Rakoon · CC0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:4696_Berastavitsa_checkpoint_garrison_border_Belarus-Poland.JPG
-    query: border checkpoint fence
-- title: Anaergia strikes a deal for four Italian facilities projected to bring in $48 million.
-  source: The Expositor
-  url: https://www.brantfordexpositor.ca/press-releases/business-wire/anaergia-secures-agreement-for-four-facilities-with-biorig-in-italy-expected-to-generate-c48-million-in-revenue/
-  good: false
-  trending: false
-  why: ''
-  cat: BUSINESS
-  visual:
-    type: map
-    country: Italy
-    place: Italy
-    lat: 41.8719
-    lon: 12.5674
-    span: 25
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/11.Naivasha_Toilet_Facility_%284427167750%29.jpg/1280px-11.Naivasha_Toilet_Facility_%284427167750%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: SuSanA Secretariat · CC BY 2.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:11.Naivasha_Toilet_Facility_(4427167750).jpg
-    query: biogas plant facility
-- title: Europe's data center boom sparks growing backlash from local communities.
-  source: Euronews
-  url: https://www.euronews.com/2026/11/30/europes-data-centre-boom-faces-growing-backlash-from-local-communities
+- title: AI demand boosts factories across Europe and Asia
+  source: Devdiscourse
+  url: https://www.devdiscourse.com/article/international/4014570-global-economy-ai-demand-fires-up-factories-in-most-of-europe-and-asia-in-november
   good: false
   trending: false
   why: ''
   cat: TECH
   visual:
+    type: icon
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/H-PLC.jpg/1280px-H-PLC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Messung · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:H-PLC.jpg
+    query: computer processor factory
+  chart_check:
+    result: 'not used: 0 isn''t in the article'
+- title: Zelenskyy discusses strong security guarantees with top NATO commander
+  source: Euronews
+  url: https://www.euronews.com/2026/12/01/concrete-security-guarantees-for-ukraine-discussed-with-top-nato-commander-zelenskyy-says
+  good: false
+  trending: false
+  why: ''
+  cat: CONFLICT
+  visual:
+    type: icon
+- title: Estonia closes its border with Russia amid the Ukraine war
+  source: NDTV.com
+  url: https://www.ndtv.com/world-news/estonia-closes-border-with-russia-over-ukraine-war-12398763
+  good: false
+  trending: false
+  why: Border closures disrupt travel, trade, and regional security for everyday citizens.
+  cat: WORLD
+  visual:
+    type: map
+    country: Estonia
+    place: Narva
+    lat: 59.3785
+    lon: 28.1904
+    span: 3
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Cau_Treo_intl_border_gate_checkpoint.jpg/1280px-Cau_Treo_intl_border_gate_checkpoint.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Phó Nháy · Public domain · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Cau_Treo_intl_border_gate_checkpoint.jpg
+    query: border checkpoint gate
+- title: Exovolt Energy acquires a majority stake in clean-energy firm my-PV
+  source: The Economic Times
+  url: https://economictimes.indiatimes.com/industry/renewables/exovolt-energy-acquires-majority-stake-in-my-pv-to-boost-clean-energy-solutions-in-europe/articleshow/136314164.cms
+  good: false
+  trending: false
+  why: ''
+  cat: BUSINESS
+  visual:
     type: chart
-    chart: slope
+    chart: waffle
     unit: '%'
     prefix: ''
     decimals: 0
-    source: official figures
+    source: Exovolt Energy
     hedge: false
-    title_en: Irish data centre electricity consumption
-    periods:
-    - '2015'
-    - last year
-    series:
-    - label_en: Irish data centre electricity consumption
-      from: 5
-      to: 23
-    highlight: 0
+    title_en: my-PV founders retention stake
+    labels_en:
+    - of my-PV retained by founders and existing shareholders
+    values:
+    - 20.0
     fallback:
       type: icon
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/NOIRLab_HQ_Server_Racks_%286V6A0395-CC%29.jpg/1280px-NOIRLab_HQ_Server_Racks_%286V6A0395-CC%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: NOIRLab/NSF/AURA/T. Slovinský · CC BY 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:NOIRLab_HQ_Server_Racks_(6V6A0395-CC).jpg
-    query: large server room
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Thin_film_solar_on_standing_seam_metal_roof.png/1280px-Thin_film_solar_on_standing_seam_metal_roof.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Wikideas1 · CC0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Thin_film_solar_on_standing_seam_metal_roof.png
+    query: solar panels roof
   chart_check:
     result: ok
-    template: slope
-- title: Energy prices could surge over 26 percent if Europe faces a harsh winter.
-  source: The Independent
-  url: https://www.independent.co.uk/news/uk/home-news/energy-price-cap-ofgem-january-winter-b3093431.html
+    template: waffle
+- title: SAP hit by a cyberattack as hackers target employee GitHub tokens
+  source: Firstpost
+  url: https://www.firstpost.com/tech/sap-hit-by-cyberattack-amid-ai-push-hackers-may-have-compromised-employee-github-tokens-14063057.html
   good: false
   trending: false
-  why: Households face significantly higher utility bills if winter temperatures drop sharply.
-  cat: ENERGY
+  why: Data breaches can expose personal information and disrupt daily digital services.
+  cat: TECH
   visual:
-    type: chart
-    chart: scale
-    unit: ''
-    prefix: £
-    decimals: 0
-    source: Ofgem
-    hedge: false
-    title_en: Ofgem energy price cap rise
-    so_what_en: Highest since 2023
-    items:
-    - label_en: Annual price cap increase
-      value: 443
-    - label_en: Monthly price cap increase
-      value: 37
-    - label_en: New average household price cap
-      value: 2166
-    highlight: 2166
-    fallback:
-      type: map
-      country: Germany
-      place: Europe
-      lat: 54.526
-      lon: 15.2551
-      span: 25
+    type: icon
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/HDPE_plastic_natural_gas_pipes_on_road_in_Newton%2C_MA_November_2025.jpg/1280px-HDPE_plastic_natural_gas_pipes_on_road_in_Newton%2C_MA_November_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: 4300streetcar · CC BY 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:HDPE_plastic_natural_gas_pipes_on_road_in_Newton,_MA_November_2025.jpg
-    query: natural gas pipes
-  chart_check:
-    result: ok
-    template: scale
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Network_switches_arranged_in_a_server_rack_with_visible_LED_lights_indicating_connection_status_and_power_levels.jpg/1280px-Network_switches_arranged_in_a_server_rack_with_visible_LED_lights_indicating_connection_status_and_power_levels.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Shixart1985 · CC BY 2.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Network_switches_arranged_in_a_server_rack_with_visible_LED_lights_indicating_connection_status_and_power_levels.jpg
+    query: server rack lights
