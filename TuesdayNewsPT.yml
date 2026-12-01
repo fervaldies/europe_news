@@ -1,115 +1,141 @@
-date: 2026-11-24
+date: 2026-12-01
 day: Tuesday
 news:
-- title: Plataforma cripto Webot acaba de abrir sua sede europeia em Cork
-  source: Siliconrepublic.com
-  url: https://www.siliconrepublic.com/business/crypto-platform-webot-european-headquarters-cork-expansion
+- title: Rússia atinge rede elétrica da Ucrânia em seis regiões com intensificação de ataques no inverno.
+  source: Times Now
+  url: https://www.timesnownews.com/world/europe/russia-ukraine-energy-grid-attack-winter-strikes-putin-zelenskyy-article-156590488
+  good: false
+  trending: false
+  why: Ameaça o abastecimento civil de aquecimento e eletricidade durante condições rigorosas de inverno.
+  cat: CONFLICT
+  visual:
+    type: map
+    country: Ukraine
+    place: Ucrânia
+    lat: 48.3794
+    lon: 31.1656
+    span: 25
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Fire_damage_at_Ferrybridge_Power_Station_-_geograph.org.uk_-_4105452.jpg/1280px-Fire_damage_at_Ferrybridge_Power_Station_-_geograph.org.uk_-_4105452.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Ian S · CC BY-SA 2.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Fire_damage_at_Ferrybridge_Power_Station_-_geograph.org.uk_-_4105452.jpg
+    query: damaged power station
+- title: Estônia fecha fronteira com a Rússia em meio à guerra em curso na Ucrânia.
+  source: NDTV.com
+  url: https://www.ndtv.com/world-news/estonia-closes-border-with-russia-over-ukraine-war-12398763
+  good: false
+  trending: false
+  why: ''
+  cat: CONFLICT
+  visual:
+    type: map
+    country: Estonia
+    place: Fronteira da Estônia
+    lat: 58.5953
+    lon: 25.0136
+    span: 12
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/4696_Berastavitsa_checkpoint_garrison_border_Belarus-Poland.JPG/1280px-4696_Berastavitsa_checkpoint_garrison_border_Belarus-Poland.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Rakoon · CC0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:4696_Berastavitsa_checkpoint_garrison_border_Belarus-Poland.JPG
+    query: border checkpoint fence
+- title: Anaergia fecha acordo por quatro instalações italianas com projeção de faturar US$ 48 milhões.
+  source: The Expositor
+  url: https://www.brantfordexpositor.ca/press-releases/business-wire/anaergia-secures-agreement-for-four-facilities-with-biorig-in-italy-expected-to-generate-c48-million-in-revenue/
+  good: false
+  trending: false
+  why: ''
+  cat: BUSINESS
+  visual:
+    type: map
+    country: Italy
+    place: Itália
+    lat: 41.8719
+    lon: 12.5674
+    span: 25
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/11.Naivasha_Toilet_Facility_%284427167750%29.jpg/1280px-11.Naivasha_Toilet_Facility_%284427167750%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: SuSanA Secretariat · CC BY 2.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:11.Naivasha_Toilet_Facility_(4427167750).jpg
+    query: biogas plant facility
+- title: Boom de centros de dados na Europa gera reação contrária crescente de comunidades locais.
+  source: Euronews
+  url: https://www.euronews.com/2026/11/30/europes-data-centre-boom-faces-growing-backlash-from-local-communities
   good: false
   trending: false
   why: ''
   cat: TECH
-  visual:
-    type: map
-    country: Ireland
-    place: Cork
-    lat: 51.8985
-    lon: -8.4756
-    span: 3
-  photo:
-    url: https://upload.wikimedia.org/wikipedia/commons/2/29/Modern_Office_Building_in_Brussels.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
-    credit: Ahmed Abouaiana · CC BY 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Modern_Office_Building_in_Brussels.jpg
-    query: modern office building
-- title: E3 Lithium garante nova licença de exploração de lítio na Alemanha
-  source: The Expositor
-  url: https://www.brantfordexpositor.ca/press-releases/business-wire/e3-lithium-awarded-lithium-exploration-licence-in-germany/
-  good: false
-  trending: false
-  why: Afeta o abastecimento doméstico de materiais críticos para baterias na Europa.
-  cat: ENERGY
-  visual:
-    type: map
-    country: Germany
-    place: Alemanha
-    lat: 51.1657
-    lon: 10.4515
-    span: 25
-- title: Economia da Grécia está a caminho de superar o resto da Europa até 2028
-  source: EUROPE SAYS
-  url: https://www.europesays.com/3380767/
-  good: false
-  trending: false
-  why: Sinaliza tendências mais amplas de recuperação financeira e crescimento em toda a Europa.
-  cat: ECONOMY
   visual:
     type: chart
-    chart: bars
+    chart: slope
     unit: '%'
     prefix: ''
-    decimals: 1
-    source: EY
+    decimals: 0
+    source: official figures
     hedge: false
-    title_en: Eurozone and Greek GDP Growth
-    labels_en:
-    - Eurozone
-    - Greece
-    values:
-    - 1.0
-    - 1.6
-    title_pt: Crescimento do PIB da Zona do Euro e da Grécia
-    labels_pt:
-    - Zona do Euro
-    - Grécia
+    title_en: Irish data centre electricity consumption
+    periods:
+    - '2015'
+    - last year
+    series:
+    - label_en: Irish data centre electricity consumption
+      from: 5
+      to: 23
+      label_pt: Consumo de eletricidade de centros de dados na Irlanda
+    highlight: 0
+    title_pt: Consumo de eletricidade de centros de dados na Irlanda
     fallback:
-      type: map
-      country: Greece
-      place: Grécia
-      lat: 39.0742
-      lon: 21.8243
-      span: 12
+      type: icon
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Ch%C3%A2teau_Frontenac_after_a_freezing_rain_day_in_Quebec_city.jpg/1280px-Ch%C3%A2teau_Frontenac_after_a_freezing_rain_day_in_Quebec_city.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Wilfredor · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_Frontenac_after_a_freezing_rain_day_in_Quebec_city.jpg
-    query: historic city skyline
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/NOIRLab_HQ_Server_Racks_%286V6A0395-CC%29.jpg/1280px-NOIRLab_HQ_Server_Racks_%286V6A0395-CC%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: NOIRLab/NSF/AURA/T. Slovinský · CC BY 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:NOIRLab_HQ_Server_Racks_(6V6A0395-CC).jpg
+    query: large server room
   chart_check:
     result: ok
-    template: bars
-- title: Reguladores de privacidade holandeses alertam consumidores para evitarem óculos inteligentes
-  source: TechCrunch
-  url: https://techcrunch.com/2026/11/23/dutch-privacy-authority-urges-consumers-not-to-buy-pervert-glasses/
+    template: slope
+- title: Preços de energia podem disparar mais de 26% se a Europa enfrentar inverno rigoroso.
+  source: The Independent
+  url: https://www.independent.co.uk/news/uk/home-news/energy-price-cap-ofgem-january-winter-b3093431.html
   good: false
   trending: false
-  why: ''
-  cat: TECH
+  why: As famílias enfrentam contas de serviços públicos significativamente mais altas se as temperaturas de inverno caírem acentuadamente.
+  cat: ENERGY
   visual:
-    type: map
-    country: Netherlands
-    place: Países Baixos
-    lat: 52.1326
-    lon: 5.2913
-    span: 12
+    type: chart
+    chart: scale
+    unit: ''
+    prefix: £
+    decimals: 0
+    source: Ofgem
+    hedge: false
+    title_en: Ofgem energy price cap rise
+    so_what_en: Highest since 2023
+    items:
+    - label_en: Annual price cap increase
+      value: 443
+      label_pt: Aumento anual do limite de preço
+    - label_en: Monthly price cap increase
+      value: 37
+      label_pt: Aumento mensal do limite de preço
+    - label_en: New average household price cap
+      value: 2166
+      label_pt: Novo limite médio de preço para famílias
+    highlight: 2166
+    title_pt: Aumento do limite de preço de energia da Ofgem
+    so_what_pt: O mais alto desde 2023
+    fallback:
+      type: map
+      country: Germany
+      place: Europa
+      lat: 54.526
+      lon: 15.2551
+      span: 25
   photo:
-    url: https://live.staticflickr.com/5506/31295798342_9e4231edfa_b.jpg
-    credit: freestocks.org · CC0 · Flickr
-    page: https://www.flickr.com/photos/135396164@N05/31295798342
-    query: smart glasses tech
-- title: Ilhas Feroé escolhem Hello Registry para gerenciar operações do domínio .FO
-  source: The Expositor
-  url: https://www.brantfordexpositor.ca/press-releases/globe-newswire/faroe-islands-select-hello-registry-to-power-fo-domain-operations/
-  good: false
-  trending: false
-  why: ''
-  cat: TECH
-  visual:
-    type: map
-    country: Faroe Islands
-    place: Ilhas Faroé
-    lat: 62.01
-    lon: -6.77
-    span: 12
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Unnamed_remote_island_of_the_Buccaneer_Archipelago.jpg/1280px-Unnamed_remote_island_of_the_Buccaneer_Archipelago.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Natalie Siegel-Brown · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Unnamed_remote_island_of_the_Buccaneer_Archipelago.jpg
-    query: remote island landscape
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/HDPE_plastic_natural_gas_pipes_on_road_in_Newton%2C_MA_November_2025.jpg/1280px-HDPE_plastic_natural_gas_pipes_on_road_in_Newton%2C_MA_November_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: 4300streetcar · CC BY 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:HDPE_plastic_natural_gas_pipes_on_road_in_Newton,_MA_November_2025.jpg
+    query: natural gas pipes
+  chart_check:
+    result: ok
+    template: scale
