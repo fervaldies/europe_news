@@ -1,117 +1,140 @@
-date: 2026-11-26
+date: 2026-12-03
 day: Thursday
 news:
-- title: La misión a Mercurio de Europa y Japón supera una tensa llegada tras enfrentarse a un calor extremo y problemas de motor
-  source: TechRadar
-  url: https://www.techradar.com/pro/the-latest-esa-mission-to-mercury-was-nearly-derailed-by-a-last-minute-software-issue
+- title: El nuevo mapa del telescopio espacial Gaia revela miles de millones de estrellas en la Vía Láctea
+  source: PBS News
+  url: https://www.pbs.org/newshour/science/billions-of-stars-are-revealed-in-latest-map-of-the-milky-way-by-the-gaia-space-telescope
   good: false
   trending: false
   why: ''
   cat: SCIENCE
   visual:
-    type: map
-    country: Japan
-    place: Mercurio
-    lat: 35.6762
-    lon: 139.6503
-    span: 25
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Soyuz_Spacecraft_in_Orbit_-_GPN-2002-000155.jpg/1280px-Soyuz_Spacecraft_in_Orbit_-_GPN-2002-000155.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: NASA · Public domain · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Soyuz_Spacecraft_in_Orbit_-_GPN-2002-000155.jpg
-    query: spacecraft in orbit
-  chart_check:
-    result: 'not used: bars need 2–8 values (got 0)'
-- title: El Gobierno británico someterá su acuerdo con la UE a la aprobación del Parlamento
-  source: The Manila Times
-  url: https://www.manilatimes.net/2026/11/26/world/americas-emea/uk-govt-to-submit-eu-deal-for-parliaments-approval/2478387
-  good: false
-  trending: false
-  why: Define las futuras normativas de comercio y viajes del Reino Unido.
-  cat: POLITICS
-  visual:
-    type: map
-    country: United Kingdom
-    place: Londres
-    lat: 51.5074
-    lon: -0.1278
-    span: 12
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/British_Columbia_Parliament_Building_in_Victoria%2C_British_Columbia%2C_Canada_07.jpg/1280px-British_Columbia_Parliament_Building_in_Victoria%2C_British_Columbia%2C_Canada_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Michal Klajban · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:British_Columbia_Parliament_Building_in_Victoria,_British_Columbia,_Canada_07.jpg
-    query: British parliament building
-- title: Socialistas y liberales suspenden las negociaciones de coalición tras el nuevo pacto del PPE con la ultraderecha
-  source: Euronews
-  url: https://www.euronews.com/2026/11/25/socialists-and-liberals-suspend-coalition-talks-after-epp-again-sides-with-far-right
-  good: false
-  trending: false
-  why: Retrasa la formación del gobierno e impacta en la estabilidad legislativa de la UE.
-  cat: POLITICS
-  visual:
     type: icon
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Inside_the_D%C3%A1il_-_The_Irish_Parliament_Chamber.jpg/1280px-Inside_the_D%C3%A1il_-_The_Irish_Parliament_Chamber.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: David Kernan · CC BY 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Inside_the_D%C3%A1il_-_The_Irish_Parliament_Chamber.jpg
-    query: parliament chamber interior
-- title: Suecia encabeza el apoyo a la libertad de prensa mientras cae la financiación global
-  source: Phys.org
-  url: https://phys.org/news/2026-11-sweden-tops-global-media-freedom.html
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg/1280px-Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: NASA/JPL-Caltech/ESA/CXC/STScI · Public domain · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg
+    query: milky way stars
+- title: El secretario de Estado de EE. UU., Marco Rubio, advierte de que la guerra de Rusia en Ucrania podría extenderse a Europa
+  source: Australian Financial Review
+  url: https://www.afr.com/politics/federal/australia-news-live-updates-russian-war-threatens-to-spread-across-europe-us-warns-20261203-p61jd7
   good: false
   trending: false
-  why: ''
-  cat: SOCIETY
+  why: La escalada de la guerra amenaza directamente la seguridad, la estabilidad y la seguridad cotidiana en Europa.
+  cat: CONFLICT
   visual:
     type: map
-    country: Sweden
-    place: Estocolmo
-    lat: 59.3293
-    lon: 18.0686
-    span: 12
+    country: Ukraine
+    place: Ucrania
+    lat: 48.3794
+    lon: 31.1656
+    span: 25
   photo:
-    url: https://upload.wikimedia.org/wikipedia/commons/7/7e/Press_Freedom_Monument_CDO.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
-    credit: Amarkgio · CC BY-SA 3.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Press_Freedom_Monument_CDO.jpg
-    query: press freedom monument
-- title: Japex busca impulsar la producción en Noruega con el acuerdo petrolero y gasístico de Goliat
-  source: EUROPE SAYS
-  url: https://www.europesays.com/3400447/
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Ruin_of_Building_Destroyed_in_1988_Spitak_Earthquake_-_Gyumri_-_Armenia_-_01_%2819304141881%29_%282%29.jpg/1280px-Ruin_of_Building_Destroyed_in_1988_Spitak_Earthquake_-_Gyumri_-_Armenia_-_01_%2819304141881%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Adam Jones from Kelowna, BC, Canada · CC BY-SA 2.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Ruin_of_Building_Destroyed_in_1988_Spitak_Earthquake_-_Gyumri_-_Armenia_-_01_(19304141881)_(2).jpg
+    query: destroyed building ruin
+- title: Klingbeil, de Alemania, insta a Europa a trazar su propio rumbo en materia de inteligencia artificial
+  source: The Star
+  url: https://www.thestar.com.my/tech/tech-news/2026/12/03/germany039s-klingbeil-urges-europe-to-chart-own-course-on-ai
   good: false
   trending: false
   why: ''
-  cat: ENERGY
+  cat: TECH
+  visual:
+    type: map
+    country: Germany
+    place: Alemania
+    lat: 51.1657
+    lon: 10.4515
+    span: 12
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Datacenter_Server_Racks_%2822370909788%29.jpg/1280px-Datacenter_Server_Racks_%2822370909788%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Carl Lender from Sunrise, USA · CC BY 2.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg
+    query: server rack datacenter
+- title: Cómo una victoria de la derecha en España podría reconfigurar la política nacional y europea
+  source: The Indian Express
+  url: https://indianexpress.com/article/explained/explained-global/spain-election-right-wing-shift-vox-explained-10986451/
+  good: false
+  trending: false
+  why: ''
+  cat: POLITICS
   visual:
     type: chart
-    chart: waffle
-    unit: '%'
+    chart: bars
+    unit: ''
     prefix: ''
     decimals: 0
-    source: Oilprice.com
+    source: Associated Press
     hedge: false
-    title_en: Goliat oil field stake
+    title_en: Spanish congress seats
     labels_en:
-    - stake bought by JAPEX
-    - stake retained by Equinor
+    - PP
+    - PSOE
     values:
-    - 8
-    - 27
-    title_es: Participación en el yacimiento petrolífero Goliat
+    - 132
+    - 116
+    title_es: Escaños en el Congreso español
     labels_es:
-    - participación comprada por JAPEX
-    - participación retenida por Equinor
+    - PP
+    - PSOE
     fallback:
       type: map
-      country: Norway
-      place: Goliat
-      lat: 71.2858
-      lon: 22.235
+      country: Spain
+      place: España
+      lat: 40.4637
+      lon: -3.7492
       span: 12
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Oil_Platform_Crew_Transfer.jpg/1280px-Oil_Platform_Crew_Transfer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: GuavaTrain · CC0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Oil_Platform_Crew_Transfer.jpg
-    query: offshore oil rig
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/East_fa%C3%A7ade_of_Hungarian_Parliament_Building_%28Orsz%C3%A1gh%C3%A1z%29_at_twilight_%28composite_image%29.jpg/1280px-East_fa%C3%A7ade_of_Hungarian_Parliament_Building_%28Orsz%C3%A1gh%C3%A1z%29_at_twilight_%28composite_image%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Jules Verne Times Two · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:East_fa%C3%A7ade_of_Hungarian_Parliament_Building_(Orsz%C3%A1gh%C3%A1z)_at_twilight_(composite_image).jpg
+    query: parliament building facade
   chart_check:
     result: ok
-    template: waffle
+    template: bars
+- title: El Parlamento Europeo aprueba un nuevo acuerdo de comercio y cooperación con Suiza
+  source: Le News
+  url: https://lenews.ch/2026/11/27/european-parliament-approves-new-deal-with-switzerland/
+  good: false
+  trending: false
+  why: ''
+  cat: ECONOMY
+  visual:
+    type: chart
+    chart: donut
+    unit: ''
+    prefix: ''
+    decimals: 0
+    source: European Parliament
+    hedge: false
+    title_en: Swiss trade agreement vote
+    labels_en:
+    - in favour
+    - against
+    - abstentions
+    values:
+    - 584
+    - 13
+    - 60
+    title_es: Votación del acuerdo comercial suizo
+    labels_es:
+    - a favor
+    - en contra
+    - abstenciones
+    fallback:
+      type: map
+      country: Switzerland
+      place: Suiza
+      lat: 46.8182
+      lon: 8.2275
+      span: 12
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Flag_of_Switzerland%2C_Swiss_Embassy_%28Yerevan%29_May_2018.jpg/1280px-Flag_of_Switzerland%2C_Swiss_Embassy_%28Yerevan%29_May_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Benoît Prieur · CC0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Flag_of_Switzerland,_Swiss_Embassy_(Yerevan)_May_2018.jpg
+    query: swiss flag building
+  chart_check:
+    result: ok
+    template: donut
