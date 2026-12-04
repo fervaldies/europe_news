@@ -1,98 +1,13 @@
-date: 2026-11-27
+date: 2026-12-04
 day: Friday
 news:
-- title: Perusahaan teknologi terbesar di Eropa, SAP, pangkas 10.000 pekerjaan untuk bersiap hadapi masa depan
-  source: Times of India
-  url: https://timesofindia.indiatimes.com/technology/tech-news/europes-biggest-technology-company-sap-is-planning-to-cut-10000-jobs-as-it-prepares-for-/articleshow/136207404.cms
+- title: Jutaan Pekerja Spanyol Lakukan Mogok Kerja
+  source: Arkansas Online
+  url: https://www.arkansasonline.com/news/2026/nov/12/millions-of-spanish-workers-stage-strike/
   good: false
   trending: false
-  why: ''
-  cat: TECH
-  visual:
-    type: icon
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Cummins_Corporate_Office_Building_-_April_2008_-_Holly_Higgins_03.jpg/1280px-Cummins_Corporate_Office_Building_-_April_2008_-_Holly_Higgins_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Holly Higgins · CC BY 2.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Cummins_Corporate_Office_Building_-_April_2008_-_Holly_Higgins_03.jpg
-    query: corporate office building
-- title: Zelenskyy peringatkan serangan besar Rusia saat Trump desak Putin untuk mundur
-  source: Al Jazeera
-  url: https://www.aljazeera.com/news/2026/11/27/zelenskyy-warns-of-major-russian-attack-as-trump-urges-putin-to-pull-back
-  good: false
-  trending: false
-  why: Ini mengancam stabilitas regional dan berdampak langsung pada keamanan global.
-  cat: CONFLICT
-  visual:
-    type: icon
-- title: Seorang pemagang NATO yang diduga memata-matai tetap berada di penjara Belgia sambil menunggu banding
-  source: The News International
-  url: https://www.thenews.com.pk/latest/1425288-nato-intern-suspected-of-spying-remains-in-belgian-jail-pending-appeal-as-investigation-continues
-  good: false
-  trending: false
-  why: ''
-  cat: JUSTICE
-  visual:
-    type: map
-    country: Belgium
-    place: Belgia
-    lat: 50.8503
-    lon: 4.3517
-    span: 25
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/CourthousePostOfficeTampa01.jpg/1280px-CourthousePostOfficeTampa01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Ebyabe · CC BY 2.5 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:CourthousePostOfficeTampa01.jpg
-    query: courthouse building
-- title: Ekonomi Spanyol melesat, tetapi upah riil masih di bawah level 2009
-  source: Euronews
-  url: https://www.euronews.com/2026/11/25/spains-economy-is-booming-why-are-real-wages-still-below-their-2009-peak
-  good: false
-  trending: false
-  why: Ini menunjukkan pertumbuhan yang kuat tidak secara otomatis menaikkan taraf hidup pekerja.
+  why: Pemogokan mengganggu perjalanan harian dan layanan bagi jutaan warga.
   cat: ECONOMY
-  visual:
-    type: chart
-    chart: versus
-    unit: €
-    prefix: €
-    decimals: 0
-    source: OECD, European Commission
-    hedge: false
-    title_en: Spain average real wages vs 2009
-    so_what_en: Real wages still below 2009 peak
-    items:
-    - label_en: Average annual wage
-      from: 35533
-      to: 35121
-      label_id: Rata-rata upah tahunan
-    periods:
-    - '2009'
-    - '2025'
-    title_id: Rata-rata upah riil Spanyol vs 2009
-    unit_id: €
-    so_what_id: Upah riil masih di bawah puncak tahun 2009
-    fallback:
-      type: map
-      country: Spain
-      place: Spanyol
-      lat: 40.4637
-      lon: -3.7492
-      span: 25
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Financial_District%2C_Hyderabad_-_Wide_panoramic_skyline_view_from_Nanakramguda_to_Gachibowli.jpg/1280px-Financial_District%2C_Hyderabad_-_Wide_panoramic_skyline_view_from_Nanakramguda_to_Gachibowli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: iMahesh · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Financial_District,_Hyderabad_-_Wide_panoramic_skyline_view_from_Nanakramguda_to_Gachibowli.jpg
-    query: financial district skyline
-  chart_check:
-    result: ok
-    template: versus
-- title: Pemogokan umum pertama di Spanyol dalam 14 tahun soroti bentrokan politik dan sosial yang mendalam
-  source: The Atlanta Journal-Constitution
-  url: https://www.ajc.com/news/2026/11/spains-first-general-strike-in-14-years-brings-clashing-social-and-political-desires-to-the-fore/
-  good: false
-  trending: false
-  why: ''
-  cat: SOCIETY
   visual:
     type: map
     country: Spain
@@ -100,3 +15,99 @@ news:
     lat: 40.4637
     lon: -3.7492
     span: 25
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/London_%2C_Westminster_-_Protesters_%5E_Signs_-_geograph.org.uk_-_2546831.jpg/1280px-London_%2C_Westminster_-_Protesters_%5E_Signs_-_geograph.org.uk_-_2546831.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Lewis Clarke · CC BY-SA 2.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:London_,_Westminster_-_Protesters_%5E_Signs_-_geograph.org.uk_-_2546831.jpg
+    query: protesters street signs
+- title: Jerman Panggil Duta Besar Rusia Terkait Serangan Dekat Kedubesnya di Kyiv
+  source: EUROPE SAYS
+  url: https://www.europesays.com/3418323/
+  good: false
+  trending: false
+  why: Ketegangan diplomatik dengan Rusia memengaruhi keamanan regional.
+  cat: CONFLICT
+  visual:
+    type: map
+    country: Germany
+    place: Berlin
+    lat: 52.52
+    lon: 13.405
+    span: 12
+    country2: Ukraine
+    place2: Kyiv
+    lat2: 50.4501
+    lon2: 30.5234
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Capitol_Building_Full_View.jpg/1280px-Capitol_Building_Full_View.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Noclip · Public domain · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Capitol_Building_Full_View.jpg
+    query: government building exterior
+  chart_check:
+    result: 'not used: 0 isn''t in the article'
+- title: OpenAI Luncurkan Agen AI Pribadi Dots di Eropa
+  source: The Economic Times
+  url: https://economictimes.indiatimes.com/tech/artificial-intelligence/personal-ai-agents-arrive-in-eu-as-openai-launches-dots-in-europe/articleshow/136423694.cms
+  good: false
+  trending: false
+  why: ''
+  cat: TECH
+  visual:
+    type: icon
+  photo:
+    url: https://upload.wikimedia.org/wikipedia/commons/9/9c/Smartphone_screen_with_Land_Rover_apps.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit: Land Rover MENA · CC BY 2.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Smartphone_screen_with_Land_Rover_apps.jpg
+    query: smartphone app screen
+- title: Startup Keamanan Siber Aikido Raih Valuasi 4 Miliar Dollar AS dan Jadi yang Paling Bernilai di Eropa
+  source: TechCrunch
+  url: https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/
+  good: false
+  trending: false
+  why: ''
+  cat: BUSINESS
+  visual:
+    type: chart
+    chart: bignum
+    unit: $
+    prefix: $
+    decimals: 1
+    source: Financial Times
+    hedge: false
+    title_en: Aikido hits four billion valuation
+    so_what_en: Europe's most valuable cybersecurity startup
+    value: 4
+    label_en: billion valuation
+    change_unit: '%'
+    previous: 1
+    change: 300
+    period_prev: January
+    title_id: Aikido mencapai valuasi empat miliar
+    label_id: valuasi miliar
+    unit_id: $
+    period_prev_id: Januari
+    so_what_id: Startup keamanan siber paling bernilai di Eropa
+    fallback:
+      type: icon
+  photo:
+    url: https://upload.wikimedia.org/wikipedia/commons/2/29/Modern_Office_Building_in_Brussels.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit: Ahmed Abouaiana · CC BY 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Modern_Office_Building_in_Brussels.jpg
+    query: modern office building
+  chart_check:
+    result: ok
+    template: bignum
+- title: Anjing yang Diselamatkan Polisi dari Kecelakaan Mobil Mulai Perjalanan Pulang ke Italia
+  source: ABC (Australian Broadcasting Corporation)
+  url: https://www.abc.net.au/news/2026-12-02/rescued-dog-grinch-returning-home-to-italy-wa-police/107449102
+  good: true
+  trending: false
+  why: ''
+  cat: GOOD NEWS
+  visual:
+    type: icon
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/The_Black_Dog_car_park_-_geograph.org.uk_-_4061582.jpg/1280px-The_Black_Dog_car_park_-_geograph.org.uk_-_4061582.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: John Stephen · CC BY-SA 2.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:The_Black_Dog_car_park_-_geograph.org.uk_-_4061582.jpg
+    query: dog in car
