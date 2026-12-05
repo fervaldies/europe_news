@@ -1,134 +1,127 @@
-date: 2026-11-28
+date: 2026-12-05
 day: Saturday
 news:
-- title: Zelenskyy cobra pressão dos EUA sobre a Rússia e questiona Trump por chamar Putin de amigo
-  source: The Hindu
-  url: https://www.thehindu.com/news/international/zelenskyy-urges-us-to-pressure-russia-and-questions-trump-referring-putin-as-friend/article71753434.ece
+- title: Finlândia fecha sua agência de notícias STT pela primeira vez e gera preocupações de segurança com a Rússia
+  source: EUROPE SAYS
+  url: https://www.europesays.com/3421932/
   good: false
   trending: false
-  why: As decisões de política dos EUA afetam diretamente a defesa da Ucrânia e os custos atuais da guerra.
-  cat: CONFLICT
+  why: O encerramento de meios de comunicação limita o acesso a informações de segurança independentes na região.
+  cat: POLITICS
   visual:
     type: map
-    country: United States of America
-    place: Washington
-    lat: 38.8951
-    lon: -77.0364
+    country: Finland
+    place: Helsinki
+    lat: 60.1699
+    lon: 24.9384
     span: 12
-- title: Empréstimo à Ucrânia é adiado após impasse no orçamento da UE, com líderes se reunindo em três semanas
-  source: Daily Excelsior
-  url: https://www.dailyexcelsior.com/ukraine-loan-in-limbo-after-eu-budget-talks-stall-leaders-will-try-again-in-3-weeks/
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Parlament_Wien_abends.jpg/1280px-Parlament_Wien_abends.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Thomas Wolf , www.foto-tw.de · CC BY-SA 3.0 de · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Parlament_Wien_abends.jpg
+    query: parliament building
+- title: Parlamento da Suíça rejeita orçamento de 2027, mas paralisação do governo é improvável
+  source: Le News
+  url: https://lenews.ch/2026/12/05/swiss-parliament-rejects-2027-federal-budget-but-shutdown-unlikely/
   good: false
   trending: false
   why: ''
   cat: ECONOMY
   visual:
     type: map
-    country: Belgium
-    place: Bruxelas
-    lat: 50.8503
-    lon: 4.3517
+    country: Switzerland
+    place: Berna
+    lat: 46.948
+    lon: 7.4474
     span: 12
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Parlament_Wien_abends.jpg/1280px-Parlament_Wien_abends.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Thomas Wolf , www.foto-tw.de · CC BY-SA 3.0 de · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Parlament_Wien_abends.jpg
+    query: parliament building
   chart_check:
-    result: 'not used: a size comparison needs 2–4 amounts'
-- title: Habitação, migração e Gaza impulsionam eleição crucial na Espanha neste domingo
-  source: EUobserver
-  url: https://euobserver.com/252246/from-housing-to-migration-gaza-renewables-and-the-far-right-the-bigger-picture-behind-spains-sunday-election/
+    result: 'not used: 7 isn''t in the article'
+- title: Autoridades ocidentais dizem que a Rússia está ajudando o Irã a construir motores de mísseis de longo alcance capazes de atingir os EUA
+  source: The Gateway Pundit
+  url: https://www.thegatewaypundit.com/2026/12/russia-is-helping-iran-build-icbm-engines-that/
   good: false
   trending: false
   why: ''
-  cat: POLITICS
+  cat: CONFLICT
   visual:
     type: chart
     chart: bars
-    unit: '%'
+    unit: ''
     prefix: ''
-    decimals: 1
-    source: News report
-    hedge: false
-    title_en: Spain election polls (23 November)
+    decimals: 0
+    source: Defense Intelligence Agency
+    hedge: true
+    title_en: Projected ICBM fleet by 2035
     labels_en:
-    - People's Party (PP)
-    - Far-right Vox
-    - Socialist Party (PSOE)
-    - Frente Amplio + Podemos
+    - Iran
+    - North Korea
     values:
-    - 31.4
-    - 17.9
-    - 29.1
-    - 6.8
-    title_pt: Pesquisas eleitorais na Espanha (23 de novembro)
+    - 60
+    - 50
+    title_pt: Frota projetada de ICBM até 2035
     labels_pt:
-    - Partido Popular (PP)
-    - Vox (extrema-direita)
-    - Partido Socialista (PSOE)
-    - Frente Amplio + Podemos
+    - Irã
+    - Coreia do Norte
     fallback:
       type: map
-      country: Spain
-      place: Espanha
-      lat: 40.4637
-      lon: -3.7492
+      country: Russia
+      place: Moscou
+      lat: 55.7558
+      lon: 37.6173
       span: 25
+      country2: Iran
+      place2: Teerã
+      lat2: 35.6892
+      lon2: 51.389
+      span2: 25
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Plok%C5%A1tin%C4%97_missile_base%2C_the_dome_covering_missile_silo%2C_2019.jpg/1280px-Plok%C5%A1tin%C4%97_missile_base%2C_the_dome_covering_missile_silo%2C_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: foundin_a_attic · CC BY 2.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Plok%C5%A1tin%C4%97_missile_base,_the_dome_covering_missile_silo,_2019.jpg
+    query: missile silo
   chart_check:
     result: ok
     template: bars
-- title: Europa pressiona por tecnologia de nuvem independente, mas gigantes de tecnologia dos EUA ainda dominam
-  source: The Economic Times
-  url: https://economictimes.indiatimes.com/tech/artificial-intelligence/europes-cloud-sovereignty-push-gains-ground-but-us-hyperscalers-remain-dominant/articleshow/136098755.cms
+- title: Demanda da Europa por diesel cai abaixo dos níveis da pandemia em meio a contínuas interrupções no abastecimento
+  source: Natural News
+  url: https://www.naturalnews.com/2026-12-04-europes-energy-troubles-worsen-diesel-demand-falls.html
   good: false
   trending: false
-  why: ''
-  cat: TECH
+  why: A queda na demanda por diesel impacta diretamente os custos diários de combustível e transporte.
+  cat: ENERGY
   visual:
-    type: chart
-    chart: slope
-    unit: '%'
-    prefix: ''
-    decimals: 0
-    source: News report
-    hedge: false
-    title_en: EU cloud provider market share
-    periods:
-    - '2017'
-    - '2022'
-    series:
-    - label_en: EU cloud providers
-      from: 29
-      to: 15
-      label_pt: Provedores de nuvem da UE
-    - label_en: AWS, Azure, Google
-      from: null
-      to: 70
-      label_pt: AWS, Azure, Google
-    highlight: 0
-    title_pt: Participação de mercado de provedores de nuvem na UE
-    fallback:
-      type: map
-      country: Belgium
-      place: Bruxelas
-      lat: 50.8503
-      lon: 4.3517
-      span: 25
+    type: icon
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Rear_of_rack_at_NERSC_data_center_-_closeup.jpg/1280px-Rear_of_rack_at_NERSC_data_center_-_closeup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Derrick Coetzee from Berkeley, CA, USA · CC0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Rear_of_rack_at_NERSC_data_center_-_closeup.jpg
-    query: server rack data center
-  chart_check:
-    result: ok
-    template: slope
-- title: ONU e Senegal pedem ação regional para fechar redes de tráfico de migrantes
-  source: Africanews
-  url: https://www.africanews.com/2026/11/20/un-senegal-urge-regional-action-to-stop-migrant-traffickers/
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Dieselpump_Preem_Avesta.jpg/1280px-Dieselpump_Preem_Avesta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Calle Eklund/ V-wolf · CC BY 3.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Dieselpump_Preem_Avesta.jpg
+    query: fuel pump
+- title: França e Reino Unido ampliam sanções contra a frota fantasma de navios da Rússia
+  source: EUROPE SAYS
+  url: https://www.europesays.com/3421386/
   good: false
   trending: false
   why: ''
-  cat: SOCIETY
+  cat: WORLD
   visual:
     type: map
-    country: Senegal
-    place: Dacar
-    lat: 14.7167
-    lon: -17.4677
+    country: France
+    place: Paris
+    lat: 48.8566
+    lon: 2.3522
     span: 12
+    country2: United Kingdom
+    place2: Londres
+    lat2: 51.5074
+    lon2: -0.1278
+    span2: 12
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Cargo_ship_PONTIAC%2C_ENI_02320416%2C_MMSI_244660959._15-07-2024._%28actm.%29.jpg/1280px-Cargo_ship_PONTIAC%2C_ENI_02320416%2C_MMSI_244660959._15-07-2024._%28actm.%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Agnes Monkelbaan · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Cargo_ship_PONTIAC,_ENI_02320416,_MMSI_244660959._15-07-2024._(actm.).jpg
+    query: cargo ship

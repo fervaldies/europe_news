@@ -1,134 +1,127 @@
-date: 2026-11-28
+date: 2026-12-05
 day: Saturday
 news:
-- title: Zelenskyy Desak Tekanan AS ke Rusia dan Pertanyakan Trump Sebut Putin Teman
-  source: The Hindu
-  url: https://www.thehindu.com/news/international/zelenskyy-urges-us-to-pressure-russia-and-questions-trump-referring-putin-as-friend/article71753434.ece
+- title: Finlandia Tutup Kantor Berita STT untuk Pertama Kalinya, Picu Kekhawatiran Keamanan Rusia
+  source: EUROPE SAYS
+  url: https://www.europesays.com/3421932/
   good: false
   trending: false
-  why: Keputusan kebijakan AS secara langsung memengaruhi pertahanan Ukraina dan biaya perang yang sedang berlangsung.
-  cat: CONFLICT
+  why: Penutupan media membatasi akses terhadap informasi keamanan independen di wilayah tersebut.
+  cat: POLITICS
   visual:
     type: map
-    country: United States of America
-    place: Washington
-    lat: 38.8951
-    lon: -77.0364
+    country: Finland
+    place: Helsinki
+    lat: 60.1699
+    lon: 24.9384
     span: 12
-- title: Pinjaman untuk Ukraina Tertunda Setelah Pembicaraan Anggaran EU Macet, Pemimpin Bertemu Tiga Pekan Lagi
-  source: Daily Excelsior
-  url: https://www.dailyexcelsior.com/ukraine-loan-in-limbo-after-eu-budget-talks-stall-leaders-will-try-again-in-3-weeks/
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Parlament_Wien_abends.jpg/1280px-Parlament_Wien_abends.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Thomas Wolf , www.foto-tw.de · CC BY-SA 3.0 de · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Parlament_Wien_abends.jpg
+    query: parliament building
+- title: Parlemen Swiss Tolak Anggaran 2027, tetapi Shutdown Pemerintahan Kecil Kemungkinan Terjadi
+  source: Le News
+  url: https://lenews.ch/2026/12/05/swiss-parliament-rejects-2027-federal-budget-but-shutdown-unlikely/
   good: false
   trending: false
   why: ''
   cat: ECONOMY
   visual:
     type: map
-    country: Belgium
-    place: Brussel
-    lat: 50.8503
-    lon: 4.3517
+    country: Switzerland
+    place: Bern
+    lat: 46.948
+    lon: 7.4474
     span: 12
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Parlament_Wien_abends.jpg/1280px-Parlament_Wien_abends.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Thomas Wolf , www.foto-tw.de · CC BY-SA 3.0 de · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Parlament_Wien_abends.jpg
+    query: parliament building
   chart_check:
-    result: 'not used: a size comparison needs 2–4 amounts'
-- title: Perumahan, Migrasi, dan Gaza Warnai Pemilu Penentu di Spanyol pada Hari Minggu
-  source: EUobserver
-  url: https://euobserver.com/252246/from-housing-to-migration-gaza-renewables-and-the-far-right-the-bigger-picture-behind-spains-sunday-election/
+    result: 'not used: 7 isn''t in the article'
+- title: Pejabat Barat Sebut Rusia Bantu Iran Bangun Mesin Rudal Jarak Jauh yang Mampu Capai AS
+  source: The Gateway Pundit
+  url: https://www.thegatewaypundit.com/2026/12/russia-is-helping-iran-build-icbm-engines-that/
   good: false
   trending: false
   why: ''
-  cat: POLITICS
+  cat: CONFLICT
   visual:
     type: chart
     chart: bars
-    unit: '%'
+    unit: ''
     prefix: ''
-    decimals: 1
-    source: News report
-    hedge: false
-    title_en: Spain election polls (23 November)
+    decimals: 0
+    source: Defense Intelligence Agency
+    hedge: true
+    title_en: Projected ICBM fleet by 2035
     labels_en:
-    - People's Party (PP)
-    - Far-right Vox
-    - Socialist Party (PSOE)
-    - Frente Amplio + Podemos
+    - Iran
+    - North Korea
     values:
-    - 31.4
-    - 17.9
-    - 29.1
-    - 6.8
-    title_id: Jajak pendapat pemilu Spanyol (23 November)
+    - 60
+    - 50
+    title_id: Proyeksi armada ICBM hingga 2035
     labels_id:
-    - Partai Rakyat (PP)
-    - Vox sayap kanan
-    - Partai Sosialis (PSOE)
-    - Frente Amplio + Podemos
+    - Iran
+    - Korea Utara
     fallback:
       type: map
-      country: Spain
-      place: Spanyol
-      lat: 40.4637
-      lon: -3.7492
+      country: Russia
+      place: Moskow
+      lat: 55.7558
+      lon: 37.6173
       span: 25
+      country2: Iran
+      place2: Teheran
+      lat2: 35.6892
+      lon2: 51.389
+      span2: 25
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Plok%C5%A1tin%C4%97_missile_base%2C_the_dome_covering_missile_silo%2C_2019.jpg/1280px-Plok%C5%A1tin%C4%97_missile_base%2C_the_dome_covering_missile_silo%2C_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: foundin_a_attic · CC BY 2.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Plok%C5%A1tin%C4%97_missile_base,_the_dome_covering_missile_silo,_2019.jpg
+    query: missile silo
   chart_check:
     result: ok
     template: bars
-- title: Eropa Dorong Teknologi Cloud Independen, tapi Raksasa Teknologi AS Masih Mendominasi
-  source: The Economic Times
-  url: https://economictimes.indiatimes.com/tech/artificial-intelligence/europes-cloud-sovereignty-push-gains-ground-but-us-hyperscalers-remain-dominant/articleshow/136098755.cms
+- title: Permintaan Solar Eropa Anjlok di Bawah Level Pandemi di Tengah Gangguan Pasokan Berkelanjutan
+  source: Natural News
+  url: https://www.naturalnews.com/2026-12-04-europes-energy-troubles-worsen-diesel-demand-falls.html
   good: false
   trending: false
-  why: ''
-  cat: TECH
+  why: Turunya permintaan solar berdampak langsung pada biaya bahan bakar dan transportasi sehari-hari.
+  cat: ENERGY
   visual:
-    type: chart
-    chart: slope
-    unit: '%'
-    prefix: ''
-    decimals: 0
-    source: News report
-    hedge: false
-    title_en: EU cloud provider market share
-    periods:
-    - '2017'
-    - '2022'
-    series:
-    - label_en: EU cloud providers
-      from: 29
-      to: 15
-      label_id: Penyedia cloud UE
-    - label_en: AWS, Azure, Google
-      from: null
-      to: 70
-      label_id: AWS, Azure, Google
-    highlight: 0
-    title_id: Pangsa pasar penyedia cloud UE
-    fallback:
-      type: map
-      country: Belgium
-      place: Brussel
-      lat: 50.8503
-      lon: 4.3517
-      span: 25
+    type: icon
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Rear_of_rack_at_NERSC_data_center_-_closeup.jpg/1280px-Rear_of_rack_at_NERSC_data_center_-_closeup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Derrick Coetzee from Berkeley, CA, USA · CC0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Rear_of_rack_at_NERSC_data_center_-_closeup.jpg
-    query: server rack data center
-  chart_check:
-    result: ok
-    template: slope
-- title: PBB dan Senegal Desak Aksi Regional untuk Tutup Jaringan Penyelundupan Migran
-  source: Africanews
-  url: https://www.africanews.com/2026/11/20/un-senegal-urge-regional-action-to-stop-migrant-traffickers/
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Dieselpump_Preem_Avesta.jpg/1280px-Dieselpump_Preem_Avesta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Calle Eklund/ V-wolf · CC BY 3.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Dieselpump_Preem_Avesta.jpg
+    query: fuel pump
+- title: Prancis dan Inggris Tingkatkan Sanksi terhadap Armada Bayangan Rusia
+  source: EUROPE SAYS
+  url: https://www.europesays.com/3421386/
   good: false
   trending: false
   why: ''
-  cat: SOCIETY
+  cat: WORLD
   visual:
     type: map
-    country: Senegal
-    place: Dakar
-    lat: 14.7167
-    lon: -17.4677
+    country: France
+    place: Paris
+    lat: 48.8566
+    lon: 2.3522
     span: 12
+    country2: United Kingdom
+    place2: London
+    lat2: 51.5074
+    lon2: -0.1278
+    span2: 12
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Cargo_ship_PONTIAC%2C_ENI_02320416%2C_MMSI_244660959._15-07-2024._%28actm.%29.jpg/1280px-Cargo_ship_PONTIAC%2C_ENI_02320416%2C_MMSI_244660959._15-07-2024._%28actm.%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Agnes Monkelbaan · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Cargo_ship_PONTIAC,_ENI_02320416,_MMSI_244660959._15-07-2024._(actm.).jpg
+    query: cargo ship
