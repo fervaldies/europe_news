@@ -1,100 +1,123 @@
-date: 2026-11-29
+date: 2026-12-06
 day: Sunday
 news:
-- title: Spanyol Gelar Pemilu Saat Kelompok Sayap Kanan Mendekati Kekuasaan
-  source: CNA
-  url: https://www.channelnewsasia.com/world/spain-election-far-right-pedro-sanchez-6590151
+- title: Rusia Bergerak Lebih Dekat ke Pipa Gas Kedua ke China Saat Eropa Putus Hubungan
+  source: OilPrice
+  url: https://oilprice.com/Energy/Natural-Gas/Russia-Nears-a-Second-Gas-Route-to-China-as-Europe-Closes-Its-Market.html
   good: false
   trending: false
-  why: Pemilihan tersebut dapat mengubah kebijakan nasional negara secara signifikan.
-  cat: POLITICS
+  why: Ini mengamankan pasokan energi alternatif dan mengubah jalur perdagangan global.
+  cat: ENERGY
   visual:
     type: map
-    country: Spain
-    place: Spanyol
-    lat: 40.4637
-    lon: -3.7492
+    country: Russia
+    place: Siberia
+    lat: 61.524
+    lon: 105.3188
     span: 25
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Voting_box_for_Senate_elections_in_Madrid.jpg/1280px-Voting_box_for_Senate_elections_in_Madrid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: LauraHale · CC BY-SA 3.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Voting_box_for_Senate_elections_in_Madrid.jpg
-    query: Madrid ballot box
-- title: Serangan Siber Hantam Layanan Daring Departemen Kesejahteraan Inggris
-  source: Business Standard
-  url: https://www.business-standard.com/world-news/cyberattack-hits-uk-pensions-and-welfare-department-s-online-services-126112801004_1.html
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Moscow%2C_caged_gas_pipeline_valve_in_Losiny_Ostrov_forest_%2831556365132%29.jpg/1280px-Moscow%2C_caged_gas_pipeline_valve_in_Losiny_Ostrov_forest_%2831556365132%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Gennady Grachev from Moscow, Russia · CC BY 2.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Moscow,_caged_gas_pipeline_valve_in_Losiny_Ostrov_forest_(31556365132).jpg
+    query: gas pipeline valve
+- title: Drone Rusia Meledak di Dekat Kerumunan Orang di Samping Pohon Natal Ukraina
+  source: Times Now
+  url: https://www.timesnownews.com/world/europe/russia-ukraine-war-updates-drone-explodes-crowd-ukraine-christmas-tree-watch-video-article-156620248
+  good: false
+  trending: false
+  why: ''
+  cat: CONFLICT
+  visual:
+    type: map
+    country: Ukraine
+    place: Ukraina
+    lat: 48.3794
+    lon: 31.1656
+    span: 12
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Old_red_brick_building_in_Haparanda_May2009_001.jpg/1280px-Old_red_brick_building_in_Haparanda_May2009_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Methem (Mikko J. Putkonen) · CC BY 3.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Old_red_brick_building_in_Haparanda_May2009_001.jpg
+    query: destroyed brick building
+  chart_check:
+    result: 'not used: a size comparison needs 2–4 amounts; 5 isn''t in the article; 2 isn''t in the article'
+- title: Uni Eropa Setujui Aplikasi Baru untuk Percepat Pemeriksaan Perbatasan di Seluruh Wilayah Schengen
+  source: Majorca Daily Bulletin
+  url: https://www.majorcadailybulletin.com/news/local/2026/12/01/147929/the-approves-the-creation-app-streamline-border-checks-within-the-schengen-area.html
+  good: false
+  trending: false
+  why: ''
+  cat: TRANSPORT
+  visual:
+    type: map
+    country: Belgium
+    place: Brussel
+    lat: 50.8503
+    lon: 4.3517
+    span: 12
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Passport_control_at_Bucharest_Airport_%2823rd_May_2024%29.jpg/1280px-Passport_control_at_Bucharest_Airport_%2823rd_May_2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Mtaylor848 · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Passport_control_at_Bucharest_Airport_(23rd_May_2024).jpg
+    query: airport passport control
+- title: Partai Sayap Kanan Spanyol Menang Mayoritas Parlemen dalam Pemilu Eropa
+  source: Fox News
+  url: https://www.foxnews.com/politics/spain-right-wing-victory-reshape-ties-trump-years-clashes-nato-iran
+  good: false
+  trending: false
+  why: ''
+  cat: POLITICS
+  visual:
+    type: chart
+    chart: bars
+    unit: seats
+    prefix: ''
+    decimals: 0
+    source: Fox News Digital
+    hedge: false
+    title_en: Spain parliamentary election seats
+    labels_en:
+    - People's Party
+    - Vox
+    - Total majority seats
+    values:
+    - 132
+    - 52
+    - 184
+    title_id: Kursi pemilihan parlemen Spanyol
+    labels_id:
+    - Partai Rakyat
+    - Vox
+    - Total kursi mayoritas
+    unit_id: kursi
+    fallback:
+      type: map
+      country: Spain
+      place: Madrid
+      lat: 40.4168
+      lon: -3.7038
+      span: 12
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Exterior_of_the_Hungarian_Parliament_Building-2.jpg/1280px-Exterior_of_the_Hungarian_Parliament_Building-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Yair-haklai · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Exterior_of_the_Hungarian_Parliament_Building-2.jpg
+    query: parliament building exterior
+  chart_check:
+    result: ok
+    template: bars
+- title: Kepala Intelijen Inggris Peringatkan Risiko Besar AI dan Serukan Saluran Darurat dengan China
+  source: NewsBreak
+  url: https://www.newsbreak.com/fox-news-510075/5050440337947-british-spy-chief-warns-of-potentially-catastrophic-risks-with-ai-calls-for-crisis-hotlines-with-china
   good: false
   trending: false
   why: ''
   cat: TECH
   visual:
-    type: map
-    country: United Kingdom
-    place: London
-    lat: 51.5074
-    lon: -0.1278
-    span: 12
+    type: icon
   photo:
     url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
     credit: Abigor · CC BY-SA 3.0 · Wikimedia Commons
     page: https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg
     query: computer server rack
-- title: Yunani Rogoh $174 Juta untuk Bisnis Kecil Demi Genjot AI
-  source: iefimerida
-  url: https://www.iefimerida.gr/english/greece-eu-laggard-ai-bets-174-million-small-businesses
-  good: false
-  trending: false
-  why: ''
-  cat: BUSINESS
-  visual:
-    type: map
-    country: Greece
-    place: Athena
-    lat: 37.9838
-    lon: 23.7275
-    span: 12
-  photo:
-    url: https://upload.wikimedia.org/wikipedia/commons/2/29/Modern_Office_Building_in_Brussels.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
-    credit: Ahmed Abouaiana · CC BY 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Modern_Office_Building_in_Brussels.jpg
-    query: modern office building
   chart_check:
-    result: 'not used: 20 isn''t in the article; 80 isn''t in the article'
-- title: Pria di Wina Unjuk Rasa Hentikan Kekerasan Terhadap Perempuan
-  source: Al Jazeera
-  url: https://www.aljazeera.com/news/2026/11/29/men-in-vienna-rally-against-violence-towards-women
-  good: false
-  trending: false
-  why: ''
-  cat: SOCIETY
-  visual:
-    type: map
-    country: Austria
-    place: Wina
-    lat: 48.2082
-    lon: 16.3738
-    span: 3
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Street_demo_in_Vienna_02.jpg/1280px-Street_demo_in_Vienna_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Sniper Zeta · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Street_demo_in_Vienna_02.jpg
-    query: Vienna street protest
-- title: Musim Salju Longsor Dimulai di Zugspitze Jerman dengan Peringatan Penyelamatan Darurat
-  source: Euronews
-  url: https://www.euronews.com/2026/11/28/avalanche-season-begins-on-germanys-zugspitze-as-experts-urge-swift-rescues
-  good: false
-  trending: false
-  why: ''
-  cat: WEATHER
-  visual:
-    type: map
-    country: Germany
-    place: Zugspitze
-    lat: 47.4211
-    lon: 10.9856
-    span: 3
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Vihren_%26_Kutelo_Pirin_Mountains_Bulgaria_2025.jpg/1280px-Vihren_%26_Kutelo_Pirin_Mountains_Bulgaria_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: kallerna · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Vihren_%26_Kutelo_Pirin_Mountains_Bulgaria_2025.jpg
-    query: snowy mountain peak
+    result: 'not used: 55 isn''t in the article'
