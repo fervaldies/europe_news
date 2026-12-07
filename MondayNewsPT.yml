@@ -1,124 +1,85 @@
-date: 2026-11-30
+date: 2026-12-07
 day: Monday
 news:
-- title: O que a derrota do primeiro-ministro espanhol Pedro Sánchez significa para a Europa, a OTAN e a política sobre Gaza
-  source: NDTV.com
-  url: https://www.ndtv.com/world-news/spain-general-elections-what-spain-pm-pedro-sanchezs-defeat-means-for-europe-nato-and-gaza-policy-12394725
+- title: Ataques russos em Zaporizhzhia ferem 24 pessoas, incluindo 3 crianças
+  source: Times Now
+  url: https://www.timesnownews.com/world/europe/russian-strikes-hit-ukraines-zaporizhzhia-24-injured-including-3-children-article-156625054
   good: false
   trending: false
   why: ''
-  cat: POLITICS
-  visual:
-    type: map
-    country: Spain
-    place: Madri
-    lat: 40.4168
-    lon: -3.7038
-    span: 6
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Government_of_Spain_Business_PERTE_Presentation_at_the_Palace_of_Moncloa_%28Madrid%2C_2022%29.jpg/1280px-Government_of_Spain_Business_PERTE_Presentation_at_the_Palace_of_Moncloa_%28Madrid%2C_2022%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Yurrr002 · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Government_of_Spain_Business_PERTE_Presentation_at_the_Palace_of_Moncloa_(Madrid,_2022).jpg
-    query: Moncloa Palace Madrid
-- title: Trump classifica proposta de cessar-fogo de Zelenskyy como progresso
-  source: Republic World
-  url: https://www.republicworld.com/world-news/trump-considers-zelenskyy-s-agreement-for-ceasefire-on-current-line-of-contact-as-progress-2026-11-30-142181
-  good: false
-  trending: false
-  why: Isso pode moldar o futuro da ajuda militar dos EUA à Ucrânia.
   cat: CONFLICT
   visual:
     type: map
     country: Ukraine
-    place: Kiev
-    lat: 50.4501
-    lon: 30.5234
-    span: 12
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Ukrainian_flag_on_a_car.png/1280px-Ukrainian_flag_on_a_car.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Ірина Бучнєва · CC0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Ukrainian_flag_on_a_car.png
-    query: Ukrainian flag
-- title: Maior empresa de tecnologia da Europa, SAP detecta atividade suspeita dias após planejar corte de 10.000 vagas
-  source: Times of India
-  url: https://timesofindia.indiatimes.com/technology/tech-news/just-a-day-after-reports-of-europes-largest-technology-company-sap-planning-to-cut-10000-jobs-company-says-we-have-identified-suspicious-activity-and-based-on-our-investigation-/articleshow/136240564.cms
-  good: false
-  trending: false
-  why: Isso afeta diretamente milhares de trabalhadores de tecnologia que enfrentam a perda de empregos.
-  cat: TECH
-  visual:
-    type: map
-    country: Germany
-    place: Walldorf
-    lat: 49.3039
-    lon: 8.6417
+    place: Zaporizhzhia
+    lat: 47.8388
+    lon: 35.1396
     span: 3
   photo:
-    url: https://upload.wikimedia.org/wikipedia/commons/2/29/Modern_Office_Building_in_Brussels.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
-    credit: Ahmed Abouaiana · CC BY 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Modern_Office_Building_in_Brussels.jpg
-    query: modern office building
-- title: Europa aposta alto em veículos de combate blindados CV90
-  source: EUROPE SAYS
-  url: https://www.europesays.com/3405673/
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Rocket-damaged_apartment_building_in_Kiryat_Malachi%2C_Israel_%28cropped%29.jpg/1280px-Rocket-damaged_apartment_building_in_Kiryat_Malachi%2C_Israel_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: The Israel Project · CC BY-SA 2.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Rocket-damaged_apartment_building_in_Kiryat_Malachi,_Israel_(cropped).jpg
+    query: damaged apartment building
+- title: Chefe do MI6 alerta que Rússia planeja aumentar desinformação na Europa
+  source: The Japan Times
+  url: https://www.japantimes.co.jp/news/2026/12/07/world/mi6-russia-disinformation-europe/
   good: false
   trending: false
   why: ''
-  cat: DEFENCE
+  cat: TECH
   visual:
-    type: chart
-    chart: bars
-    unit: vehicles
-    prefix: ''
-    decimals: 1
-    source: BAE Systems Hägglunds
-    hedge: false
-    title_en: CV90 vehicle acquisition quantities
-    labels_en:
-    - Sweden
-    - Finland
-    - Lithuania
-    values:
-    - 60
-    - 160
-    - 100
-    title_pt: Quantidades de aquisição de veículos CV90
-    labels_pt:
-    - Suécia
-    - Finlândia
-    - Lituânia
-    unit_pt: veículos
-    fallback:
-      type: map
-      country: Sweden
-      place: Suécia
-      lat: 60.1282
-      lon: 18.6435
-      span: 25
+    type: icon
+- title: Linha de frente da migração na Europa se desloca para Creta enquanto Grécia avalia congelamento de asilo
+  source: iefimerida
+  url: https://www.iefimerida.gr/english/europes-migration-front-line-shifts-crete-greece-threatens-new-asylum-freeze
+  good: false
+  trending: false
+  why: As mudanças nas regras de asilo afetam diretamente a segurança regional e os recursos.
+  cat: SOCIETY
+  visual:
+    type: map
+    country: Greece
+    place: Creta
+    lat: 35.2401
+    lon: 24.8093
+    span: 6
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Armored_Multi-Purpose_Vehicle_-_230921-O-WJ404-2116.jpg/1280px-Armored_Multi-Purpose_Vehicle_-_230921-O-WJ404-2116.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Kevin Larson · Public domain · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Armored_Multi-Purpose_Vehicle_-_230921-O-WJ404-2116.jpg
-    query: military armored vehicle
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/A_serene_view_of_a_Mediterranean_coastline_with_historic_architecture.jpg/1280px-A_serene_view_of_a_Mediterranean_coastline_with_historic_architecture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Torivah26 · CC0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:A_serene_view_of_a_Mediterranean_coastline_with_historic_architecture.jpg
+    query: mediterranean coastline
   chart_check:
-    result: ok
-    template: bars
-- title: CEO da ASML alerta EUA contra corte no fornecimento de chips para a China
-  source: Times of India
-  url: https://timesofindia.indiatimes.com/technology/tech-news/ceo-of-europes-biggest-tech-company-asml-warns-us-against-cutting-off-chip-supplies-to-china-you-dont-completely-frustrate-a-country-and-invite-that-country-to-/articleshow/136192776.cms
+    result: 'not used: a size comparison needs 2–4 amounts'
+- title: Chipre avança rumo ao espaço Schengen após aprovação de passaporte pela UE
+  source: The Economic Times
+  url: https://economictimes.indiatimes.com/nri/visit/cyprus-is-ready-to-join-the-schengen-area/articleshow/136412378.cms
+  good: false
+  trending: false
+  why: A aprovação de passaportes altera as regras de viagem para cidadãos que visitam a Europa.
+  cat: POLITICS
+  visual:
+    type: map
+    country: Cyprus
+    place: Chipre
+    lat: 35.1264
+    lon: 33.4299
+    span: 5
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/European_Union_Flag_%284768764591%29.jpg/1280px-European_Union_Flag_%284768764591%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Håkan Dahlström from Malmö, Sweden · CC BY 2.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:European_Union_Flag_(4768764591).jpg
+    query: european union flag
+- title: Estudante de intercâmbio britânico é morto em explosão massiva em Marselha
+  source: GB News
+  url: https://www.gbnews.com/news/british-foreign-exchange-student-killed-massive-explosion-marseille
   good: false
   trending: false
   why: ''
-  cat: TECH
+  cat: WORLD
   visual:
     type: map
-    country: Netherlands
-    place: Veldhoven
-    lat: 51.4167
-    lon: 5.4
+    country: France
+    place: Marselha
+    lat: 43.2965
+    lon: 5.3698
     span: 3
-  photo:
-    url: https://live.staticflickr.com/2301/2389301870_13334fbb9f_b.jpg
-    credit: BotheredByBees · CC BY 2.0 · Flickr
-    page: https://www.flickr.com/photos/87273935@N00/2389301870
-    query: computer microchip
