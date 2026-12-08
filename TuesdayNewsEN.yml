@@ -1,91 +1,100 @@
-date: 2026-12-01
+date: 2026-12-08
 day: Tuesday
 news:
-- title: AI demand boosts factories across Europe and Asia
-  source: Devdiscourse
-  url: https://www.devdiscourse.com/article/international/4014570-global-economy-ai-demand-fires-up-factories-in-most-of-europe-and-asia-in-november
+- title: The Pentagon considers halting Ukraine aid and pulling US troops from Europe over budget fights.
+  source: Moneycontrol
+  url: https://www.moneycontrol.com/world/pentagon-drafts-plan-to-halt-ukraine-aid-withdraw-us-troops-from-europe-amid-budget-standoff-report-article-14098436.html
   good: false
   trending: false
-  why: ''
-  cat: TECH
+  why: Reduces European security and alters global defense alliances.
+  cat: POLITICS
   visual:
-    type: icon
+    type: map
+    country: United States of America
+    place: The Pentagon
+    lat: 38.871
+    lon: -77.056
+    span: 12
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/H-PLC.jpg/1280px-H-PLC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Messung · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:H-PLC.jpg
-    query: computer processor factory
+    url: https://live.staticflickr.com/3580/3804071520_8e026520f3_b.jpg
+    credit: George M. Groutas · CC BY 2.0 · Flickr
+    page: https://www.flickr.com/photos/22083482@N03/3804071520
+    query: Pentagon building exterior
   chart_check:
-    result: 'not used: 0 isn''t in the article'
-- title: Zelenskyy discusses strong security guarantees with top NATO commander
-  source: Euronews
-  url: https://www.euronews.com/2026/12/01/concrete-security-guarantees-for-ukraine-discussed-with-top-nato-commander-zelenskyy-says
+    result: 'not used: 0.9 isn''t in the article'
+- title: Making a basic painkiller has become a major test of Europe's industrial strength.
+  source: Hindustan Times
+  url: https://www.hindustantimes.com/world-news/how-making-a-simple-painkiller-became-a-test-of-europe-s-industrial-might-101796698824753.html
+  good: false
+  trending: false
+  why: Threatens affordable local access to essential everyday medicines.
+  cat: BUSINESS
+  visual:
+    type: map
+    country: Germany
+    place: Europe
+    lat: 51.1657
+    lon: 10.4515
+    span: 25
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/INTERIOR_OF_THE_%22TZORI%22_PHARMACEUTICAL_FACTORY_IN_RAMAT_GAN%2C_PREPARING_TO_EXPORT_TO_ALEXANDRIA%2C_CAIRO_%26_BOMBAY_%D7%9E%D7%A4%D7%A2%D7%9C_%22%D7%A6%D7%95%D7%A8%D7%99%22_%D7%9C%D7%A8%D7%95%D7%A7%D7%97%D7%95%D7%AA_%D7%91%D7%A8%D7%9E%D7%AA_%D7%92%D7%9F%2C_%D7%94%D7%9E%D7%99%D7%99%D7%A6%D7%90_%D7%90%D7%AA_D403-187.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Zoltan Kluger · Public domain · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:INTERIOR_OF_THE_%22TZORI%22_PHARMACEUTICAL_FACTORY_IN_RAMAT_GAN,_PREPARING_TO_EXPORT_TO_ALEXANDRIA,_CAIRO_%26_BOMBAY_%D7%9E%D7%A4%D7%A2%D7%9C_%22%D7%A6%D7%95%D7%A8%D7%99%22_%D7%9C%D7%A8%D7%95%D7%A7%D7%97%D7%95%D7%AA_%D7%91%D7%A8%D7%9E%D7%AA_%D7%92%D7%9F,_%D7%94%D7%9E%D7%99%D7%99%D7%A6%D7%90_%D7%90%D7%AA_D403-187.jpg
+    query: pharmaceutical factory interior
+- title: Europe's migration front line shifts to Crete as Greece threatens a new asylum freeze.
+  source: iefimerida
+  url: https://www.iefimerida.gr/english/europes-migration-front-line-shifts-crete-greece-threatens-new-asylum-freeze
   good: false
   trending: false
   why: ''
-  cat: CONFLICT
+  cat: SOCIETY
   visual:
-    type: icon
-- title: Estonia closes its border with Russia amid the Ukraine war
-  source: NDTV.com
-  url: https://www.ndtv.com/world-news/estonia-closes-border-with-russia-over-ukraine-war-12398763
+    type: map
+    country: Greece
+    place: Crete
+    lat: 35.2401
+    lon: 24.8093
+    span: 12
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/A_serene_view_of_a_Mediterranean_coastline_with_historic_architecture.jpg/1280px-A_serene_view_of_a_Mediterranean_coastline_with_historic_architecture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Torivah26 · CC0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:A_serene_view_of_a_Mediterranean_coastline_with_historic_architecture.jpg
+    query: Mediterranean coastline
+- title: Cyprus moves closer to Schengen membership after winning EU passport approval.
+  source: The Economic Times
+  url: https://economictimes.indiatimes.com/nri/visit/cyprus-is-ready-to-join-the-schengen-area/articleshow/136412378.cms
   good: false
   trending: false
-  why: Border closures disrupt travel, trade, and regional security for everyday citizens.
+  why: ''
   cat: WORLD
   visual:
     type: map
-    country: Estonia
-    place: Narva
-    lat: 59.3785
-    lon: 28.1904
-    span: 3
+    country: Cyprus
+    place: Cyprus
+    lat: 35.1264
+    lon: 33.4299
+    span: 12
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Cau_Treo_intl_border_gate_checkpoint.jpg/1280px-Cau_Treo_intl_border_gate_checkpoint.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Phó Nháy · Public domain · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Cau_Treo_intl_border_gate_checkpoint.jpg
-    query: border checkpoint gate
-- title: Exovolt Energy acquires a majority stake in clean-energy firm my-PV
-  source: The Economic Times
-  url: https://economictimes.indiatimes.com/industry/renewables/exovolt-energy-acquires-majority-stake-in-my-pv-to-boost-clean-energy-solutions-in-europe/articleshow/136314164.cms
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Karlsruhe_Palace_Flag_of_Europe_2025-05-09_01.jpg/1280px-Karlsruhe_Palace_Flag_of_Europe_2025-05-09_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Entbert · CC BY 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Karlsruhe_Palace_Flag_of_Europe_2025-05-09_01.jpg
+    query: European Union flag
+- title: Sanchez's defeat puts the European future of Turkey's KAAN fighter jet at risk.
+  source: EUROPE SAYS
+  url: https://www.europesays.com/3412292/
   good: false
   trending: false
   why: ''
-  cat: BUSINESS
-  visual:
-    type: chart
-    chart: waffle
-    unit: '%'
-    prefix: ''
-    decimals: 0
-    source: Exovolt Energy
-    hedge: false
-    title_en: my-PV founders retention stake
-    labels_en:
-    - of my-PV retained by founders and existing shareholders
-    values:
-    - 20.0
-    fallback:
-      type: icon
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Thin_film_solar_on_standing_seam_metal_roof.png/1280px-Thin_film_solar_on_standing_seam_metal_roof.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Wikideas1 · CC0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Thin_film_solar_on_standing_seam_metal_roof.png
-    query: solar panels roof
-  chart_check:
-    result: ok
-    template: waffle
-- title: SAP hit by a cyberattack as hackers target employee GitHub tokens
-  source: Firstpost
-  url: https://www.firstpost.com/tech/sap-hit-by-cyberattack-amid-ai-push-hackers-may-have-compromised-employee-github-tokens-14063057.html
-  good: false
-  trending: false
-  why: Data breaches can expose personal information and disrupt daily digital services.
   cat: TECH
   visual:
-    type: icon
+    type: map
+    country: Turkey
+    place: Turkey
+    lat: 38.9637
+    lon: 35.2433
+    span: 25
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Network_switches_arranged_in_a_server_rack_with_visible_LED_lights_indicating_connection_status_and_power_levels.jpg/1280px-Network_switches_arranged_in_a_server_rack_with_visible_LED_lights_indicating_connection_status_and_power_levels.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Shixart1985 · CC BY 2.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Network_switches_arranged_in_a_server_rack_with_visible_LED_lights_indicating_connection_status_and_power_levels.jpg
-    query: server rack lights
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Dan_Clark_in_a_flight_suit_on_a_jet_fighter.jpg/1280px-Dan_Clark_in_a_flight_suit_on_a_jet_fighter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Dan Clark · CC BY-SA 2.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Dan_Clark_in_a_flight_suit_on_a_jet_fighter.jpg
+    query: fighter jet in flight
