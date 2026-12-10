@@ -1,140 +1,103 @@
-date: 2026-12-03
+date: 2026-12-10
 day: Thursday
 news:
-- title: El nuevo mapa del telescopio espacial Gaia revela miles de millones de estrellas en la Vía Láctea
-  source: PBS News
-  url: https://www.pbs.org/newshour/science/billions-of-stars-are-revealed-in-latest-map-of-the-milky-way-by-the-gaia-space-telescope
-  good: false
-  trending: false
-  why: ''
-  cat: SCIENCE
-  visual:
-    type: icon
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg/1280px-Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: NASA/JPL-Caltech/ESA/CXC/STScI · Public domain · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg
-    query: milky way stars
-- title: El secretario de Estado de EE. UU., Marco Rubio, advierte de que la guerra de Rusia en Ucrania podría extenderse a Europa
-  source: Australian Financial Review
-  url: https://www.afr.com/politics/federal/australia-news-live-updates-russian-war-threatens-to-spread-across-europe-us-warns-20261203-p61jd7
-  good: false
-  trending: false
-  why: La escalada de la guerra amenaza directamente la seguridad, la estabilidad y la seguridad cotidiana en Europa.
-  cat: CONFLICT
-  visual:
-    type: map
-    country: Ukraine
-    place: Ucrania
-    lat: 48.3794
-    lon: 31.1656
-    span: 25
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Ruin_of_Building_Destroyed_in_1988_Spitak_Earthquake_-_Gyumri_-_Armenia_-_01_%2819304141881%29_%282%29.jpg/1280px-Ruin_of_Building_Destroyed_in_1988_Spitak_Earthquake_-_Gyumri_-_Armenia_-_01_%2819304141881%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Adam Jones from Kelowna, BC, Canada · CC BY-SA 2.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Ruin_of_Building_Destroyed_in_1988_Spitak_Earthquake_-_Gyumri_-_Armenia_-_01_(19304141881)_(2).jpg
-    query: destroyed building ruin
-- title: Klingbeil, de Alemania, insta a Europa a trazar su propio rumbo en materia de inteligencia artificial
-  source: The Star
-  url: https://www.thestar.com.my/tech/tech-news/2026/12/03/germany039s-klingbeil-urges-europe-to-chart-own-course-on-ai
-  good: false
-  trending: false
-  why: ''
-  cat: TECH
-  visual:
-    type: map
-    country: Germany
-    place: Alemania
-    lat: 51.1657
-    lon: 10.4515
-    span: 12
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Datacenter_Server_Racks_%2822370909788%29.jpg/1280px-Datacenter_Server_Racks_%2822370909788%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Carl Lender from Sunrise, USA · CC BY 2.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg
-    query: server rack datacenter
-- title: Cómo una victoria de la derecha en España podría reconfigurar la política nacional y europea
-  source: The Indian Express
-  url: https://indianexpress.com/article/explained/explained-global/spain-election-right-wing-shift-vox-explained-10986451/
+- title: Politico designa a Zelenski como la persona más influyente de Europa
+  source: Ukrinform
+  url: https://www.ukrinform.net/rubric-polytics/4193660-politico-names-zelensky-europes-most-influential-person.html
   good: false
   trending: false
   why: ''
   cat: POLITICS
   visual:
-    type: chart
-    chart: bars
-    unit: ''
-    prefix: ''
-    decimals: 0
-    source: Associated Press
-    hedge: false
-    title_en: Spanish congress seats
-    labels_en:
-    - PP
-    - PSOE
-    values:
-    - 132
-    - 116
-    title_es: Escaños en el Congreso español
-    labels_es:
-    - PP
-    - PSOE
-    fallback:
-      type: map
-      country: Spain
-      place: España
-      lat: 40.4637
-      lon: -3.7492
-      span: 12
+    type: icon
+- title: Europa acuerda una moneda digital y allana el camino para un nuevo sistema de pago
+  source: The Local Spain
+  url: https://www.thelocal.es/20261210/digital-euro-deal-agreed-what-is-the-new-payment-system-for-europeans
+  good: false
+  trending: false
+  why: Cambia la forma en que los ciudadanos de toda Europa pagan sus compras cotidianas.
+  cat: ECONOMY
+  visual:
+    type: map
+    country: Belgium
+    place: Bruselas
+    lat: 50.8503
+    lon: 4.3517
+    span: 12
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/East_fa%C3%A7ade_of_Hungarian_Parliament_Building_%28Orsz%C3%A1gh%C3%A1z%29_at_twilight_%28composite_image%29.jpg/1280px-East_fa%C3%A7ade_of_Hungarian_Parliament_Building_%28Orsz%C3%A1gh%C3%A1z%29_at_twilight_%28composite_image%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Jules Verne Times Two · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:East_fa%C3%A7ade_of_Hungarian_Parliament_Building_(Orsz%C3%A1gh%C3%A1z)_at_twilight_(composite_image).jpg
-    query: parliament building facade
-  chart_check:
-    result: ok
-    template: bars
-- title: El Parlamento Europeo aprueba un nuevo acuerdo de comercio y cooperación con Suiza
-  source: Le News
-  url: https://lenews.ch/2026/11/27/european-parliament-approves-new-deal-with-switzerland/
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Participation_of_Paolo_Gentiloni%2C_Thierry_Breton%2C_and_Mairead_McGuinness%2C_on_roundtables_on_digital_euro_%28P-060392-00-13%29.jpg/1280px-Participation_of_Paolo_Gentiloni%2C_Thierry_Breton%2C_and_Mairead_McGuinness%2C_on_roundtables_on_digital_euro_%28P-060392-00-13%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Europäische Kommission - Audiovisueller Dienst, Xa · CC BY 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Participation_of_Paolo_Gentiloni,_Thierry_Breton,_and_Mairead_McGuinness,_on_roundtables_on_digital_euro_(P-060392-00-13).jpg
+    query: digital currency euro
+- title: Witkoff perfila las conversaciones de seguridad entre Ucrania, EE. UU. y Europa
+  source: Ukrinform
+  url: https://www.ukrinform.net/rubric-polytics/4193654-witkoff-outlines-ukraineuseuropean-talks-on-security-guarantees.html
+  good: false
+  trending: false
+  why: Afecta directamente a la seguridad regional y a las posibles vías hacia la paz.
+  cat: CONFLICT
+  visual:
+    type: map
+    country: Ukraine
+    place: Kiev
+    lat: 50.4501
+    lon: 30.5234
+    span: 25
+    country2: United States of America
+    place2: Washington
+    lat2: 38.8951
+    lon2: -77.0364
+- title: Un líder de Alternativa para Alemania (AfD) desafía la estrategia de aislamiento político del país ante una reunión clave
+  source: Devdiscourse
+  url: https://www.devdiscourse.com/article/international/4019222-afd-premier-challenges-germanys-firewall-ahead-of-state-leaders-meeting
   good: false
   trending: false
   why: ''
-  cat: ECONOMY
+  cat: POLITICS
+  visual:
+    type: map
+    country: Germany
+    place: Berlín
+    lat: 52.52
+    lon: 13.405
+    span: 12
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Bundestag_Deutschland_Reichstagsgeb%C3%A4ude_Berlin_Panorama.jpg/1280px-Bundestag_Deutschland_Reichstagsgeb%C3%A4ude_Berlin_Panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Norbert Nagel · CC BY-SA 3.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Bundestag_Deutschland_Reichstagsgeb%C3%A4ude_Berlin_Panorama.jpg
+    query: Bundestag building
+  chart_check:
+    result: 'not used: a size comparison needs 2–4 amounts; a quoted sentence isn''t in the article'
+- title: Spotify recorta 400 empleos a nivel global con la posibilidad de más despidos en el horizonte
+  source: Business Standard
+  url: https://www.business-standard.com/world-news/spotify-to-cut-400-jobs-globally-250-more-roles-could-be-affected-in-2027-126121000360_1.html
+  good: false
+  trending: false
+  why: ''
+  cat: BUSINESS
   visual:
     type: chart
-    chart: donut
-    unit: ''
+    chart: waffle
+    unit: '%'
     prefix: ''
     decimals: 0
-    source: European Parliament
+    source: Spotify
     hedge: false
-    title_en: Swiss trade agreement vote
+    title_en: Spotify global workforce reduction share
     labels_en:
-    - in favour
-    - against
-    - abstentions
+    - of its global workforce
     values:
-    - 584
-    - 13
-    - 60
-    title_es: Votación del acuerdo comercial suizo
+    - 5
+    title_es: Spotify global workforce reduction share
     labels_es:
-    - a favor
-    - en contra
-    - abstenciones
+    - de su plantilla global
     fallback:
-      type: map
-      country: Switzerland
-      place: Suiza
-      lat: 46.8182
-      lon: 8.2275
-      span: 12
+      type: icon
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Flag_of_Switzerland%2C_Swiss_Embassy_%28Yerevan%29_May_2018.jpg/1280px-Flag_of_Switzerland%2C_Swiss_Embassy_%28Yerevan%29_May_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Benoît Prieur · CC0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Flag_of_Switzerland,_Swiss_Embassy_(Yerevan)_May_2018.jpg
-    query: swiss flag building
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Illuminated_white_and_purple_facade_of_the_office_building_Rohm_Semiconductor_in_Kyoto%2C_Japan.jpg/1280px-Illuminated_white_and_purple_facade_of_the_office_building_Rohm_Semiconductor_in_Kyoto%2C_Japan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Basile Morin · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Illuminated_white_and_purple_facade_of_the_office_building_Rohm_Semiconductor_in_Kyoto,_Japan.jpg
+    query: office building
   chart_check:
     result: ok
-    template: donut
+    template: waffle

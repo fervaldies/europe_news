@@ -1,140 +1,103 @@
-date: 2026-12-03
+date: 2026-12-10
 day: Thursday
 news:
-- title: Peta terbaru teleskop luar angkasa Gaia ungkap miliaran bintang di Bima Sakti
-  source: PBS News
-  url: https://www.pbs.org/newshour/science/billions-of-stars-are-revealed-in-latest-map-of-the-milky-way-by-the-gaia-space-telescope
-  good: false
-  trending: false
-  why: ''
-  cat: SCIENCE
-  visual:
-    type: icon
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg/1280px-Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: NASA/JPL-Caltech/ESA/CXC/STScI · Public domain · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg
-    query: milky way stars
-- title: Menlu AS Marco Rubio peringatkan perang Rusia di Ukraina bisa meluas ke Eropa
-  source: Australian Financial Review
-  url: https://www.afr.com/politics/federal/australia-news-live-updates-russian-war-threatens-to-spread-across-europe-us-warns-20261203-p61jd7
-  good: false
-  trending: false
-  why: Eskalasi perang secara langsung mengancam keamanan, stabilitas, dan keselamatan sehari-hari di Eropa.
-  cat: CONFLICT
-  visual:
-    type: map
-    country: Ukraine
-    place: Ukraina
-    lat: 48.3794
-    lon: 31.1656
-    span: 25
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Ruin_of_Building_Destroyed_in_1988_Spitak_Earthquake_-_Gyumri_-_Armenia_-_01_%2819304141881%29_%282%29.jpg/1280px-Ruin_of_Building_Destroyed_in_1988_Spitak_Earthquake_-_Gyumri_-_Armenia_-_01_%2819304141881%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Adam Jones from Kelowna, BC, Canada · CC BY-SA 2.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Ruin_of_Building_Destroyed_in_1988_Spitak_Earthquake_-_Gyumri_-_Armenia_-_01_(19304141881)_(2).jpg
-    query: destroyed building ruin
-- title: Klingbeil dari Jerman desak Eropa tentukan arah sendiri soal AI
-  source: The Star
-  url: https://www.thestar.com.my/tech/tech-news/2026/12/03/germany039s-klingbeil-urges-europe-to-chart-own-course-on-ai
-  good: false
-  trending: false
-  why: ''
-  cat: TECH
-  visual:
-    type: map
-    country: Germany
-    place: Jerman
-    lat: 51.1657
-    lon: 10.4515
-    span: 12
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Datacenter_Server_Racks_%2822370909788%29.jpg/1280px-Datacenter_Server_Racks_%2822370909788%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Carl Lender from Sunrise, USA · CC BY 2.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg
-    query: server rack datacenter
-- title: Bagaimana kemenangan sayap kanan di Spanyol dapat ubah politik domestik dan lintas Eropa
-  source: The Indian Express
-  url: https://indianexpress.com/article/explained/explained-global/spain-election-right-wing-shift-vox-explained-10986451/
+- title: Politico Nobatkan Zelenskyy sebagai Tokoh Paling Berpengaruh di Eropa
+  source: Ukrinform
+  url: https://www.ukrinform.net/rubric-polytics/4193660-politico-names-zelensky-europes-most-influential-person.html
   good: false
   trending: false
   why: ''
   cat: POLITICS
   visual:
-    type: chart
-    chart: bars
-    unit: ''
-    prefix: ''
-    decimals: 0
-    source: Associated Press
-    hedge: false
-    title_en: Spanish congress seats
-    labels_en:
-    - PP
-    - PSOE
-    values:
-    - 132
-    - 116
-    title_id: Kursi kongres Spanyol
-    labels_id:
-    - PP
-    - PSOE
-    fallback:
-      type: map
-      country: Spain
-      place: Spanyol
-      lat: 40.4637
-      lon: -3.7492
-      span: 12
+    type: icon
+- title: Eropa Setujui Kesepakatan Mata Uang Digital dan Buka Jalan bagi Sistem Pembayaran Baru
+  source: The Local Spain
+  url: https://www.thelocal.es/20261210/digital-euro-deal-agreed-what-is-the-new-payment-system-for-europeans
+  good: false
+  trending: false
+  why: Ini mengubah cara orang di seluruh Eropa membayar pembelian sehari-hari.
+  cat: ECONOMY
+  visual:
+    type: map
+    country: Belgium
+    place: Brussel
+    lat: 50.8503
+    lon: 4.3517
+    span: 12
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/East_fa%C3%A7ade_of_Hungarian_Parliament_Building_%28Orsz%C3%A1gh%C3%A1z%29_at_twilight_%28composite_image%29.jpg/1280px-East_fa%C3%A7ade_of_Hungarian_Parliament_Building_%28Orsz%C3%A1gh%C3%A1z%29_at_twilight_%28composite_image%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Jules Verne Times Two · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:East_fa%C3%A7ade_of_Hungarian_Parliament_Building_(Orsz%C3%A1gh%C3%A1z)_at_twilight_(composite_image).jpg
-    query: parliament building facade
-  chart_check:
-    result: ok
-    template: bars
-- title: Parlemen Eropa setujui kesepakatan perdagangan dan kerja sama baru dengan Swiss
-  source: Le News
-  url: https://lenews.ch/2026/11/27/european-parliament-approves-new-deal-with-switzerland/
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Participation_of_Paolo_Gentiloni%2C_Thierry_Breton%2C_and_Mairead_McGuinness%2C_on_roundtables_on_digital_euro_%28P-060392-00-13%29.jpg/1280px-Participation_of_Paolo_Gentiloni%2C_Thierry_Breton%2C_and_Mairead_McGuinness%2C_on_roundtables_on_digital_euro_%28P-060392-00-13%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Europäische Kommission - Audiovisueller Dienst, Xa · CC BY 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Participation_of_Paolo_Gentiloni,_Thierry_Breton,_and_Mairead_McGuinness,_on_roundtables_on_digital_euro_(P-060392-00-13).jpg
+    query: digital currency euro
+- title: Witkoff Beberkan Pembicaraan Keamanan Antara Ukraina, AS, dan Eropa
+  source: Ukrinform
+  url: https://www.ukrinform.net/rubric-polytics/4193654-witkoff-outlines-ukraineuseuropean-talks-on-security-guarantees.html
+  good: false
+  trending: false
+  why: Ini berdampak langsung pada keamanan regional dan potensi jalur perdamaian.
+  cat: CONFLICT
+  visual:
+    type: map
+    country: Ukraine
+    place: Kyiv
+    lat: 50.4501
+    lon: 30.5234
+    span: 25
+    country2: United States of America
+    place2: Washington
+    lat2: 38.8951
+    lon2: -77.0364
+- title: Seorang Pemimpin AfD Tantang Strategi Isolasi Politik Jerman Jelang Pertemuan Besar
+  source: Devdiscourse
+  url: https://www.devdiscourse.com/article/international/4019222-afd-premier-challenges-germanys-firewall-ahead-of-state-leaders-meeting
   good: false
   trending: false
   why: ''
-  cat: ECONOMY
+  cat: POLITICS
+  visual:
+    type: map
+    country: Germany
+    place: Berlin
+    lat: 52.52
+    lon: 13.405
+    span: 12
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Bundestag_Deutschland_Reichstagsgeb%C3%A4ude_Berlin_Panorama.jpg/1280px-Bundestag_Deutschland_Reichstagsgeb%C3%A4ude_Berlin_Panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Norbert Nagel · CC BY-SA 3.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Bundestag_Deutschland_Reichstagsgeb%C3%A4ude_Berlin_Panorama.jpg
+    query: Bundestag building
+  chart_check:
+    result: 'not used: a size comparison needs 2–4 amounts; a quoted sentence isn''t in the article'
+- title: Spotify Pangkas 400 Pekerjaan Global dengan Potensi PHK Lanjutan
+  source: Business Standard
+  url: https://www.business-standard.com/world-news/spotify-to-cut-400-jobs-globally-250-more-roles-could-be-affected-in-2027-126121000360_1.html
+  good: false
+  trending: false
+  why: ''
+  cat: BUSINESS
   visual:
     type: chart
-    chart: donut
-    unit: ''
+    chart: waffle
+    unit: '%'
     prefix: ''
     decimals: 0
-    source: European Parliament
+    source: Spotify
     hedge: false
-    title_en: Swiss trade agreement vote
+    title_en: Spotify global workforce reduction share
     labels_en:
-    - in favour
-    - against
-    - abstentions
+    - of its global workforce
     values:
-    - 584
-    - 13
-    - 60
-    title_id: Pemungutan suara perjanjian perdagangan Swiss
+    - 5
+    title_id: Spotify global workforce reduction share
     labels_id:
-    - mendukung
-    - menolak
-    - golput
+    - dari total tenaga kerja globalnya
     fallback:
-      type: map
-      country: Switzerland
-      place: Swiss
-      lat: 46.8182
-      lon: 8.2275
-      span: 12
+      type: icon
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Flag_of_Switzerland%2C_Swiss_Embassy_%28Yerevan%29_May_2018.jpg/1280px-Flag_of_Switzerland%2C_Swiss_Embassy_%28Yerevan%29_May_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Benoît Prieur · CC0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Flag_of_Switzerland,_Swiss_Embassy_(Yerevan)_May_2018.jpg
-    query: swiss flag building
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Illuminated_white_and_purple_facade_of_the_office_building_Rohm_Semiconductor_in_Kyoto%2C_Japan.jpg/1280px-Illuminated_white_and_purple_facade_of_the_office_building_Rohm_Semiconductor_in_Kyoto%2C_Japan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Basile Morin · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Illuminated_white_and_purple_facade_of_the_office_building_Rohm_Semiconductor_in_Kyoto,_Japan.jpg
+    query: office building
   chart_check:
     result: ok
-    template: donut
+    template: waffle
