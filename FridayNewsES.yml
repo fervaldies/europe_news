@@ -1,105 +1,96 @@
-date: 2026-12-04
+date: 2026-12-11
 day: Friday
 news:
-- title: Millones de trabajadores españoles van a la huelga
-  source: Arkansas Online
-  url: https://www.arkansasonline.com/news/2026/nov/12/millions-of-spanish-workers-stage-strike/
+- title: El Reino Unido investiga una brecha de datos que expuso los detalles de pasaportes de miembros de la realeza y directores tecnológicos.
+  source: The News International
+  url: https://www.thenews.com.pk/latest/1427252-uk-probes-breach-exposing-passport-data-of-royals-tech-ceos
   good: false
   trending: false
-  why: Las huelgas interrumpen los viajes y servicios diarios de millones de ciudadanos.
-  cat: ECONOMY
-  visual:
-    type: map
-    country: Spain
-    place: España
-    lat: 40.4637
-    lon: -3.7492
-    span: 25
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/London_%2C_Westminster_-_Protesters_%5E_Signs_-_geograph.org.uk_-_2546831.jpg/1280px-London_%2C_Westminster_-_Protesters_%5E_Signs_-_geograph.org.uk_-_2546831.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Lewis Clarke · CC BY-SA 2.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:London_,_Westminster_-_Protesters_%5E_Signs_-_geograph.org.uk_-_2546831.jpg
-    query: protesters street signs
-- title: Alemania convoca al embajador ruso por un ataque cerca de su embajada en Kiev
-  source: EUROPE SAYS
-  url: https://www.europesays.com/3418323/
-  good: false
-  trending: false
-  why: Las tensiones diplomáticas con Rusia afectan la seguridad regional.
-  cat: CONFLICT
-  visual:
-    type: map
-    country: Germany
-    place: Berlín
-    lat: 52.52
-    lon: 13.405
-    span: 12
-    country2: Ukraine
-    place2: Kiev
-    lat2: 50.4501
-    lon2: 30.5234
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Capitol_Building_Full_View.jpg/1280px-Capitol_Building_Full_View.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Noclip · Public domain · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Capitol_Building_Full_View.jpg
-    query: government building exterior
-  chart_check:
-    result: 'not used: 0 isn''t in the article'
-- title: OpenAI lanza su agente de inteligencia artificial personal Dots en Europa
-  source: The Economic Times
-  url: https://economictimes.indiatimes.com/tech/artificial-intelligence/personal-ai-agents-arrive-in-eu-as-openai-launches-dots-in-europe/articleshow/136423694.cms
-  good: false
-  trending: false
-  why: ''
+  why: Los datos de tu pasaporte personal podrían quedar expuestos en filtraciones de datos.
   cat: TECH
   visual:
-    type: icon
+    type: map
+    country: United Kingdom
+    place: Londres
+    lat: 51.5074
+    lon: -0.1278
+    span: 12
   photo:
-    url: https://upload.wikimedia.org/wikipedia/commons/9/9c/Smartphone_screen_with_Land_Rover_apps.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
-    credit: Land Rover MENA · CC BY 2.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Smartphone_screen_with_Land_Rover_apps.jpg
-    query: smartphone app screen
-- title: La startup de ciberseguridad Aikido alcanza una valoración de 4.000 millones de dólares y se convierte en la más valiosa de Europa
-  source: TechCrunch
-  url: https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Arrvals_Passport_Control_large.jpg/1280px-Arrvals_Passport_Control_large.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Gvilava · Public domain · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Arrvals_Passport_Control_large.jpg
+    query: passport control desk
+- title: BAE Systems acaba de cerrar un contrato de 3.900 millones de libras con la RAF semanas después de anunciar recortes de empleo.
+  source: The Guardian
+  url: https://www.theguardian.com/business/2026/dec/11/bae-systems-wins-deal-with-raf-weeks-after-revealing-job-cut-plans
   good: false
   trending: false
   why: ''
   cat: BUSINESS
   visual:
-    type: chart
-    chart: bignum
-    unit: $
-    prefix: $
-    decimals: 1
-    source: Financial Times
-    hedge: false
-    title_en: Aikido hits four billion valuation
-    so_what_en: Europe's most valuable cybersecurity startup
-    value: 4
-    label_en: billion valuation
-    change_unit: '%'
-    previous: 1
-    change: 300
-    period_prev: January
-    title_es: Aikido alcanza una valoración de cuatro mil millones
-    label_es: valoración de mil millones
-    unit_es: $
-    period_prev_es: enero
-    so_what_es: La startup de ciberseguridad más valiosa de Europa
-    fallback:
-      type: icon
+    type: icon
   photo:
-    url: https://upload.wikimedia.org/wikipedia/commons/2/29/Modern_Office_Building_in_Brussels.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
-    credit: Ahmed Abouaiana · CC BY 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Modern_Office_Building_in_Brussels.jpg
-    query: modern office building
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/USS_Nimitz_Sailor_constructs_parts_for_fighter_jet_DVIDS88366.jpg/1280px-USS_Nimitz_Sailor_constructs_parts_for_fighter_jet_DVIDS88366.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Petty Officer 2nd Class VX-9 Visual Information Sp · Public domain · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:USS_Nimitz_Sailor_constructs_parts_for_fighter_jet_DVIDS88366.jpg
+    query: fighter jet manufacturing
   chart_check:
-    result: ok
-    template: bignum
-- title: Un perro rescatado de un accidente de tráfico por la policía emprende el viaje de vuelta a casa en Italia
-  source: ABC (Australian Broadcasting Corporation)
-  url: https://www.abc.net.au/news/2026-12-02/rescued-dog-grinch-returning-home-to-italy-wa-police/107449102
+    result: 'not used: a size comparison needs 2–4 amounts'
+- title: Una etapa de cohete chino en caída ofreció un espectáculo de luces sobre Portugal y Galicia.
+  source: Euronews
+  url: https://www.euronews.com/2026/12/11/chinese-cz-2f-rocket-stage-re-entry-spotted-over-portugal-and-galicia
+  good: false
+  trending: false
+  why: ''
+  cat: SCIENCE
+  visual:
+    type: map
+    country: Spain
+    place: Galicia
+    lat: 42.8782
+    lon: -8.5448
+    span: 6
+    country2: Portugal
+    place2: Portugal
+    lat2: 39.3999
+    lon2: -8.2245
+    span2: 6
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Night_Sky_from_Hawai%E2%80%98i_and_Chile_%28iotw2225c%29.jpg/1280px-Night_Sky_from_Hawai%E2%80%98i_and_Chile_%28iotw2225c%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: NOIRLab/NSF/AURA/ P. Horálek (Institute of Physics · CC BY 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Night_Sky_from_Hawai%E2%80%98i_and_Chile_(iotw2225c).jpg
+    query: night sky streak
+  chart_check:
+    result: 'not used: places not recognised for a map'
+- title: La inesperada conexión de Irán con el Mundial de España 2030 podría revolucionar el torneo.
+  source: Euro Weekly News
+  url: https://euroweeklynews.com/2026/12/10/what-iran-has-to-do-with-spains-2030-world-cup-may-surprise-football-fans/
+  good: false
+  trending: false
+  why: ''
+  cat: SPORT
+  visual:
+    type: map
+    country: Spain
+    place: Madrid
+    lat: 40.4168
+    lon: -3.7038
+    span: 12
+    country2: Iran
+    place2: Teherán
+    lat2: 35.6892
+    lon2: 51.389
+    span2: 25
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/View_of_August_27th_Stadium_Football_Pitch%2C_Damaturu%2C_Yobe_State.jpg/1280px-View_of_August_27th_Stadium_Football_Pitch%2C_Damaturu%2C_Yobe_State.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Escanor247 · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:View_of_August_27th_Stadium_Football_Pitch,_Damaturu,_Yobe_State.jpg
+    query: football stadium pitch
+  chart_check:
+    result: 'not used: places not recognised for a map'
+- title: LIPIOJOINT recibe la designación de producto sanitario innovador en Europa
+  source: The Manila Times
+  url: https://www.manilatimes.net/2026/12/11/tmt-newswire/globenewswire/lipiojoint-receives-breakthrough-medical-device-status-in-europe/2488052
   good: true
   trending: false
   why: ''
@@ -107,7 +98,9 @@ news:
   visual:
     type: icon
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/The_Black_Dog_car_park_-_geograph.org.uk_-_4061582.jpg/1280px-The_Black_Dog_car_park_-_geograph.org.uk_-_4061582.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: John Stephen · CC BY-SA 2.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:The_Black_Dog_car_park_-_geograph.org.uk_-_4061582.jpg
-    query: dog in car
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Right_Knee_Post-surgery_lateral_implant.jpg/1280px-Right_Knee_Post-surgery_lateral_implant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Unknown author Unknown author · Public domain · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Right_Knee_Post-surgery_lateral_implant.jpg
+    query: medical knee implant
+  chart_check:
+    result: 'not used: a size comparison needs 2–4 amounts'
