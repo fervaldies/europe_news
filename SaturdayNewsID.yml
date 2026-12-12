@@ -1,127 +1,113 @@
-date: 2026-12-05
+date: 2026-12-12
 day: Saturday
 news:
-- title: Finlandia Tutup Kantor Berita STT untuk Pertama Kalinya, Picu Kekhawatiran Keamanan Rusia
-  source: EUROPE SAYS
-  url: https://www.europesays.com/3421932/
+- title: Von Der Leyen dan PM Modi Konfirmasi Perjanjian Perdagangan Bebas UE-India Diteken Pekan Depan
+  source: Republic World
+  url: https://www.republicworld.com/world-news/this-is-fantastic-von-der-leyen-confirms-eu-india-fta-signing-with-pm-modi-next-week-2026-12-12-143118
   good: false
   trending: false
-  why: Penutupan media membatasi akses terhadap informasi keamanan independen di wilayah tersebut.
-  cat: POLITICS
+  why: Ini mengubah tarif dan aturan perdagangan untuk barang konsumsi sehari-hari.
+  cat: BUSINESS
   visual:
     type: map
-    country: Finland
-    place: Helsinki
-    lat: 60.1699
-    lon: 24.9384
-    span: 12
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Parlament_Wien_abends.jpg/1280px-Parlament_Wien_abends.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Thomas Wolf , www.foto-tw.de · CC BY-SA 3.0 de · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Parlament_Wien_abends.jpg
-    query: parliament building
-- title: Parlemen Swiss Tolak Anggaran 2027, tetapi Shutdown Pemerintahan Kecil Kemungkinan Terjadi
-  source: Le News
-  url: https://lenews.ch/2026/12/05/swiss-parliament-rejects-2027-federal-budget-but-shutdown-unlikely/
-  good: false
-  trending: false
-  why: ''
-  cat: ECONOMY
-  visual:
-    type: map
-    country: Switzerland
-    place: Bern
-    lat: 46.948
-    lon: 7.4474
-    span: 12
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Parlament_Wien_abends.jpg/1280px-Parlament_Wien_abends.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Thomas Wolf , www.foto-tw.de · CC BY-SA 3.0 de · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Parlament_Wien_abends.jpg
-    query: parliament building
-  chart_check:
-    result: 'not used: 7 isn''t in the article'
-- title: Pejabat Barat Sebut Rusia Bantu Iran Bangun Mesin Rudal Jarak Jauh yang Mampu Capai AS
-  source: The Gateway Pundit
-  url: https://www.thegatewaypundit.com/2026/12/russia-is-helping-iran-build-icbm-engines-that/
-  good: false
-  trending: false
-  why: ''
-  cat: CONFLICT
-  visual:
-    type: chart
-    chart: bars
-    unit: ''
-    prefix: ''
-    decimals: 0
-    source: Defense Intelligence Agency
-    hedge: true
-    title_en: Projected ICBM fleet by 2035
-    labels_en:
-    - Iran
-    - North Korea
-    values:
-    - 60
-    - 50
-    title_id: Proyeksi armada ICBM hingga 2035
-    labels_id:
-    - Iran
-    - Korea Utara
-    fallback:
-      type: map
-      country: Russia
-      place: Moskow
-      lat: 55.7558
-      lon: 37.6173
-      span: 25
-      country2: Iran
-      place2: Teheran
-      lat2: 35.6892
-      lon2: 51.389
-      span2: 25
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Plok%C5%A1tin%C4%97_missile_base%2C_the_dome_covering_missile_silo%2C_2019.jpg/1280px-Plok%C5%A1tin%C4%97_missile_base%2C_the_dome_covering_missile_silo%2C_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: foundin_a_attic · CC BY 2.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Plok%C5%A1tin%C4%97_missile_base,_the_dome_covering_missile_silo,_2019.jpg
-    query: missile silo
-  chart_check:
-    result: ok
-    template: bars
-- title: Permintaan Solar Eropa Anjlok di Bawah Level Pandemi di Tengah Gangguan Pasokan Berkelanjutan
-  source: Natural News
-  url: https://www.naturalnews.com/2026-12-04-europes-energy-troubles-worsen-diesel-demand-falls.html
-  good: false
-  trending: false
-  why: Turunya permintaan solar berdampak langsung pada biaya bahan bakar dan transportasi sehari-hari.
-  cat: ENERGY
-  visual:
-    type: icon
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Dieselpump_Preem_Avesta.jpg/1280px-Dieselpump_Preem_Avesta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Calle Eklund/ V-wolf · CC BY 3.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Dieselpump_Preem_Avesta.jpg
-    query: fuel pump
-- title: Prancis dan Inggris Tingkatkan Sanksi terhadap Armada Bayangan Rusia
-  source: EUROPE SAYS
-  url: https://www.europesays.com/3421386/
-  good: false
-  trending: false
-  why: ''
-  cat: WORLD
-  visual:
-    type: map
-    country: France
-    place: Paris
-    lat: 48.8566
-    lon: 2.3522
-    span: 12
-    country2: United Kingdom
-    place2: London
-    lat2: 51.5074
-    lon2: -0.1278
-    span2: 12
+    country: India
+    place: New Delhi
+    lat: 28.6139
+    lon: 77.209
+    span: 25
   photo:
     url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Cargo_ship_PONTIAC%2C_ENI_02320416%2C_MMSI_244660959._15-07-2024._%28actm.%29.jpg/1280px-Cargo_ship_PONTIAC%2C_ENI_02320416%2C_MMSI_244660959._15-07-2024._%28actm.%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
     credit: Agnes Monkelbaan · CC BY-SA 4.0 · Wikimedia Commons
     page: https://commons.wikimedia.org/wiki/File:Cargo_ship_PONTIAC,_ENI_02320416,_MMSI_244660959._15-07-2024._(actm.).jpg
-    query: cargo ship
+    query: cargo ship port
+- title: Lebih dari 300 Orang Terluka dalam Ledakan Besar di Pabrik Pertahanan Dekat Beograd
+  source: Times Now
+  url: https://www.timesnownews.com/world/europe/serbia-blast-more-than-300-injured-after-explosion-at-defence-factory-near-belgrade-article-156659101
+  good: false
+  trending: false
+  why: Ini menimbulkan risiko keselamatan langsung bagi penduduk yang tinggal di sekitar.
+  cat: CONFLICT
+  visual:
+    type: chart
+    chart: bignum
+    unit: ''
+    prefix: ''
+    decimals: 0
+    source: Times Now
+    hedge: false
+    title_en: Defense factory explosion injuries
+    value: 1300
+    label_en: injured
+    change_unit: pts
+    previous: 300
+    change: 1000
+    period_prev: first wave
+    title_id: Cedera ledakan pabrik pertahanan
+    label_id: cedera
+    period_prev_id: gelombang pertama
+    fallback:
+      type: map
+      country: Serbia
+      place: Belgrade
+      lat: 44.7866
+      lon: 20.4489
+      span: 3
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Exterior_of_the_Pacific_Beet_Sugar_factory_in_Visalia%2C_Tulare_County%2C_ca.1906_%28CHS-2453%29.jpg/1280px-Exterior_of_the_Pacific_Beet_Sugar_factory_in_Visalia%2C_Tulare_County%2C_ca.1906_%28CHS-2453%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Unknown author Unknown author · Public domain · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Exterior_of_the_Pacific_Beet_Sugar_factory_in_Visalia,_Tulare_County,_ca.1906_(CHS-2453).jpg
+    query: industrial factory smoke
+  chart_check:
+    result: ok
+    template: bignum
+- title: Mengenal Grogneur, Beruang AI yang Incar Nyaris Seluruh Politikus Prancis Kecuali David Lisnard
+  source: Euronews
+  url: https://www.euronews.com/2026/12/12/meet-grogneur-the-ai-bear-attacking-all-french-politicians-but-one-david-lisnard
+  good: false
+  trending: false
+  why: ''
+  cat: TECH
+  visual:
+    type: icon
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Artificial_Intelligence_%26_AI_%26_Machine_Learning.jpg/1280px-Artificial_Intelligence_%26_AI_%26_Machine_Learning.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: mikemacmarketing · CC BY 2.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Artificial_Intelligence_%26_AI_%26_Machine_Learning.jpg
+    query: artificial intelligence server
+  chart_check:
+    result: 'not used: a ranking needs 3+ places, each with a value (got 0)'
+- title: Legenda Prancis Hugo Lloris Umumkan Pensiun dari Sepak Bola Profesional
+  source: Times Now
+  url: https://www.timesnownews.com/sports/football/time-to-bring-my-career-to-an-end-france-legend-hugo-lloris-announces-retirement-article-156659165
+  good: false
+  trending: false
+  why: ''
+  cat: SPORT
+  visual:
+    type: icon
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Air_Force%E2%80%99s_Zahra_Friess_celebrates_a_goal_during_a_home_game_against_University_of_Denver_at_the_Academy%E2%80%99s_Cadet_Soccer_Stadium_in_Colorado_Springs%2C_Colorado%2C_August_14%2C_2025.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Dylan Smith · Public domain · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Air_Force%E2%80%99s_Zahra_Friess_celebrates_a_goal_during_a_home_game_against_University_of_Denver_at_the_Academy%E2%80%99s_Cadet_Soccer_Stadium_in_Colorado_Springs,_Colorado,_August_14,_2025.jpg
+    query: soccer stadium goal
+- title: Bagaimana Laptop NATO yang Dicuri Ungkap Pergulatan Terus-Menerus Eropa dengan Mata-Mata Rusia
+  source: The Telegraph
+  url: https://www.telegraph.co.uk/world-news/2026/12/11/stolen-nato-laptop-europe-russia-spy-dilemma/
+  good: false
+  trending: false
+  why: ''
+  cat: JUSTICE
+  visual:
+    type: map
+    country: Belgium
+    place: Brussels
+    lat: 50.8503
+    lon: 4.3517
+    span: 25
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Laptop_on_desk_book_stacks_%28Unsplash%29.jpg/1280px-Laptop_on_desk_book_stacks_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: freddie marriage fredmarriage · CC0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Laptop_on_desk_book_stacks_(Unsplash).jpg
+    query: laptop computer desk
+  chart_check:
+    result: 'not used: then vs now needs two dates and 1–3 things'
