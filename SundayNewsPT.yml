@@ -1,123 +1,102 @@
-date: 2026-12-06
+date: 2026-12-13
 day: Sunday
 news:
-- title: Rússia avança para um segundo gasoduto para a China enquanto a Europa corta laços
-  source: OilPrice
-  url: https://oilprice.com/Energy/Natural-Gas/Russia-Nears-a-Second-Gas-Route-to-China-as-Europe-Closes-Its-Market.html
-  good: false
-  trending: false
-  why: Garante o fornecimento alternativo de energia e altera as rotas comerciais globais.
-  cat: ENERGY
-  visual:
-    type: map
-    country: Russia
-    place: Sibéria
-    lat: 61.524
-    lon: 105.3188
-    span: 25
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Moscow%2C_caged_gas_pipeline_valve_in_Losiny_Ostrov_forest_%2831556365132%29.jpg/1280px-Moscow%2C_caged_gas_pipeline_valve_in_Losiny_Ostrov_forest_%2831556365132%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Gennady Grachev from Moscow, Russia · CC BY 2.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Moscow,_caged_gas_pipeline_valve_in_Losiny_Ostrov_forest_(31556365132).jpg
-    query: gas pipeline valve
-- title: Drone russo explode perto de multidão junto a árvore de Natal ucraniana
-  source: Times Now
-  url: https://www.timesnownews.com/world/europe/russia-ukraine-war-updates-drone-explodes-crowd-ukraine-christmas-tree-watch-video-article-156620248
-  good: false
-  trending: false
-  why: ''
-  cat: CONFLICT
-  visual:
-    type: map
-    country: Ukraine
-    place: Ucrânia
-    lat: 48.3794
-    lon: 31.1656
-    span: 12
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Old_red_brick_building_in_Haparanda_May2009_001.jpg/1280px-Old_red_brick_building_in_Haparanda_May2009_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Methem (Mikko J. Putkonen) · CC BY 3.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Old_red_brick_building_in_Haparanda_May2009_001.jpg
-    query: destroyed brick building
-  chart_check:
-    result: 'not used: a size comparison needs 2–4 amounts; 5 isn''t in the article; 2 isn''t in the article'
-- title: UE aprova novo aplicativo para acelerar controle de fronteiras no Espaço Schengen
-  source: Majorca Daily Bulletin
-  url: https://www.majorcadailybulletin.com/news/local/2026/12/01/147929/the-approves-the-creation-app-streamline-border-checks-within-the-schengen-area.html
-  good: false
-  trending: false
-  why: ''
-  cat: TRANSPORT
-  visual:
-    type: map
-    country: Belgium
-    place: Bruxelas
-    lat: 50.8503
-    lon: 4.3517
-    span: 12
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Passport_control_at_Bucharest_Airport_%2823rd_May_2024%29.jpg/1280px-Passport_control_at_Bucharest_Airport_%2823rd_May_2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Mtaylor848 · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Passport_control_at_Bucharest_Airport_(23rd_May_2024).jpg
-    query: airport passport control
-- title: Partido de direita da Espanha conquista maioria parlamentar nas eleições europeias
-  source: Fox News
-  url: https://www.foxnews.com/politics/spain-right-wing-victory-reshape-ties-trump-years-clashes-nato-iran
-  good: false
-  trending: false
-  why: ''
-  cat: POLITICS
-  visual:
-    type: chart
-    chart: bars
-    unit: seats
-    prefix: ''
-    decimals: 0
-    source: Fox News Digital
-    hedge: false
-    title_en: Spain parliamentary election seats
-    labels_en:
-    - People's Party
-    - Vox
-    - Total majority seats
-    values:
-    - 132
-    - 52
-    - 184
-    title_pt: Assentos na eleição parlamentar da Espanha
-    labels_pt:
-    - Partido Popular
-    - Vox
-    - Total de assentos para a maioria
-    unit_pt: assentos
-    fallback:
-      type: map
-      country: Spain
-      place: Madri
-      lat: 40.4168
-      lon: -3.7038
-      span: 12
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Exterior_of_the_Hungarian_Parliament_Building-2.jpg/1280px-Exterior_of_the_Hungarian_Parliament_Building-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Yair-haklai · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Exterior_of_the_Hungarian_Parliament_Building-2.jpg
-    query: parliament building exterior
-  chart_check:
-    result: ok
-    template: bars
-- title: Chefe de espionagem britânico alerta sobre grandes riscos da inteligência artificial e pede linhas diretas de crise com a China
-  source: NewsBreak
-  url: https://www.newsbreak.com/fox-news-510075/5050440337947-british-spy-chief-warns-of-potentially-catastrophic-risks-with-ai-calls-for-crisis-hotlines-with-china
+- title: Musqet lança novas ferramentas de IA empresarial no Reino Unido, na Europa e na América do Norte.
+  source: The Manila Times
+  url: https://www.manilatimes.net/2026/12/13/tmt-newswire/globenewswire/musqet-launches-musqet-agent-readiness-for-businesses-in-the-uk-europe-and-north-america/2489086
   good: false
   trending: false
   why: ''
   cat: TECH
   visual:
-    type: icon
+    type: map
+    country: United Kingdom
+    place: Reino Unido, Europa e América do Norte
+    lat: 51.5074
+    lon: -0.1278
+    span: 25
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Servers_in_a_Rack.jpg/1280px-Servers_in_a_Rack.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Abigor · CC BY-SA 3.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Servers_in_a_Rack.jpg
-    query: computer server rack
-  chart_check:
-    result: 'not used: 55 isn''t in the article'
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/SPNN_file_server_rack.jpg/1280px-SPNN_file_server_rack.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Myotus · CC BY 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:SPNN_file_server_rack.jpg
+    query: server rack technology
+- title: Como substâncias químicas eternas e tóxicas poluíram a famosa Riviera Italiana.
+  source: Euronews
+  url: https://www.euronews.com/2026/12/13/we-avoid-it-even-to-brush-our-teeth-how-forever-chemicals-infested-the-famed-italian-rivie
+  good: false
+  trending: false
+  why: A água e o solo contaminados ameaçam a saúde local e as indústrias pesqueiras regionais.
+  cat: CLIMATE
+  visual:
+    type: map
+    country: Italy
+    place: Riviera Italiana
+    lat: 44.307
+    lon: 9.227
+    span: 3
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Otranto_-_Coastal_landscape_-_05.jpg/1280px-Otranto_-_Coastal_landscape_-_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Benjamin Smith · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Otranto_-_Coastal_landscape_-_05.jpg
+    query: coastal Italian town
+- title: Apesar da retórica extremista, o partido AfD da Alemanha continua sua ascensão constante ao poder.
+  source: The Guardian
+  url: https://www.theguardian.com/news/2026/dec/13/saying-the-quiet-bit-out-loud-afds-blood-and-soil-outbursts-have-not-inhibited-its-rise-to-power
+  good: false
+  trending: false
+  why: ''
+  cat: POLITICS
+  visual:
+    type: map
+    country: Germany
+    place: Alemanha
+    lat: 51.1657
+    lon: 10.4515
+    span: 12
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Bundestag_Deutschland_Reichstagsgeb%C3%A4ude_Berlin_Panorama.jpg/1280px-Bundestag_Deutschland_Reichstagsgeb%C3%A4ude_Berlin_Panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Norbert Nagel · CC BY-SA 3.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Bundestag_Deutschland_Reichstagsgeb%C3%A4ude_Berlin_Panorama.jpg
+    query: Bundestag building
+- title: Donald Trump pressiona Zelenskyy a fazer acordo de paz com a Rússia em meio a negociações estagnadas.
+  source: CNBC TV18
+  url: https://www.cnbctv18.com/world/trump-zelenskyy-call-russia-ukraine-peace-deal-holiday-ceasefire-g20-20053556.htm
+  good: false
+  trending: false
+  why: Os termos de paz podem remodelar a segurança europeia e afetar o suprimento global de grãos.
+  cat: CONFLICT
+  visual:
+    type: map
+    country: Ukraine
+    place: Kiev
+    lat: 50.4501
+    lon: 30.5234
+    span: 25
+    country2: Russia
+    place2: Moscou
+    lat2: 55.7558
+    lon2: 37.6173
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Indiana_State_Capitol_dome_2.jpg/1280px-Indiana_State_Capitol_dome_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Daniel Schwen · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Indiana_State_Capitol_dome_2.jpg
+    query: state capitol dome
+- title: Grécia se transforma de nação periférica no principal polo energético da UE.
+  source: EUROPE SAYS
+  url: https://www.europesays.com/3437828/
+  good: false
+  trending: false
+  why: ''
+  cat: ENERGY
+  visual:
+    type: map
+    country: Greece
+    place: Grécia
+    lat: 39.0742
+    lon: 21.8243
+    span: 12
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/East_Devon_%2C_Solar_Panel_Farm_-_geograph.org.uk_-_3946973.jpg/1280px-East_Devon_%2C_Solar_Panel_Farm_-_geograph.org.uk_-_3946973.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Lewis Clarke · CC BY-SA 2.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:East_Devon_,_Solar_Panel_Farm_-_geograph.org.uk_-_3946973.jpg
+    query: solar panel farm
