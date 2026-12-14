@@ -1,85 +1,93 @@
-date: 2026-12-07
+date: 2026-12-14
 day: Monday
 news:
-- title: Ataques russos em Zaporizhzhia ferem 24 pessoas, incluindo 3 crianças
-  source: Times Now
-  url: https://www.timesnownews.com/world/europe/russian-strikes-hit-ukraines-zaporizhzhia-24-injured-including-3-children-article-156625054
+- title: Chefe da UE parabeniza Eisenkot, de Israel, e diz que Europa está pronta para reiniciar laços
+  source: Devdiscourse
+  url: https://www.devdiscourse.com/article/international/4020582-eus-von-der-leyen-congratulates-israels-eisenkot-says-europe-ready-to-reset-ties
   good: false
   trending: false
   why: ''
+  cat: POLITICS
+  visual:
+    type: map
+    country: Belgium
+    place: Bruxelas
+    lat: 50.8503
+    lon: 4.3517
+    span: 3
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Karlsruhe_Palace_Flag_of_Europe_2025-05-09_01.jpg/1280px-Karlsruhe_Palace_Flag_of_Europe_2025-05-09_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Entbert · CC BY 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Karlsruhe_Palace_Flag_of_Europe_2025-05-09_01.jpg
+    query: European Union flag
+- title: Noruega reabre canais com Moscou em meio a preocupações de segurança no Ártico e divisões europeias
+  source: EUROPE SAYS
+  url: https://www.europesays.com/3440780/
+  good: false
+  trending: false
+  why: A segurança ártica e as mudanças diplomáticas impactam diretamente a estabilidade e a segurança regional.
   cat: CONFLICT
   visual:
     type: map
-    country: Ukraine
-    place: Zaporizhzhia
-    lat: 47.8388
-    lon: 35.1396
-    span: 3
+    country: Norway
+    place: Oslo
+    lat: 59.9139
+    lon: 10.7522
+    span: 12
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Rocket-damaged_apartment_building_in_Kiryat_Malachi%2C_Israel_%28cropped%29.jpg/1280px-Rocket-damaged_apartment_building_in_Kiryat_Malachi%2C_Israel_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: The Israel Project · CC BY-SA 2.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Rocket-damaged_apartment_building_in_Kiryat_Malachi,_Israel_(cropped).jpg
-    query: damaged apartment building
-- title: Chefe do MI6 alerta que Rússia planeja aumentar desinformação na Europa
-  source: The Japan Times
-  url: https://www.japantimes.co.jp/news/2026/12/07/world/mi6-russia-disinformation-europe/
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Arctic_Landscape_%2848771988353%29.jpg/1280px-Arctic_Landscape_%2848771988353%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: USFWSAlaska · Public domain · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Arctic_Landscape_(48771988353).jpg
+    query: Arctic landscape
+- title: França vai guinar à esquerda enquanto os Verdes apoiam o radical de esquerda Mélenchon para a corrida presidencial de 2027
+  source: Times Now
+  url: https://www.timesnownews.com/world/europe/france-green-party-back-hard-leftist-jean-luc-melenchon-for-2027-presidential-race-article-156666969
+  good: false
+  trending: false
+  why: Mudanças na liderança francesa podem alterar as políticas econômicas e políticas europeias.
+  cat: POLITICS
+  visual:
+    type: map
+    country: France
+    place: Paris
+    lat: 48.8566
+    lon: 2.3522
+    span: 6
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/RF_emblem_with_French_flags%2C_Palais_des_Ducs%2C_Dijon%2C_2026.jpg/1280px-RF_emblem_with_French_flags%2C_Palais_des_Ducs%2C_Dijon%2C_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: DimiTalen · CC0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:RF_emblem_with_French_flags,_Palais_des_Ducs,_Dijon,_2026.jpg
+    query: French flag
+- title: Europa planeja programa de € 10 bilhões para capacidades lunares e espaciais independentes
+  source: Euronews
+  url: https://www.euronews.com/2026/12/13/europe-plans-10-billion-programme-for-autonomous-lunar-and-space-capacity
   good: false
   trending: false
   why: ''
   cat: TECH
   visual:
-    type: icon
-- title: Linha de frente da migração na Europa se desloca para Creta enquanto Grécia avalia congelamento de asilo
-  source: iefimerida
-  url: https://www.iefimerida.gr/english/europes-migration-front-line-shifts-crete-greece-threatens-new-asylum-freeze
-  good: false
-  trending: false
-  why: As mudanças nas regras de asilo afetam diretamente a segurança regional e os recursos.
-  cat: SOCIETY
-  visual:
     type: map
-    country: Greece
-    place: Creta
-    lat: 35.2401
-    lon: 24.8093
-    span: 6
+    country: France
+    place: Paris
+    lat: 48.8566
+    lon: 2.3522
+    span: 15
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/A_serene_view_of_a_Mediterranean_coastline_with_historic_architecture.jpg/1280px-A_serene_view_of_a_Mediterranean_coastline_with_historic_architecture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Torivah26 · CC0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:A_serene_view_of_a_Mediterranean_coastline_with_historic_architecture.jpg
-    query: mediterranean coastline
-  chart_check:
-    result: 'not used: a size comparison needs 2–4 amounts'
-- title: Chipre avança rumo ao espaço Schengen após aprovação de passaporte pela UE
-  source: The Economic Times
-  url: https://economictimes.indiatimes.com/nri/visit/cyprus-is-ready-to-join-the-schengen-area/articleshow/136412378.cms
-  good: false
-  trending: false
-  why: A aprovação de passaportes altera as regras de viagem para cidadãos que visitam a Europa.
-  cat: POLITICS
-  visual:
-    type: map
-    country: Cyprus
-    place: Chipre
-    lat: 35.1264
-    lon: 33.4299
-    span: 5
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/European_Union_Flag_%284768764591%29.jpg/1280px-European_Union_Flag_%284768764591%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Håkan Dahlström from Malmö, Sweden · CC BY 2.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:European_Union_Flag_(4768764591).jpg
-    query: european union flag
-- title: Estudante de intercâmbio britânico é morto em explosão massiva em Marselha
-  source: GB News
-  url: https://www.gbnews.com/news/british-foreign-exchange-student-killed-massive-explosion-marseille
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/First_NASA_ISINGLASS_rocket_launch.jpg/1280px-First_NASA_ISINGLASS_rocket_launch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: NASA · Public domain · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:First_NASA_ISINGLASS_rocket_launch.jpg
+    query: rocket launch
+- title: Mercedes-Benz VLE obtém classificação máxima de segurança de 5 estrelas nos testes de colisão do Euro NCAP
+  source: NewsBytes
+  url: https://www.newsbytesapp.com/news/auto/mercedes-benz-vle-tops-euro-ncap-crash-avoidance-score-with-5-stars/tldr
   good: false
   trending: false
   why: ''
-  cat: WORLD
+  cat: TRANSPORT
   visual:
-    type: map
-    country: France
-    place: Marselha
-    lat: 43.2965
-    lon: 5.3698
-    span: 3
+    type: icon
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/1951_Nash-Healey_luxury_sports_gran_turismo_car_at_Rambler_Ranch_4of6.jpg/1280px-1951_Nash-Healey_luxury_sports_gran_turismo_car_at_Rambler_Ranch_4of6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: CZmarlin — Christopher Ziemnowicz, a photo credit  · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:1951_Nash-Healey_luxury_sports_gran_turismo_car_at_Rambler_Ranch_4of6.jpg
+    query: luxury car interior
