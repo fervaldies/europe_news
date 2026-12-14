@@ -23,7 +23,18 @@ jobs:
         id: day
         run: echo "DAY_NAME=$(date +%A)" >> $GITHUB_OUTPUT
 
+      # 14 Dec 2026: the Telegram bot starts this job on time; GitHub's own schedule now runs ~15 h late. When that
+      # late run finds today's news already there, it stops (no second fetch, no extra AI cost, nothing overwritten).
+      - name: Already fetched today?
+        id: done
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] && grep -q "^date: $(date -u +%F)" "${{ steps.day.outputs.DAY_NAME }}NewsEN.yml" 2>/dev/null; then
+            echo "skip=true" >> $GITHUB_OUTPUT
+            echo "Today's news is already there — skipped"
+          fi
+
       - name: Fetch and create news files
+        if: steps.done.outputs.skip != 'true'
         env:
           GNEWS_API_KEY: ${{ secrets.GNEWS_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -33,6 +44,7 @@ jobs:
         run: python fetch_news.py "${{ steps.day.outputs.DAY_NAME }}"
 
       - name: Commit and push files
+        if: steps.done.outputs.skip != 'true'
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
