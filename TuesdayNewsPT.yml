@@ -1,100 +1,92 @@
-date: 2026-12-08
+date: 2026-12-15
 day: Tuesday
 news:
-- title: O Pentágono considera interromper ajuda à Ucrânia e retirar tropas dos EUA da Europa por disputas orçamentárias.
-  source: Moneycontrol
-  url: https://www.moneycontrol.com/world/pentagon-drafts-plan-to-halt-ukraine-aid-withdraw-us-troops-from-europe-amid-budget-standoff-report-article-14098436.html
+- title: Líderes do G20 divergem sobre regras de IA e aparição virtual de Putin em resort de Trump na Flórida
+  source: Euronews
+  url: https://www.euronews.com/2026/12/14/europe-tonight-g20-leaders-clash-over-ai-regulation-and-putins-virtual-presence-at-trumps-
   good: false
   trending: false
-  why: Reduz a segurança europeia e altera as alianças globais de defesa.
+  why: As regras globais de IA impactam a segurança, a privacidade e o acesso à tecnologia para todos.
   cat: POLITICS
   visual:
-    type: map
-    country: United States of America
-    place: O Pentagono
-    lat: 38.871
-    lon: -77.056
-    span: 12
+    type: icon
   photo:
-    url: https://live.staticflickr.com/3580/3804071520_8e026520f3_b.jpg
-    credit: George M. Groutas · CC BY 2.0 · Flickr
-    page: https://www.flickr.com/photos/22083482@N03/3804071520
-    query: Pentagon building exterior
-  chart_check:
-    result: 'not used: 0.9 isn''t in the article'
-- title: Fabricar um analgésico básico tornou-se um grande teste para a força industrial da Europa.
-  source: Hindustan Times
-  url: https://www.hindustantimes.com/world-news/how-making-a-simple-painkiller-became-a-test-of-europe-s-industrial-might-101796698824753.html
+    url: https://upload.wikimedia.org/wikipedia/commons/a/a1/PhotonQ-Demis_Hassabis_on_Artificial_Playful_Intelligence_%2815366514658%29_%282%29.jpg
+    credit: PhOtOnQuAnTiQuE from Earth France · CC BY-SA 2.0 · Wikimedia
+    page: https://commons.wikimedia.org/w/index.php?curid=59031104
+    query: artificial intelligence server
+- title: Inteligência do Reino Unido diz que Rússia provavelmente intensificará ataques à Ucrânia evitando conflito com a OTAN
+  source: Republic World
+  url: https://www.republicworld.com/global-news/russia-likely-to-escalate-attacks-on-ukraine-and-avoid-war-with-nato-uk-intelligence-says-2026-12-14-143287
+  good: false
+  trending: true
+  why: ''
+  cat: CONFLICT
+  visual:
+    type: map
+    country: Ukraine
+    place: Ucrânia
+    lat: 48.3794
+    lon: 31.1656
+    span: 25
+    country2: Russia
+    place2: Rússia
+    lat2: 61.524
+    lon2: 105.3188
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Radar_station_on_Russkiy_Island.jpg/1280px-Radar_station_on_Russkiy_Island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Karamanskaya · CC0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Radar_station_on_Russkiy_Island.jpg
+    query: military radar station
+- title: BCE redesenha notas de euro com rios e pássaros para substituir pontes e janelas
+  source: Euronews
+  url: https://www.euronews.com/2026/12/14/ecb-unveils-new-euro-banknotes-featuring-rivers-and-birds-to-replace-bridges-and-windows
   good: false
   trending: false
-  why: Ameaça o acesso local acessível a medicamentos essenciais do dia a dia.
-  cat: BUSINESS
+  why: ''
+  cat: ECONOMY
   visual:
     type: map
     country: Germany
-    place: Europa
+    place: Frankfurt
+    lat: 50.1109
+    lon: 8.6821
+    span: 12
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/20_and_50_Euro_banknote_straps_delivered_by_G4S.jpg/1280px-20_and_50_Euro_banknote_straps_delivered_by_G4S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: BrayLockBoy · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:20_and_50_Euro_banknote_straps_delivered_by_G4S.jpg
+    query: euro banknotes cash
+- title: Ecovacs vence batalha legal contra a Papst Licensing sobre patentes de aspiradores inteligentes
+  source: JUVE Patent
+  url: https://www.juve-patent.com/cases/ecovacs-fends-off-papst-licensing-in-upc-dispute-over-smart-vacuum-cleaners/
+  good: false
+  trending: false
+  why: ''
+  cat: BUSINESS
+  visual:
+    type: icon
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/UMAX_U-Smart_Robot_Vacuum_%2850757397567%29.jpg/1280px-UMAX_U-Smart_Robot_Vacuum_%2850757397567%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Jirka Matousek from Brussels Taipei Hong Kong Sing · CC BY 2.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:UMAX_U-Smart_Robot_Vacuum_(50757397567).jpg
+    query: smart robotic vacuum
+- title: Alemanha investe até US$ 5,3 bilhões em projetos industriais verdes para cortar emissões de carbono
+  source: Devdiscourse
+  url: https://www.devdiscourse.com/article/international/4020893-germany-earmarks-up-to-53-billion-for-new-carbon-cfds-across-13-industrial-projects
+  good: false
+  trending: false
+  why: ''
+  cat: CLIMATE
+  visual:
+    type: map
+    country: Germany
+    place: Alemanha
     lat: 51.1657
     lon: 10.4515
     span: 25
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/INTERIOR_OF_THE_%22TZORI%22_PHARMACEUTICAL_FACTORY_IN_RAMAT_GAN%2C_PREPARING_TO_EXPORT_TO_ALEXANDRIA%2C_CAIRO_%26_BOMBAY_%D7%9E%D7%A4%D7%A2%D7%9C_%22%D7%A6%D7%95%D7%A8%D7%99%22_%D7%9C%D7%A8%D7%95%D7%A7%D7%97%D7%95%D7%AA_%D7%91%D7%A8%D7%9E%D7%AA_%D7%92%D7%9F%2C_%D7%94%D7%9E%D7%99%D7%99%D7%A6%D7%90_%D7%90%D7%AA_D403-187.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Zoltan Kluger · Public domain · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:INTERIOR_OF_THE_%22TZORI%22_PHARMACEUTICAL_FACTORY_IN_RAMAT_GAN,_PREPARING_TO_EXPORT_TO_ALEXANDRIA,_CAIRO_%26_BOMBAY_%D7%9E%D7%A4%D7%A2%D7%9C_%22%D7%A6%D7%95%D7%A8%D7%99%22_%D7%9C%D7%A8%D7%95%D7%A7%D7%97%D7%95%D7%AA_%D7%91%D7%A8%D7%9E%D7%AA_%D7%92%D7%9F,_%D7%94%D7%9E%D7%99%D7%99%D7%A6%D7%90_%D7%90%D7%AA_D403-187.jpg
-    query: pharmaceutical factory interior
-- title: A linha de frente da migração na Europa desloca-se para Creta enquanto a Grécia ameaça um novo congelamento de asilo.
-  source: iefimerida
-  url: https://www.iefimerida.gr/english/europes-migration-front-line-shifts-crete-greece-threatens-new-asylum-freeze
-  good: false
-  trending: false
-  why: ''
-  cat: SOCIETY
-  visual:
-    type: map
-    country: Greece
-    place: Creta
-    lat: 35.2401
-    lon: 24.8093
-    span: 12
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/A_serene_view_of_a_Mediterranean_coastline_with_historic_architecture.jpg/1280px-A_serene_view_of_a_Mediterranean_coastline_with_historic_architecture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Torivah26 · CC0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:A_serene_view_of_a_Mediterranean_coastline_with_historic_architecture.jpg
-    query: Mediterranean coastline
-- title: Chipre aproxima-se da adesão ao Espaço Schengen após conquistar aprovação de passaporte da UE.
-  source: The Economic Times
-  url: https://economictimes.indiatimes.com/nri/visit/cyprus-is-ready-to-join-the-schengen-area/articleshow/136412378.cms
-  good: false
-  trending: false
-  why: ''
-  cat: WORLD
-  visual:
-    type: map
-    country: Cyprus
-    place: Chipre
-    lat: 35.1264
-    lon: 33.4299
-    span: 12
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Karlsruhe_Palace_Flag_of_Europe_2025-05-09_01.jpg/1280px-Karlsruhe_Palace_Flag_of_Europe_2025-05-09_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Entbert · CC BY 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Karlsruhe_Palace_Flag_of_Europe_2025-05-09_01.jpg
-    query: European Union flag
-- title: A derrota de Sánchez coloca em risco o futuro europeu do caça KAAN da Turquia.
-  source: EUROPE SAYS
-  url: https://www.europesays.com/3412292/
-  good: false
-  trending: false
-  why: ''
-  cat: TECH
-  visual:
-    type: map
-    country: Turkey
-    place: Turquia
-    lat: 38.9637
-    lon: 35.2433
-    span: 25
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Dan_Clark_in_a_flight_suit_on_a_jet_fighter.jpg/1280px-Dan_Clark_in_a_flight_suit_on_a_jet_fighter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Dan Clark · CC BY-SA 2.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Dan_Clark_in_a_flight_suit_on_a_jet_fighter.jpg
-    query: fighter jet in flight
+    url: https://upload.wikimedia.org/wikipedia/commons/b/bc/Wind_Turbine_Factory_on_the_banks_of_the_Tees_%28geograph_4017864%29.jpg
+    credit: Ian S · CC BY-SA 2.0 · Wikimedia
+    page: https://commons.wikimedia.org/w/index.php?curid=46998835
+    query: wind turbine factory
