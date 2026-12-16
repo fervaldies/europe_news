@@ -1,122 +1,123 @@
-date: 2026-12-09
+date: 2026-12-16
 day: Wednesday
 news:
-- title: El aumento de las tensiones lleva a Moscú a lanzar amenazas nucleares y a Trump a emitir un ultimátum sobre la OTAN
-  source: Proto Thema
-  url: https://en.protothema.gr/2026/12/09/new-escalation-between-russia-and-europe-nuclear-threats-from-moscow-fears-of-an-attack-on-nato-and-trumps-ultimatum/
+- title: Un nuevo acuerdo espacial respaldado por Italia impulsará la independencia de Europa en órbita.
+  source: The Star
+  url: https://www.thestar.com.my/tech/tech-news/2026/12/15/iceye-avio-deal-with-stronger-leonardo-role-will-boost-europe039s-space-autonomy-italy-says
   good: false
   trending: false
-  why: Las amenazas nucleares y los ultimatos amenazan directamente la seguridad y la estabilidad globales.
+  why: Asegura el acceso europeo a tecnología espacial y de satélites vital.
+  cat: SCI
+  visual:
+    type: map
+    country: Italy
+    place: Italia
+    lat: 41.8719
+    lon: 12.5674
+    span: 25
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/North_America_from_low_orbiting_satellite_Suomi_NPP.jpg/1280px-North_America_from_low_orbiting_satellite_Suomi_NPP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: NASA/NOAA/GSFC/Suomi NPP/VIIRS/Norman Kuring · Public domain · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:North_America_from_low_orbiting_satellite_Suomi_NPP.jpg
+    query: satellite in orbit
+- title: Ucrania y Rusia preparan el mayor canje de prisioneros de la guerra con 3.404 cautivos en dos días.
+  source: Times Now
+  url: https://www.timesnownews.com/world/europe/3404-prisoners-two-days-ukraine-and-russia-prepare-for-biggest-pow-swap-of-war-article-156678710
+  good: false
+  trending: false
+  why: Miles de soldados y civiles detenidos finalmente podrán regresar a casa.
   cat: CONFLICT
   visual:
-    type: map
-    country: Russia
-    place: Moscú
-    lat: 55.7558
-    lon: 37.6173
-    span: 25
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Vista_general_del_Kremlin%2C_Mosc%C3%BA%2C_Rusia%2C_2016-10-03%2C_DD_18-19_HDR.jpg/1280px-Vista_general_del_Kremlin%2C_Mosc%C3%BA%2C_Rusia%2C_2016-10-03%2C_DD_18-19_HDR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Diego Delso · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Vista_general_del_Kremlin,_Mosc%C3%BA,_Rusia,_2016-10-03,_DD_18-19_HDR.jpg
-    query: Kremlin Moscow
-- title: La crisis de la vivienda en Europa obliga a una de cada cinco personas a retrasar la paternidad
-  source: Euronews
-  url: https://www.euronews.com/2026/12/09/europes-housing-affordability-crisis-forces-one-in-five-to-delay-having-children
-  good: false
-  trending: false
-  why: La escasez de vivienda impide directamente que los jóvenes formen una familia.
-  cat: SOCIETY
-  visual:
     type: chart
-    chart: waffle
-    unit: '%'
+    chart: scale
+    unit: ''
     prefix: ''
-    decimals: 1
-    source: REMAX
+    decimals: 0
+    source: Times Now
     hedge: false
-    title_en: Delaying children until buying home
-    labels_en:
-    - of respondents putting off children
-    - of 18 to 34 year olds
-    values:
-    - 21.0
-    - 32.0
-    title_es: Posponer los hijos hasta comprar una casa
-    labels_es:
-    - de encuestados que posponen tener hijos
-    - de jóvenes de 18 a 34 años
+    title_en: Prisoner exchange numbers
+    so_what_en: Largest POW Exchange Since Russia's Invasion In 2022
+    items:
+    - label_en: Total prisoners
+      value: 3404
+      label_es: Prisioneros totales
+    - label_en: Each side
+      value: 1702
+      label_es: Cada bando
+    - label_en: First phase each side
+      value: 501
+      label_es: Primera fase cada bando
+    highlight: 3404
+    title_es: Cifras de intercambio de prisioneros
+    so_what_es: El mayor canje de prisioneros de guerra desde la invasión de Rusia en 2022
     fallback:
-      type: map
-      country: France
-      place: Europa
-      lat: 54.526
-      lon: 15.2551
-      span: 25
+      type: number
+      number: '3404'
+      label: cautivos para intercambiar
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Apartment_buildings_on_the_bank_of_East_River%2C_Manhattan%2C_New_York_City%2C_20231001_1104_1010.jpg/1280px-Apartment_buildings_on_the_bank_of_East_River%2C_Manhattan%2C_New_York_City%2C_20231001_1104_1010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Jakub Hałun · CC BY 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Apartment_buildings_on_the_bank_of_East_River,_Manhattan,_New_York_City,_20231001_1104_1010.jpg
-    query: apartment buildings city
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Empty_Hallways_-_A_Prison_Perspective.jpg/1280px-Empty_Hallways_-_A_Prison_Perspective.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Bambiwa · CC BY 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Empty_Hallways_-_A_Prison_Perspective.jpg
+    query: empty prison cell
   chart_check:
     result: ok
-    template: waffle
-- title: Cómo las profundas divisiones en el centro y la izquierda política de Francia podrían ayudar a Marine Le Pen a ganar en 2027
-  source: Times Now
-  url: https://www.timesnownews.com/world/europe/frances-2027-election-why-divisions-in-centre-left-could-benefit-marine-le-pen-article-156634546
-  good: false
-  trending: false
-  why: ''
-  cat: POLITICS
-  visual:
-    type: map
-    country: France
-    place: Francia
-    lat: 46.6034
-    lon: 1.8883
-    span: 25
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Parliament_House_Canberra_on_16_November_2015%2C_commemorating_Paris_attacks.JPG/1280px-Parliament_House_Canberra_on_16_November_2015%2C_commemorating_Paris_attacks.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Grahamec · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Parliament_House_Canberra_on_16_November_2015,_commemorating_Paris_attacks.JPG
-    query: Paris parliament building
-- title: Un nuevo acuerdo comercial entre India y la UE abrirá casi todos los mercados, pero el éxito depende de una rápida aplicación
-  source: Devdiscourse
-  url: https://www.devdiscourse.com/article/business/4018646-india-eu-fta-to-liberalise-nearly-all-trade-implementation-key-to-unlocking-opportunities-eu-envoy
+    template: scale
+- title: Los eurodiputados respaldan las normas de producción local para las industrias europeas.
+  source: The Local Spain
+  url: https://www.thelocal.es/20261215/eu-lawmakers-back-made-in-europe-rules-for-industry
   good: false
   trending: false
   why: ''
   cat: BUSINESS
   visual:
     type: map
-    country: India
-    place: India
-    lat: 20.5937
-    lon: 78.9629
-    span: 25
+    country: Belgium
+    place: Parlamento Europeo
+    lat: 50.843
+    lon: 4.376
+    span: 12
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Cargo_ship_RUDAN-D%2C_ENI_-_MMSI%2C_02324191._15-07-2024._%28actm.%29_02.jpg/1280px-Cargo_ship_RUDAN-D%2C_ENI_-_MMSI%2C_02324191._15-07-2024._%28actm.%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Agnes Monkelbaan · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Cargo_ship_RUDAN-D,_ENI_-_MMSI,_02324191._15-07-2024._(actm.)_02.jpg
-    query: cargo ship port
-  chart_check:
-    result: 'not used: the shares add up to 196%, not 100%'
-- title: Las reformas del mercado de carbono de la UE desatan un intenso debate sobre la protección de las industrias locales
-  source: EUROPE SAYS
-  url: https://www.europesays.com/3430622/
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/001_Car_factory_assembly_line_-_Opel_factory_in_Gliwice%2C_Poland.jpg/1280px-001_Car_factory_assembly_line_-_Opel_factory_in_Gliwice%2C_Poland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Marek Ślusarczyk ( Tupungato ) Photo portfolio · CC BY 3.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:001_Car_factory_assembly_line_-_Opel_factory_in_Gliwice,_Poland.jpg
+    query: factory assembly line
+- title: Los nuevos billetes con motivos de fauna silvestre debutarán en toda Europa para 2031.
+  source: NewsBytes
+  url: https://www.newsbytesapp.com/news/world/euro-banknotes-to-feature-wildlife-including-kingfishers-and-white-storks/story
   good: false
-  trending: false
+  trending: true
   why: ''
-  cat: CLIMATE
+  cat: ECONOMY
   visual:
     type: map
-    country: Belgium
-    place: Bruselas
-    lat: 50.8503
-    lon: 4.3517
+    country: Germany
+    place: Europa
+    lat: 54.526
+    lon: 15.2551
     span: 25
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Exterior_of_the_Pacific_Beet_Sugar_factory_in_Visalia%2C_Tulare_County%2C_ca.1906_%28CHS-2453%29.jpg/1280px-Exterior_of_the_Pacific_Beet_Sugar_factory_in_Visalia%2C_Tulare_County%2C_ca.1906_%28CHS-2453%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Unknown author Unknown author · Public domain · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Exterior_of_the_Pacific_Beet_Sugar_factory_in_Visalia,_Tulare_County,_ca.1906_(CHS-2453).jpg
-    query: industrial factory smoke
+    url: https://upload.wikimedia.org/wikipedia/commons/2/27/10_-_hands_shaking_with_euro_bank_notes_inside_handshake_-_royalty_free%2C_without_copyright%2C_public_domain_photo_image_01.JPG
+    credit: Kiwiev · CC0 · Wikimedia
+    page: https://commons.wikimedia.org/w/index.php?curid=36791013
+    query: euro bank notes
+- title: Europa está construyendo el euro digital dentro de un centro de datos italiano fortificado.
+  source: TNW
+  url: https://thenextweb.com/news/digital-euro-bank-of-italy-data-centre
+  good: false
+  trending: true
+  why: ''
+  cat: TECH
+  visual:
+    type: map
+    country: Italy
+    place: Italia
+    lat: 41.8719
+    lon: 12.5674
+    span: 25
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/NOIRLab_HQ_Server_Racks_%286V6A0395-CC%29.jpg/1280px-NOIRLab_HQ_Server_Racks_%286V6A0395-CC%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: NOIRLab/NSF/AURA/T. Slovinský · CC BY 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:NOIRLab_HQ_Server_Racks_(6V6A0395-CC).jpg
+    query: server room racks
+  chart_check:
+    result: 'not used: 1.3e+07 isn''t in the article'
