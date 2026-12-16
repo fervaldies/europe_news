@@ -1,123 +1,110 @@
 date: 2026-12-16
 day: Wednesday
 news:
-- title: Un nuevo acuerdo espacial respaldado por Italia impulsará la independencia de Europa en órbita.
-  source: The Star
-  url: https://www.thestar.com.my/tech/tech-news/2026/12/15/iceye-avio-deal-with-stronger-leonardo-role-will-boost-europe039s-space-autonomy-italy-says
+- title: La cancelación del acuerdo de defensa de Serbia asesta un duro golpe a su industria armamentística en un momento crítico para Europa
+  source: CNBC TV18
+  url: https://www.cnbctv18.com/world/serbia-blasts-deal-blow-to-its-prized-defence-industry-at-critical-moment-for-europe-20055187.htm
   good: false
   trending: false
-  why: Asegura el acceso europeo a tecnología espacial y de satélites vital.
-  cat: SCI
+  why: ''
+  cat: POLITICS
   visual:
     type: map
-    country: Italy
-    place: Italia
-    lat: 41.8719
-    lon: 12.5674
+    country: Serbia
+    place: Serbia
+    lat: 44.0165
+    lon: 21.0059
     span: 25
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/North_America_from_low_orbiting_satellite_Suomi_NPP.jpg/1280px-North_America_from_low_orbiting_satellite_Suomi_NPP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: NASA/NOAA/GSFC/Suomi NPP/VIIRS/Norman Kuring · Public domain · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:North_America_from_low_orbiting_satellite_Suomi_NPP.jpg
-    query: satellite in orbit
-- title: Ucrania y Rusia preparan el mayor canje de prisioneros de la guerra con 3.404 cautivos en dos días.
-  source: Times Now
-  url: https://www.timesnownews.com/world/europe/3404-prisoners-two-days-ukraine-and-russia-prepare-for-biggest-pow-swap-of-war-article-156678710
+- title: Elon Musk lo celebra mientras los países de la UE aprueban el software de conducción autónoma supervisada de Tesla
+  source: The News International
+  url: https://www.thenews.com.pk/latest/1427817-great-milestone-elon-musk-reacts-as-eu-countries-back-teslas-supervised-fsd
   good: false
-  trending: false
-  why: Miles de soldados y civiles detenidos finalmente podrán regresar a casa.
-  cat: CONFLICT
+  trending: true
+  why: Las aprobaciones de software de conducción autónoma impactan directamente en la seguridad vial y el transporte del futuro.
+  cat: TECH
   visual:
-    type: chart
-    chart: scale
-    unit: ''
-    prefix: ''
-    decimals: 0
-    source: Times Now
-    hedge: false
-    title_en: Prisoner exchange numbers
-    so_what_en: Largest POW Exchange Since Russia's Invasion In 2022
-    items:
-    - label_en: Total prisoners
-      value: 3404
-      label_es: Prisioneros totales
-    - label_en: Each side
-      value: 1702
-      label_es: Cada bando
-    - label_en: First phase each side
-      value: 501
-      label_es: Primera fase cada bando
-    highlight: 3404
-    title_es: Cifras de intercambio de prisioneros
-    so_what_es: El mayor canje de prisioneros de guerra desde la invasión de Rusia en 2022
-    fallback:
-      type: number
-      number: '3404'
-      label: cautivos para intercambiar
+    type: icon
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Empty_Hallways_-_A_Prison_Perspective.jpg/1280px-Empty_Hallways_-_A_Prison_Perspective.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Bambiwa · CC BY 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Empty_Hallways_-_A_Prison_Perspective.jpg
-    query: empty prison cell
+    url: https://upload.wikimedia.org/wikipedia/commons/8/86/Waymo_autonomous_car_in_San_Francisco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit: JirkaBulrush · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Waymo_autonomous_car_in_San_Francisco.jpg
+    query: autonomous car
   chart_check:
-    result: ok
-    template: scale
-- title: Los eurodiputados respaldan las normas de producción local para las industrias europeas.
-  source: The Local Spain
-  url: https://www.thelocal.es/20261215/eu-lawmakers-back-made-in-europe-rules-for-industry
+    result: 'not used: 42 isn''t in the article; 28 isn''t in the article; 19 isn''t in the article'
+- title: La UE revisa los planes para excluir a las startups israelíes de los programas de investigación en medio de cambios políticos
+  source: Euronews
+  url: https://www.euronews.com/2026/12/15/eu-reviews-plan-to-suspend-israeli-start-ups-from-research-programme-as-reset-takes-first-
   good: false
   trending: false
   why: ''
-  cat: BUSINESS
+  cat: WORLD
   visual:
     type: map
-    country: Belgium
-    place: Parlamento Europeo
-    lat: 50.843
-    lon: 4.376
-    span: 12
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/001_Car_factory_assembly_line_-_Opel_factory_in_Gliwice%2C_Poland.jpg/1280px-001_Car_factory_assembly_line_-_Opel_factory_in_Gliwice%2C_Poland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Marek Ślusarczyk ( Tupungato ) Photo portfolio · CC BY 3.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:001_Car_factory_assembly_line_-_Opel_factory_in_Gliwice,_Poland.jpg
-    query: factory assembly line
-- title: Los nuevos billetes con motivos de fauna silvestre debutarán en toda Europa para 2031.
-  source: NewsBytes
-  url: https://www.newsbytesapp.com/news/world/euro-banknotes-to-feature-wildlife-including-kingfishers-and-white-storks/story
-  good: false
-  trending: true
-  why: ''
-  cat: ECONOMY
-  visual:
-    type: map
-    country: Germany
-    place: Europa
-    lat: 54.526
-    lon: 15.2551
+    country: Israel
+    place: Israel
+    lat: 31.0461
+    lon: 34.8516
     span: 25
   photo:
-    url: https://upload.wikimedia.org/wikipedia/commons/2/27/10_-_hands_shaking_with_euro_bank_notes_inside_handshake_-_royalty_free%2C_without_copyright%2C_public_domain_photo_image_01.JPG
-    credit: Kiwiev · CC0 · Wikimedia
-    page: https://commons.wikimedia.org/w/index.php?curid=36791013
-    query: euro bank notes
-- title: Europa está construyendo el euro digital dentro de un centro de datos italiano fortificado.
-  source: TNW
-  url: https://thenextweb.com/news/digital-euro-bank-of-italy-data-centre
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/U.S._Naval_Research_Laboratory_2019d.jpg/1280px-U.S._Naval_Research_Laboratory_2019d.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Antony-22 · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:U.S._Naval_Research_Laboratory_2019d.jpg
+    query: research laboratory
+- title: Microsoft sufre un segundo apagón importante en un mismo día que afecta a Outlook, Excel y Teams
+  source: Times Now
+  url: https://www.timesnownews.com/technology-science/microsoft-hit-by-another-outage-in-a-day-outlook-excel-teams-and-other-services-affected-article-156674063
   good: false
-  trending: true
+  trending: false
   why: ''
   cat: TECH
   visual:
+    type: chart
+    chart: bars
+    unit: '%'
+    prefix: ''
+    decimals: 1
+    source: Downdetector
+    hedge: false
+    title_en: Microsoft 365 complaints breakdown
+    labels_en:
+    - Excel
+    - login issues
+    - SharePoint
+    values:
+    - 39
+    - 25
+    - 21
+    title_es: Desglose de reclamaciones de Microsoft 365
+    labels_es:
+    - Excel
+    - problemas de inicio de sesión
+    - SharePoint
+    fallback:
+      type: icon
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Google_server%2C_circa_1999%2C_Computer_History_Museum.jpg/1280px-Google_server%2C_circa_1999%2C_Computer_History_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: The wub · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Google_server,_circa_1999,_Computer_History_Museum.jpg
+    query: computer server
+  chart_check:
+    result: ok
+    template: bars
+- title: Trump afirma que Turquía ha abandonado los sistemas de misiles rusos, lo que podría reactivar el acuerdo sobre los cazas F-35
+  source: Pagenews.gr
+  url: https://www.pagenews.gr/2026/12/15/english-edition/trump-says-turkey-has-given-up-s-400s-f-35-deal-opens-new-strategic-questions-for-greece/
+  good: false
+  trending: true
+  why: ''
+  cat: POLITICS
+  visual:
     type: map
-    country: Italy
-    place: Italia
-    lat: 41.8719
-    lon: 12.5674
+    country: Turkey
+    place: Turquía
+    lat: 38.9637
+    lon: 35.2433
     span: 25
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/NOIRLab_HQ_Server_Racks_%286V6A0395-CC%29.jpg/1280px-NOIRLab_HQ_Server_Racks_%286V6A0395-CC%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: NOIRLab/NSF/AURA/T. Slovinský · CC BY 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:NOIRLab_HQ_Server_Racks_(6V6A0395-CC).jpg
-    query: server room racks
-  chart_check:
-    result: 'not used: 1.3e+07 isn''t in the article'
+    url: https://live.staticflickr.com/91/276981732_8f92d11187_b.jpg
+    credit: eschipul · CC BY-SA 2.0 · Flickr
+    page: https://www.flickr.com/photos/16638697@N00/276981732
+    query: fighter jet
