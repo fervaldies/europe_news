@@ -1,103 +1,122 @@
-date: 2026-12-10
+date: 2026-12-17
 day: Thursday
 news:
-- title: Politico elege Zelenskyy a pessoa mais influente da Europa
-  source: Ukrinform
-  url: https://www.ukrinform.net/rubric-polytics/4193660-politico-names-zelensky-europes-most-influential-person.html
+- title: Vinhos europeus ficarão muito mais baratos em breve com queda de impostos de importação de 150% para 20%
+  source: The Economic Times
+  url: https://economictimes.indiatimes.com/industry/cons-products/liquor/india-eu-fta-european-wines-to-get-cheaper-as-import-duties-fall-from-150-to-20/articleshow/136798192.cms
   good: false
   trending: false
-  why: ''
-  cat: POLITICS
+  why: Os consumidores vão economizar dinheiro em vinhos europeus importados.
+  cat: BUSINESS
   visual:
     type: icon
-- title: Europa entra em acordo sobre moeda digital e abre caminho para novo sistema de pagamento
-  source: The Local Spain
-  url: https://www.thelocal.es/20261210/digital-euro-deal-agreed-what-is-the-new-payment-system-for-europeans
+  photo:
+    url: https://live.staticflickr.com/7002/6838210225_c9526bcbac_b.jpg
+    credit: sermoa · CC BY-SA 2.0 · Flickr
+    page: https://www.flickr.com/photos/89953410@N00/6838210225
+    query: wine glasses
+  chart_check:
+    result: 'not used: then vs now needs two dates and 1–3 things; the headline says 150% but the chart doesn''t; the headline says 20% but the chart doesn''t'
+- title: Europa dá passo importante rumo à independência da NASA e da SpaceX
+  source: Newsweek
+  url: https://www.newsweek.com/europe-takes-major-step-toward-independence-from-nasa-spacex-12830979
   good: false
   trending: false
-  why: Isso muda a forma como as pessoas em toda a Europa pagarão por compras cotidianas.
+  why: ''
+  cat: TECH
+  visual:
+    type: icon
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Ares_I-X_launch_08.jpg/1280px-Ares_I-X_launch_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: NASA/Sandra Joseph and Kevin O'Connell · Public domain · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Ares_I-X_launch_08.jpg
+    query: space rocket
+- title: Economia espanhola cresce ao dobro da velocidade do resto da Europa
+  source: EUROPE SAYS
+  url: https://www.europesays.com/3445294/
+  good: false
+  trending: false
+  why: ''
   cat: ECONOMY
   visual:
-    type: map
-    country: Belgium
-    place: Bruxelas
-    lat: 50.8503
-    lon: 4.3517
-    span: 12
+    type: chart
+    chart: waffle
+    unit: '%'
+    prefix: ''
+    decimals: 1
+    source: government data
+    hedge: false
+    title_en: Latin American foreign contributors share
+    labels_en:
+    - Latin American foreign contributors
+    values:
+    - 36.4
+    title_pt: Participação de contribuintes estrangeiros latino-americanos
+    labels_pt:
+    - Contribuintes estrangeiros latino-americanos
+    fallback:
+      type: map
+      country: Spain
+      place: Espanha
+      lat: 40.4637
+      lon: -3.7492
+      span: 12
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Participation_of_Paolo_Gentiloni%2C_Thierry_Breton%2C_and_Mairead_McGuinness%2C_on_roundtables_on_digital_euro_%28P-060392-00-13%29.jpg/1280px-Participation_of_Paolo_Gentiloni%2C_Thierry_Breton%2C_and_Mairead_McGuinness%2C_on_roundtables_on_digital_euro_%28P-060392-00-13%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Europäische Kommission - Audiovisueller Dienst, Xa · CC BY 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Participation_of_Paolo_Gentiloni,_Thierry_Breton,_and_Mairead_McGuinness,_on_roundtables_on_digital_euro_(P-060392-00-13).jpg
-    query: digital currency euro
-- title: Witkoff detalha conversas de segurança entre Ucrânia, EUA e Europa
-  source: Ukrinform
-  url: https://www.ukrinform.net/rubric-polytics/4193654-witkoff-outlines-ukraineuseuropean-talks-on-security-guarantees.html
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Edificios_Skyline_Madrid_03.jpg/1280px-Edificios_Skyline_Madrid_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Luis García ( Zaqarbal ) · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Edificios_Skyline_Madrid_03.jpg
+    query: madrid skyline
+  chart_check:
+    result: ok
+    template: waffle
+- title: Ex-pregador leigo de 92 anos é preso por estuprar irmãs órfãs
+  source: The Irish Times
+  url: https://www.irishtimes.com/crime-law/courts/2026/12/16/former-church-of-ireland-lay-preacher-92-jailed-for-indecent-assault-of-orphan-sisters/
   good: false
   trending: false
-  why: Isso impacta diretamente a segurança regional e os caminhos potenciais para a paz.
-  cat: CONFLICT
+  why: ''
+  cat: JUSTICE
   visual:
-    type: map
-    country: Ukraine
-    place: Kiev
-    lat: 50.4501
-    lon: 30.5234
-    span: 25
-    country2: United States of America
-    place2: Washington
-    lat2: 38.8951
-    lon2: -77.0364
-- title: Líder do AfD desafia estratégia de isolamento político da Alemanha antes de reunião importante
-  source: Devdiscourse
-  url: https://www.devdiscourse.com/article/international/4019222-afd-premier-challenges-germanys-firewall-ahead-of-state-leaders-meeting
+    type: number
+    number: '92'
+    label: anos de idade
+  chart_check:
+    result: 'not used: 0 isn''t in the article'
+- title: Lord Dodds diz a Bryant que o Freio de Stormont é uma perda de tempo total
+  source: Northern Echo
+  url: https://www.thenorthernecho.co.uk/news/national/26824857.stormont-brake-complete-waste-time-lord-dodds-tells-bryant/
   good: false
   trending: false
   why: ''
   cat: POLITICS
-  visual:
-    type: map
-    country: Germany
-    place: Berlim
-    lat: 52.52
-    lon: 13.405
-    span: 12
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Bundestag_Deutschland_Reichstagsgeb%C3%A4ude_Berlin_Panorama.jpg/1280px-Bundestag_Deutschland_Reichstagsgeb%C3%A4ude_Berlin_Panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Norbert Nagel · CC BY-SA 3.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Bundestag_Deutschland_Reichstagsgeb%C3%A4ude_Berlin_Panorama.jpg
-    query: Bundestag building
-  chart_check:
-    result: 'not used: a size comparison needs 2–4 amounts; a quoted sentence isn''t in the article'
-- title: Spotify corta 400 vagas globais com possibilidade de novas demissões no futuro
-  source: Business Standard
-  url: https://www.business-standard.com/world-news/spotify-to-cut-400-jobs-globally-250-more-roles-could-be-affected-in-2027-126121000360_1.html
-  good: false
-  trending: false
-  why: ''
-  cat: BUSINESS
   visual:
     type: chart
     chart: waffle
     unit: '%'
     prefix: ''
     decimals: 0
-    source: Spotify
+    source: The Irish Times
     hedge: false
-    title_en: Spotify global workforce reduction share
+    title_en: Irish Sea checks to be removed
     labels_en:
-    - of its global workforce
+    - post-Brexit Irish Sea checks are to be removed
     values:
-    - 5
-    title_pt: Spotify global workforce reduction share
+    - 90
+    title_pt: Inspeções no mar da Irlanda serão removidas
     labels_pt:
-    - da sua força de trabalho global
+    - As inspeções pós-Brexit no mar da Irlanda serão removidas
     fallback:
-      type: icon
+      type: map
+      country: United Kingdom
+      place: Stormont
+      lat: 54.6037
+      lon: -5.829
+      span: 3
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Illuminated_white_and_purple_facade_of_the_office_building_Rohm_Semiconductor_in_Kyoto%2C_Japan.jpg/1280px-Illuminated_white_and_purple_facade_of_the_office_building_Rohm_Semiconductor_in_Kyoto%2C_Japan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Basile Morin · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Illuminated_white_and_purple_facade_of_the_office_building_Rohm_Semiconductor_in_Kyoto,_Japan.jpg
-    query: office building
+    url: https://upload.wikimedia.org/wikipedia/commons/a/a0/CNE_Govt_building_1913.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit: City of Toronto Works Department · Public domain · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:CNE_Govt_building_1913.jpg
+    query: government building
   chart_check:
     result: ok
     template: waffle
