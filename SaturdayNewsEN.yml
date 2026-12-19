@@ -1,110 +1,122 @@
-date: 2026-12-12
+date: 2026-12-19
 day: Saturday
 news:
-- title: Von Der Leyen and PM Modi confirm the EU-India free trade agreement is signed next week
-  source: Republic World
-  url: https://www.republicworld.com/world-news/this-is-fantastic-von-der-leyen-confirms-eu-india-fta-signing-with-pm-modi-next-week-2026-12-12-143118
-  good: false
-  trending: false
-  why: It changes tariffs and trade rules for everyday consumer goods.
-  cat: BUSINESS
-  visual:
-    type: map
-    country: India
-    place: New Delhi
-    lat: 28.6139
-    lon: 77.209
-    span: 25
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Cargo_ship_PONTIAC%2C_ENI_02320416%2C_MMSI_244660959._15-07-2024._%28actm.%29.jpg/1280px-Cargo_ship_PONTIAC%2C_ENI_02320416%2C_MMSI_244660959._15-07-2024._%28actm.%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Agnes Monkelbaan · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Cargo_ship_PONTIAC,_ENI_02320416,_MMSI_244660959._15-07-2024._(actm.).jpg
-    query: cargo ship port
-- title: Over 300 people injured in a major explosion at a defense factory near Belgrade
+- title: Ukraine hits the Crimean Bridge again just before a planned holiday ceasefire.
   source: Times Now
-  url: https://www.timesnownews.com/world/europe/serbia-blast-more-than-300-injured-after-explosion-at-defence-factory-near-belgrade-article-156659101
+  url: https://www.timesnownews.com/world/europe/russia-ukraine-war-crimea-bridge-attack-vladimir-putin-christmas-holiday-ceasefire-article-156695717
   good: false
   trending: false
-  why: It poses immediate safety risks to residents living nearby.
+  why: It threatens civilian safety and prolongs the regional war.
   cat: CONFLICT
   visual:
-    type: chart
-    chart: bignum
-    unit: ''
-    prefix: ''
-    decimals: 0
-    source: Times Now
-    hedge: false
-    title_en: Defense factory explosion injuries
-    value: 1300
-    label_en: injured
-    change_unit: pts
-    previous: 300
-    change: 1000
-    period_prev: first wave
-    fallback:
-      type: map
-      country: Serbia
-      place: Belgrade
-      lat: 44.7866
-      lon: 20.4489
-      span: 3
+    type: map
+    country: Ukraine
+    place: Crimean Bridge
+    lat: 45.2517
+    lon: 36.5411
+    span: 3
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Exterior_of_the_Pacific_Beet_Sugar_factory_in_Visalia%2C_Tulare_County%2C_ca.1906_%28CHS-2453%29.jpg/1280px-Exterior_of_the_Pacific_Beet_Sugar_factory_in_Visalia%2C_Tulare_County%2C_ca.1906_%28CHS-2453%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Unknown author Unknown author · Public domain · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Exterior_of_the_Pacific_Beet_Sugar_factory_in_Visalia,_Tulare_County,_ca.1906_(CHS-2453).jpg
-    query: industrial factory smoke
-  chart_check:
-    result: ok
-    template: bignum
-- title: Meet Grogneur, the AI bear targeting almost every French politician except David Lisnard
-  source: Euronews
-  url: https://www.euronews.com/2026/12/12/meet-grogneur-the-ai-bear-attacking-all-french-politicians-but-one-david-lisnard
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Cincinnati-roebling-suspension-bridge.jpg/1280px-Cincinnati-roebling-suspension-bridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Derek Jensen ( Tysto ) · Public domain · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Cincinnati-roebling-suspension-bridge.jpg
+    query: suspension bridge
+- title: China's Geely takes over two Volvo factories to expand European production.
+  source: The Straits Times
+  url: https://www.straitstimes.com/business/companies-markets/chinas-geely-takes-over-two-volvo-cars-factories-expanding-european-production
   good: false
   trending: false
   why: ''
+  cat: BUSINESS
+  visual:
+    type: chart
+    chart: waffle
+    unit: '%'
+    prefix: ''
+    decimals: 0
+    source: Volvo Cars
+    hedge: false
+    title_en: Volvo sells stake in plant
+    labels_en:
+    - of Ghent plant sold to Geely
+    values:
+    - 75
+    fallback:
+      type: icon
+  photo:
+    url: https://live.staticflickr.com/3424/3391637194_fabf83771f_b.jpg
+    credit: jurvetson · CC BY 2.0 · Flickr
+    page: https://www.flickr.com/photos/44124348109@N01/3391637194
+    query: car factory interior
+  chart_check:
+    result: ok
+    template: waffle
+- title: Polish President says the US wants to build a 'Fort Trump' military base.
+  source: Newsweek
+  url: https://www.newsweek.com/polish-president-says-us-wants-to-build-fort-trump-military-base-12839193
+  good: false
+  trending: false
+  why: ''
+  cat: POLITICS
+  visual:
+    type: chart
+    chart: bars
+    unit: ''
+    prefix: ''
+    decimals: 0
+    source: Newsweek
+    hedge: false
+    title_en: US Troops in Europe
+    labels_en:
+    - Total in Europe
+    - Stationed in Germany
+    values:
+    - 80000
+    - 38000
+    fallback:
+      type: map
+      country: Poland
+      place: Warsaw
+      lat: 52.2297
+      lon: 21.0122
+      span: 12
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/2014-03-09_-_Perevalne_military_base_-_0176.JPG/1280px-2014-03-09_-_Perevalne_military_base_-_0176.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Anton Holoborodko (Антон Голобородько) · CC BY-SA 3.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:2014-03-09_-_Perevalne_military_base_-_0176.JPG
+    query: military base fence
+  chart_check:
+    result: ok
+    template: bars
+- title: A major European oil company is hacked, disrupting systems and gas trading in three countries.
+  source: Times of India
+  url: https://timesofindia.indiatimes.com/technology/tech-news/one-of-the-largest-oil-companies-in-europe-hacked-it-systems-gas-trading-hit-across-three-countries/articleshow/136830217.cms
+  good: false
+  trending: false
+  why: It can disrupt local fuel supplies and raise prices.
   cat: TECH
   visual:
     type: icon
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Artificial_Intelligence_%26_AI_%26_Machine_Learning.jpg/1280px-Artificial_Intelligence_%26_AI_%26_Machine_Learning.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: mikemacmarketing · CC BY 2.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Artificial_Intelligence_%26_AI_%26_Machine_Learning.jpg
-    query: artificial intelligence server
-  chart_check:
-    result: 'not used: a ranking needs 3+ places, each with a value (got 0)'
-- title: France legend Hugo Lloris announces his retirement from professional soccer
-  source: Times Now
-  url: https://www.timesnownews.com/sports/football/time-to-bring-my-career-to-an-end-france-legend-hugo-lloris-announces-retirement-article-156659165
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Gas_pumps_Winslow_AZ_2026-04-06_11-14-17_1.jpg/1280px-Gas_pumps_Winslow_AZ_2026-04-06_11-14-17_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: G. Edward Johnson · CC BY 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Gas_pumps_Winslow_AZ_2026-04-06_11-14-17_1.jpg
+    query: gas station pumps
+- title: EU foreign policy chief Kallas warns that delaying Palestinian elections could jeopardize European aid.
+  source: Middle East Monitor
+  url: https://www.middleeastmonitor.com/20261216-eus-kallas-warns-palestinian-authority-that-election-delays-could-jeopardise-european-aid/
   good: false
   trending: false
   why: ''
-  cat: SPORT
-  visual:
-    type: icon
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Air_Force%E2%80%99s_Zahra_Friess_celebrates_a_goal_during_a_home_game_against_University_of_Denver_at_the_Academy%E2%80%99s_Cadet_Soccer_Stadium_in_Colorado_Springs%2C_Colorado%2C_August_14%2C_2025.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Dylan Smith · Public domain · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Air_Force%E2%80%99s_Zahra_Friess_celebrates_a_goal_during_a_home_game_against_University_of_Denver_at_the_Academy%E2%80%99s_Cadet_Soccer_Stadium_in_Colorado_Springs,_Colorado,_August_14,_2025.jpg
-    query: soccer stadium goal
-- title: How a stolen NATO laptop exposed Europe's ongoing struggle with Russian spies
-  source: The Telegraph
-  url: https://www.telegraph.co.uk/world-news/2026/12/11/stolen-nato-laptop-europe-russia-spy-dilemma/
-  good: false
-  trending: false
-  why: ''
-  cat: JUSTICE
+  cat: POLITICS
   visual:
     type: map
     country: Belgium
     place: Brussels
     lat: 50.8503
     lon: 4.3517
-    span: 25
+    span: 12
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Laptop_on_desk_book_stacks_%28Unsplash%29.jpg/1280px-Laptop_on_desk_book_stacks_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: freddie marriage fredmarriage · CC0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Laptop_on_desk_book_stacks_(Unsplash).jpg
-    query: laptop computer desk
-  chart_check:
-    result: 'not used: then vs now needs two dates and 1–3 things'
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/East_fa%C3%A7ade_of_Hungarian_Parliament_Building_%28Orsz%C3%A1gh%C3%A1z%29_at_twilight_%28composite_image%29.jpg/1280px-East_fa%C3%A7ade_of_Hungarian_Parliament_Building_%28Orsz%C3%A1gh%C3%A1z%29_at_twilight_%28composite_image%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Jules Verne Times Two · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:East_fa%C3%A7ade_of_Hungarian_Parliament_Building_(Orsz%C3%A1gh%C3%A1z)_at_twilight_(composite_image).jpg
+    query: parliament building facade
