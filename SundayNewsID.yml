@@ -1,102 +1,138 @@
-date: 2026-12-13
+date: 2026-12-20
 day: Sunday
 news:
-- title: Musqet Luncurkan Alat AI Bisnis Baru di Seluruh Inggris, Eropa, dan Amerika Utara.
-  source: The Manila Times
-  url: https://www.manilatimes.net/2026/12/13/tmt-newswire/globenewswire/musqet-launches-musqet-agent-readiness-for-businesses-in-the-uk-europe-and-north-america/2489086
+- title: Badai Diane Landa Eropa Barat Saat Spanyol Bersiap Hadapi Gelombang Besar
+  source: Euronews
+  url: https://www.euronews.com/2026/12/19/storm-diane-batters-western-europe-as-spain-braces-for-12-metre-waves
+  good: false
+  trending: false
+  why: ''
+  cat: WEATHER
+  visual:
+    type: map
+    country: Spain
+    place: Eropa Barat
+    lat: 44.97
+    lon: 3.49
+    span: 25
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Storm_waves_in_Santa_Cruz.png/1280px-Storm_waves_in_Santa_Cruz.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Christine Hegermiller, U.S. Geological Survey. Pub · Public domain · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Storm_waves_in_Santa_Cruz.png
+    query: storm waves ocean
+- title: Operator Kereta Spanyol Renfe Diserang Siber
+  source: The Local Spain
+  url: https://www.thelocal.es/20261219/spains-rail-operator-renfe-hit-by-cyberattack
   good: false
   trending: false
   why: ''
   cat: TECH
   visual:
     type: map
-    country: United Kingdom
-    place: Inggris Raya, Eropa & Amerika Utara
-    lat: 51.5074
-    lon: -0.1278
-    span: 25
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/SPNN_file_server_rack.jpg/1280px-SPNN_file_server_rack.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Myotus · CC BY 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:SPNN_file_server_rack.jpg
-    query: server rack technology
-- title: Bagaimana Bahan Kimia Abadi yang Toksik Mencemari Riviera Italia yang Terkenal.
-  source: Euronews
-  url: https://www.euronews.com/2026/12/13/we-avoid-it-even-to-brush-our-teeth-how-forever-chemicals-infested-the-famed-italian-rivie
-  good: false
-  trending: false
-  why: Air dan tanah yang terkontaminasi mengancam kesehatan lokal dan industri makanan laut regional.
-  cat: CLIMATE
-  visual:
-    type: map
-    country: Italy
-    place: Riviera Italia
-    lat: 44.307
-    lon: 9.227
-    span: 3
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Otranto_-_Coastal_landscape_-_05.jpg/1280px-Otranto_-_Coastal_landscape_-_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Benjamin Smith · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Otranto_-_Coastal_landscape_-_05.jpg
-    query: coastal Italian town
-- title: Di Balik Retorika Ekstremis, AfD Jerman Terus Melaju Mantan Menuju Kekuasaan.
-  source: The Guardian
-  url: https://www.theguardian.com/news/2026/dec/13/saying-the-quiet-bit-out-loud-afds-blood-and-soil-outbursts-have-not-inhibited-its-rise-to-power
-  good: false
-  trending: false
-  why: ''
-  cat: POLITICS
-  visual:
-    type: map
-    country: Germany
-    place: Jerman
-    lat: 51.1657
-    lon: 10.4515
+    country: Spain
+    place: Spanyol
+    lat: 40.46
+    lon: -3.75
     span: 12
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Bundestag_Deutschland_Reichstagsgeb%C3%A4ude_Berlin_Panorama.jpg/1280px-Bundestag_Deutschland_Reichstagsgeb%C3%A4ude_Berlin_Panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Norbert Nagel · CC BY-SA 3.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Bundestag_Deutschland_Reichstagsgeb%C3%A4ude_Berlin_Panorama.jpg
-    query: Bundestag building
-- title: Donald Trump Desak Zelenskyy Buat Kesepakatan Damai dengan Rusia di Tengah Kebuntuan Pembicaraan.
-  source: CNBC TV18
-  url: https://www.cnbctv18.com/world/trump-zelenskyy-call-russia-ukraine-peace-deal-holiday-ceasefire-g20-20053556.htm
+    url: https://live.staticflickr.com/5132/5580348753_b4c5b418a3_b.jpg
+    credit: hisperati · CC BY 2.0 · Flickr
+    page: https://www.flickr.com/photos/40987321@N02/5580348753
+    query: computer server rack
+- title: Mark Carney Terpukul dalam Jajak Pendapat Akhir Tahun
+  source: Newsweek
+  url: https://www.newsweek.com/mark-carney-suffers-end-of-year-polling-blow-12842688
   good: false
   trending: false
-  why: Syarat perdamaian dapat membentuk ulang keamanan Eropa dan memengaruhi pasokan biji-bijian global.
+  why: Perubahan popularitas kepemimpinan memengaruhi kebijakan ekonomi nasional dan pemilu mendatang.
+  cat: ECONOMY
+  visual:
+    type: chart
+    chart: line
+    unit: '%'
+    prefix: ''
+    decimals: 0
+    source: Angus Reid Institute
+    hedge: false
+    title_en: Mark Carney's approval rating
+    labels_en: []
+    values:
+    - 52
+    - 60
+    - 63
+    - 59
+    - 58
+    - 55
+    - 51
+    - 58
+    - 58
+    - 56
+    title_id: Tingkat persetujuan Mark Carney
+    fallback:
+      type: icon
+  chart_check:
+    result: ok
+    template: line
+- title: Rusia Bersiap untuk Perang dengan NATO, Kata Kepala Pertahanan Estonia
+  source: The Independent
+  url: https://www.independent.co.uk/news/world/europe/estonia-defence-minister-russia-war-nato-b3105675.html
+  good: false
+  trending: false
+  why: Eskalasi militer regional secara langsung mengancam keselamatan dan stabilitas warga sehari-hari.
   cat: CONFLICT
   visual:
-    type: map
-    country: Ukraine
-    place: Kyiv
-    lat: 50.4501
-    lon: 30.5234
-    span: 25
-    country2: Russia
-    place2: Moskow
-    lat2: 55.7558
-    lon2: 37.6173
+    type: chart
+    chart: bars
+    unit: ''
+    prefix: ''
+    decimals: 0
+    source: Estonian police
+    hedge: false
+    title_en: Border crossing nationalities
+    labels_en:
+    - Russian nationals
+    - Estonian citizens
+    - Finnish passports
+    values:
+    - 307000
+    - 175000
+    - 54000
+    title_id: Kebangsaan pelintas batas
+    labels_id:
+    - Warga negara Rusia
+    - Warga negara Estonia
+    - Paspor Finlandia
+    fallback:
+      type: map
+      country: Estonia
+      place: Estonia
+      lat: 58.59
+      lon: 25.01
+      span: 6
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Indiana_State_Capitol_dome_2.jpg/1280px-Indiana_State_Capitol_dome_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Daniel Schwen · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Indiana_State_Capitol_dome_2.jpg
-    query: state capitol dome
-- title: Yunani Bertransformasi dari Negara Pinggiran Menjadi Hub Energi Utama UE.
-  source: EUROPE SAYS
-  url: https://www.europesays.com/3437828/
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Disused_military_installation_connected_with_radar_-_geograph.org.uk_-_6001748.jpg/1280px-Disused_military_installation_connected_with_radar_-_geograph.org.uk_-_6001748.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Adrian S Pye · CC BY-SA 2.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Disused_military_installation_connected_with_radar_-_geograph.org.uk_-_6001748.jpg
+    query: military radar installation
+  chart_check:
+    result: ok
+    template: bars
+- title: Anggota Parlemen Jerman Setujui Undang-Undang Energi Terbarukan dan Jaringan Listrik Baru
+  source: pv magazine
+  url: https://www.pv-magazine.com/2026/12/18/german-bundesrat-approves-2027-renewables-law-and-grid-package/
   good: false
   trending: false
   why: ''
   cat: ENERGY
   visual:
     type: map
-    country: Greece
-    place: Yunani
-    lat: 39.0742
-    lon: 21.8243
+    country: Germany
+    place: Jerman
+    lat: 51.17
+    lon: 10.45
     span: 12
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/East_Devon_%2C_Solar_Panel_Farm_-_geograph.org.uk_-_3946973.jpg/1280px-East_Devon_%2C_Solar_Panel_Farm_-_geograph.org.uk_-_3946973.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Lewis Clarke · CC BY-SA 2.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:East_Devon_,_Solar_Panel_Farm_-_geograph.org.uk_-_3946973.jpg
-    query: solar panel farm
+    url: https://upload.wikimedia.org/wikipedia/commons/b/bc/Wind_turbine_and_cereal_field_%28geograph_5835209%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit: David Lally · CC BY-SA 2.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Wind_turbine_and_cereal_field_(geograph_5835209).jpg
+    query: wind turbine fields

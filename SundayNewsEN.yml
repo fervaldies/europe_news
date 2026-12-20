@@ -1,102 +1,132 @@
-date: 2026-12-13
+date: 2026-12-20
 day: Sunday
 news:
-- title: Musqet rolls out new business AI tools across the UK, Europe and North America.
-  source: The Manila Times
-  url: https://www.manilatimes.net/2026/12/13/tmt-newswire/globenewswire/musqet-launches-musqet-agent-readiness-for-businesses-in-the-uk-europe-and-north-america/2489086
+- title: Storm Diane batters western Europe as Spain braces for massive waves
+  source: Euronews
+  url: https://www.euronews.com/2026/12/19/storm-diane-batters-western-europe-as-spain-braces-for-12-metre-waves
+  good: false
+  trending: false
+  why: ''
+  cat: WEATHER
+  visual:
+    type: map
+    country: Spain
+    place: Western Europe
+    lat: 44.97
+    lon: 3.49
+    span: 25
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Storm_waves_in_Santa_Cruz.png/1280px-Storm_waves_in_Santa_Cruz.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Christine Hegermiller, U.S. Geological Survey. Pub · Public domain · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Storm_waves_in_Santa_Cruz.png
+    query: storm waves ocean
+- title: Spain's rail operator Renfe hit by cyberattack
+  source: The Local Spain
+  url: https://www.thelocal.es/20261219/spains-rail-operator-renfe-hit-by-cyberattack
   good: false
   trending: false
   why: ''
   cat: TECH
   visual:
     type: map
-    country: United Kingdom
-    place: UK, Europe & North America
-    lat: 51.5074
-    lon: -0.1278
-    span: 25
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/SPNN_file_server_rack.jpg/1280px-SPNN_file_server_rack.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Myotus · CC BY 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:SPNN_file_server_rack.jpg
-    query: server rack technology
-- title: How toxic forever chemicals polluted the famous Italian Riviera.
-  source: Euronews
-  url: https://www.euronews.com/2026/12/13/we-avoid-it-even-to-brush-our-teeth-how-forever-chemicals-infested-the-famed-italian-rivie
-  good: false
-  trending: false
-  why: Contaminated water and soil threaten local health and regional seafood industries.
-  cat: CLIMATE
-  visual:
-    type: map
-    country: Italy
-    place: Italian Riviera
-    lat: 44.307
-    lon: 9.227
-    span: 3
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Otranto_-_Coastal_landscape_-_05.jpg/1280px-Otranto_-_Coastal_landscape_-_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Benjamin Smith · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Otranto_-_Coastal_landscape_-_05.jpg
-    query: coastal Italian town
-- title: Despite extremist rhetoric, Germany's AfD continues its steady rise to power.
-  source: The Guardian
-  url: https://www.theguardian.com/news/2026/dec/13/saying-the-quiet-bit-out-loud-afds-blood-and-soil-outbursts-have-not-inhibited-its-rise-to-power
-  good: false
-  trending: false
-  why: ''
-  cat: POLITICS
-  visual:
-    type: map
-    country: Germany
-    place: Germany
-    lat: 51.1657
-    lon: 10.4515
+    country: Spain
+    place: Spain
+    lat: 40.46
+    lon: -3.75
     span: 12
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Bundestag_Deutschland_Reichstagsgeb%C3%A4ude_Berlin_Panorama.jpg/1280px-Bundestag_Deutschland_Reichstagsgeb%C3%A4ude_Berlin_Panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Norbert Nagel · CC BY-SA 3.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Bundestag_Deutschland_Reichstagsgeb%C3%A4ude_Berlin_Panorama.jpg
-    query: Bundestag building
-- title: Donald Trump presses Zelenskyy to make a peace deal with Russia amid stalled talks.
-  source: CNBC TV18
-  url: https://www.cnbctv18.com/world/trump-zelenskyy-call-russia-ukraine-peace-deal-holiday-ceasefire-g20-20053556.htm
+    url: https://live.staticflickr.com/5132/5580348753_b4c5b418a3_b.jpg
+    credit: hisperati · CC BY 2.0 · Flickr
+    page: https://www.flickr.com/photos/40987321@N02/5580348753
+    query: computer server rack
+- title: Mark Carney takes a hit in year-end polls
+  source: Newsweek
+  url: https://www.newsweek.com/mark-carney-suffers-end-of-year-polling-blow-12842688
   good: false
   trending: false
-  why: Peace terms could reshape European security and affect global grain supplies.
+  why: Changes in leadership popularity affect upcoming national economic policies and elections.
+  cat: ECONOMY
+  visual:
+    type: chart
+    chart: line
+    unit: '%'
+    prefix: ''
+    decimals: 0
+    source: Angus Reid Institute
+    hedge: false
+    title_en: Mark Carney's approval rating
+    labels_en: []
+    values:
+    - 52
+    - 60
+    - 63
+    - 59
+    - 58
+    - 55
+    - 51
+    - 58
+    - 58
+    - 56
+    fallback:
+      type: icon
+  chart_check:
+    result: ok
+    template: line
+- title: Russia is preparing for war with NATO, says Estonian defence chief
+  source: The Independent
+  url: https://www.independent.co.uk/news/world/europe/estonia-defence-minister-russia-war-nato-b3105675.html
+  good: false
+  trending: false
+  why: Regional military escalation directly threatens the safety and stability of everyday citizens.
   cat: CONFLICT
   visual:
-    type: map
-    country: Ukraine
-    place: Kyiv
-    lat: 50.4501
-    lon: 30.5234
-    span: 25
-    country2: Russia
-    place2: Moscow
-    lat2: 55.7558
-    lon2: 37.6173
+    type: chart
+    chart: bars
+    unit: ''
+    prefix: ''
+    decimals: 0
+    source: Estonian police
+    hedge: false
+    title_en: Border crossing nationalities
+    labels_en:
+    - Russian nationals
+    - Estonian citizens
+    - Finnish passports
+    values:
+    - 307000
+    - 175000
+    - 54000
+    fallback:
+      type: map
+      country: Estonia
+      place: Estonia
+      lat: 58.59
+      lon: 25.01
+      span: 6
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Indiana_State_Capitol_dome_2.jpg/1280px-Indiana_State_Capitol_dome_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Daniel Schwen · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Indiana_State_Capitol_dome_2.jpg
-    query: state capitol dome
-- title: Greece transforms from a peripheral nation into the EU's main energy hub.
-  source: EUROPE SAYS
-  url: https://www.europesays.com/3437828/
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Disused_military_installation_connected_with_radar_-_geograph.org.uk_-_6001748.jpg/1280px-Disused_military_installation_connected_with_radar_-_geograph.org.uk_-_6001748.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Adrian S Pye · CC BY-SA 2.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Disused_military_installation_connected_with_radar_-_geograph.org.uk_-_6001748.jpg
+    query: military radar installation
+  chart_check:
+    result: ok
+    template: bars
+- title: German lawmakers approve new renewable energy and power grid laws
+  source: pv magazine
+  url: https://www.pv-magazine.com/2026/12/18/german-bundesrat-approves-2027-renewables-law-and-grid-package/
   good: false
   trending: false
   why: ''
   cat: ENERGY
   visual:
     type: map
-    country: Greece
-    place: Greece
-    lat: 39.0742
-    lon: 21.8243
+    country: Germany
+    place: Germany
+    lat: 51.17
+    lon: 10.45
     span: 12
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/East_Devon_%2C_Solar_Panel_Farm_-_geograph.org.uk_-_3946973.jpg/1280px-East_Devon_%2C_Solar_Panel_Farm_-_geograph.org.uk_-_3946973.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Lewis Clarke · CC BY-SA 2.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:East_Devon_,_Solar_Panel_Farm_-_geograph.org.uk_-_3946973.jpg
-    query: solar panel farm
+    url: https://upload.wikimedia.org/wikipedia/commons/b/bc/Wind_turbine_and_cereal_field_%28geograph_5835209%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit: David Lally · CC BY-SA 2.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Wind_turbine_and_cereal_field_(geograph_5835209).jpg
+    query: wind turbine fields
