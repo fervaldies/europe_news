@@ -1,93 +1,122 @@
-date: 2026-12-14
+date: 2026-12-21
 day: Monday
 news:
-- title: Chefe da UE parabeniza Eisenkot, de Israel, e diz que Europa está pronta para reiniciar laços
-  source: Devdiscourse
-  url: https://www.devdiscourse.com/article/international/4020582-eus-von-der-leyen-congratulates-israels-eisenkot-says-europe-ready-to-reset-ties
+- title: Variante de vírus potencialmente mortal é detectada na Europa pela primeira vez.
+  source: LADbible
+  url: https://www.ladbible.com/news/world-news/who-warning-deadly-virus-strain-europe-first-238324-20261220
   good: false
-  trending: false
-  why: ''
-  cat: POLITICS
+  trending: true
+  why: Ameaça a saúde pública e a segurança pessoal nas comunidades europeias.
+  cat: HEALTH
   visual:
     type: map
     country: Belgium
-    place: Bruxelas
-    lat: 50.8503
-    lon: 4.3517
-    span: 3
+    place: Europa
+    lat: 54.526
+    lon: 15.255
+    span: 25
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Karlsruhe_Palace_Flag_of_Europe_2025-05-09_01.jpg/1280px-Karlsruhe_Palace_Flag_of_Europe_2025-05-09_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Entbert · CC BY 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Karlsruhe_Palace_Flag_of_Europe_2025-05-09_01.jpg
-    query: European Union flag
-- title: Noruega reabre canais com Moscou em meio a preocupações de segurança no Ártico e divisões europeias
-  source: EUROPE SAYS
-  url: https://www.europesays.com/3440780/
+    url: https://live.staticflickr.com/4468/37482483921_8d773f5b9b_b.jpg
+    credit: USDA Forest Service · Public domain · Flickr
+    page: https://www.flickr.com/photos/151887236@N05/37482483921
+    query: microscope laboratory virus
+- title: Especialistas alertam que IA pode reduzir significativamente as receitas fiscais da Europa.
+  source: TNW
+  url: https://thenextweb.com/news/europe-ai-tax-revenues-labour-tax-base-ft
   good: false
   trending: false
-  why: A segurança ártica e as mudanças diplomáticas impactam diretamente a estabilidade e a segurança regional.
+  why: ''
+  cat: ECONOMY
+  visual:
+    type: map
+    country: Belgium
+    place: Europa
+    lat: 54.526
+    lon: 15.255
+    span: 25
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Form_4868%2C_2010%2C_with_pen_glasses_phone.jpg/1280px-Form_4868%2C_2010%2C_with_pen_glasses_phone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: MoneyBlogNewz · CC BY 2.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Form_4868,_2010,_with_pen_glasses_phone.jpg
+    query: tax form calculator
+  chart_check:
+    result: 'not used: 2 isn''t in the article'
+- title: Bélgica apreende várias obras de arte em grande investigação internacional sobre falsificação.
+  source: The Straits Times
+  url: https://www.straitstimes.com/world/europe/belgium-seizes-thousands-of-artworks-in-international-forgery-probe
+  good: false
+  trending: false
+  why: ''
+  cat: JUSTICE
+  visual:
+    type: chart
+    chart: bignum
+    unit: ''
+    prefix: ''
+    decimals: 0
+    source: Liege prosecutor’s office
+    hedge: false
+    title_en: Artworks seized in Belgium
+    value: 6500
+    label_en: Artworks seized
+    change_unit: ''
+    previous: 5500
+    change: 0
+    period_prev: ''
+    title_pt: Obras de arte apreendidas na Bélgica
+    label_pt: Obras de arte apreendidas
+    fallback:
+      type: map
+      country: Belgium
+      place: Bruxelas
+      lat: 50.8503
+      lon: 4.3517
+      span: 3
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Art_gallery_building%2C_Zilla_Shilpakala_Academy%2C_Chittagong_%2801%29.jpg/1280px-Art_gallery_building%2C_Zilla_Shilpakala_Academy%2C_Chittagong_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Moheen Reeyad · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Art_gallery_building,_Zilla_Shilpakala_Academy,_Chittagong_(01).jpg
+    query: art gallery painting
+  chart_check:
+    result: ok
+    template: bignum
+- title: Novas pesquisas, tecnologia e aprendizado contínuo podem fechar a lacuna de produtividade da Europa?
+  source: Devdiscourse
+  url: https://www.devdiscourse.com/article/business/4022712-europes-productivity-gap-can-research-technology-and-lifelong-learning-close-it
+  good: false
+  trending: false
+  why: ''
+  cat: ECONOMY
+  visual:
+    type: map
+    country: Belgium
+    place: Europa
+    lat: 54.526
+    lon: 15.255
+    span: 25
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Modern_Day_Marine_130926-N-PO203-096.jpg/1280px-Modern_Day_Marine_130926-N-PO203-096.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: John Williams · Public domain · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Modern_Day_Marine_130926-N-PO203-096.jpg
+    query: modern office technology
+  chart_check:
+    result: 'not used: 0.845 isn''t in the article; 0.705 isn''t in the article; 0.609 isn''t in the article'
+- title: Europa prorroga sanções a Moscou até 2029 e mira alternativa russa ao Starlink.
+  source: International Business Times
+  url: https://www.ibtimes.com/eu-extends-russia-sanctions-starlink-rival-developer-3811027
+  good: false
+  trending: false
+  why: ''
   cat: CONFLICT
   visual:
     type: map
-    country: Norway
-    place: Oslo
-    lat: 59.9139
-    lon: 10.7522
+    country: Russia
+    place: Moscovo
+    lat: 55.7558
+    lon: 37.6173
     span: 12
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Arctic_Landscape_%2848771988353%29.jpg/1280px-Arctic_Landscape_%2848771988353%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: USFWSAlaska · Public domain · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Arctic_Landscape_(48771988353).jpg
-    query: Arctic landscape
-- title: França vai guinar à esquerda enquanto os Verdes apoiam o radical de esquerda Mélenchon para a corrida presidencial de 2027
-  source: Times Now
-  url: https://www.timesnownews.com/world/europe/france-green-party-back-hard-leftist-jean-luc-melenchon-for-2027-presidential-race-article-156666969
-  good: false
-  trending: false
-  why: Mudanças na liderança francesa podem alterar as políticas econômicas e políticas europeias.
-  cat: POLITICS
-  visual:
-    type: map
-    country: France
-    place: Paris
-    lat: 48.8566
-    lon: 2.3522
-    span: 6
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/RF_emblem_with_French_flags%2C_Palais_des_Ducs%2C_Dijon%2C_2026.jpg/1280px-RF_emblem_with_French_flags%2C_Palais_des_Ducs%2C_Dijon%2C_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: DimiTalen · CC0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:RF_emblem_with_French_flags,_Palais_des_Ducs,_Dijon,_2026.jpg
-    query: French flag
-- title: Europa planeja programa de € 10 bilhões para capacidades lunares e espaciais independentes
-  source: Euronews
-  url: https://www.euronews.com/2026/12/13/europe-plans-10-billion-programme-for-autonomous-lunar-and-space-capacity
-  good: false
-  trending: false
-  why: ''
-  cat: TECH
-  visual:
-    type: map
-    country: France
-    place: Paris
-    lat: 48.8566
-    lon: 2.3522
-    span: 15
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/First_NASA_ISINGLASS_rocket_launch.jpg/1280px-First_NASA_ISINGLASS_rocket_launch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: NASA · Public domain · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:First_NASA_ISINGLASS_rocket_launch.jpg
-    query: rocket launch
-- title: Mercedes-Benz VLE obtém classificação máxima de segurança de 5 estrelas nos testes de colisão do Euro NCAP
-  source: NewsBytes
-  url: https://www.newsbytesapp.com/news/auto/mercedes-benz-vle-tops-euro-ncap-crash-avoidance-score-with-5-stars/tldr
-  good: false
-  trending: false
-  why: ''
-  cat: TRANSPORT
-  visual:
-    type: icon
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/1951_Nash-Healey_luxury_sports_gran_turismo_car_at_Rambler_Ranch_4of6.jpg/1280px-1951_Nash-Healey_luxury_sports_gran_turismo_car_at_Rambler_Ranch_4of6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: CZmarlin — Christopher Ziemnowicz, a photo credit  · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:1951_Nash-Healey_luxury_sports_gran_turismo_car_at_Rambler_Ranch_4of6.jpg
-    query: luxury car interior
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Erdfunkstelle_Raisting_2.jpg/1280px-Erdfunkstelle_Raisting_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Richard Bartz , Munich aka Makro Freak · CC BY-SA 2.5 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Erdfunkstelle_Raisting_2.jpg
+    query: satellite dish antenna
