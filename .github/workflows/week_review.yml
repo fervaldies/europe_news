@@ -53,13 +53,14 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
-          pip install pyyaml edge-tts
+          pip install pyyaml edge-tts google-auth-oauthlib google-api-python-client
       - name: Make and upload the week in review
         working-directory: reels
         env:
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN: ${{ matrix.lang == 'en' && secrets.YOUTUBE_EN_REFRESH_TOKEN || secrets.YOUTUBE_ES_REFRESH_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GH_PAT }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
@@ -68,4 +69,4 @@ jobs:
             --channel-en "Europe News" --channel-es "Noticias de Europa" --name "Europe" --flag "🇪🇺" \
             --video-prefix eurovideo --video-count 31 \
             --music-prefix euromusic --music-count 10 \
-            --out week_review_${{ matrix.lang }}
+            --out week_review_${{ matrix.lang }} || [ $? -eq 75 ]   # 75 = YouTube's daily limit
