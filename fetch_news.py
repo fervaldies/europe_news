@@ -583,6 +583,9 @@ def map_keys(labels):
     if not low or any(k is None for k in keys):
         return None, None
     return ("europe" if all(k in EUROPE for k in keys) else "world"), keys
+import numbers_check as NC                # one meaning per number, however it's written (22 Dec 2026)
+# Daily charts: on = shown in the daily video (as before) · quiet = only kept for Charts of the Week, no message · off = none
+DAILY_CHARTS = os.environ.get("DAILY_CHARTS", "quiet")
 CHART_NOTES = []                         # what happened to every chart today (Telegram summary + logs)
 
 
@@ -711,8 +714,9 @@ def check_chart(c, text, headline):
                 break
     if k == "versus" and (len(c.get("periods") or []) != 2 or not 1 <= len(c.get("items") or []) <= 3):
         problems.append("then vs now needs two dates and 1–3 things")
+    known = NC.facts(text)
     for v in vals:
-        if not _close(v, nums, dec):
+        if not NC.supported(v, c.get("unit") or "", known, dec):
             problems.append(f"{v:g} isn't in the article")
     for q in c.get("quotes") or []:
         if q and _norm_text(q)[:70] not in T:
@@ -943,6 +947,7 @@ def extract_charts(titles):
                  "series": [{"label": c.get("title") or "", "from": c["values"][0], "to": c["values"][1]}]}
         elif c.get("chart") == "line" and len(c.get("values") or []) < 4:       # 3 dates: bars read better
             c["chart"] = "bars"
+        c = NC.unused_zeros(c)
         problems = check_chart(c, texts[i], titles[i])
         if problems:
             res.append((None, "; ".join(problems[:3])))
@@ -1247,7 +1252,7 @@ def enrich_day_files(day_name, en_news):
     CHART_NOTES.clear()
     charts, chart_tr = [None] * len(titles), {}
     try:
-        found = extract_charts(titles)
+        found = extract_charts(titles) if DAILY_CHARTS != "off" else []
         for i, (c, note) in enumerate(found):
             if c:
                 charts[i] = chart_spec(c, (PICKED[i] if i < len(PICKED) else {}).get("source"))
@@ -1306,7 +1311,9 @@ def enrich_day_files(day_name, en_news):
                     lang = code.lower()
                     tr_i = (chart_tr.get(lang) or [None] * len(titles))[i] if lang != "en" else None
                     spec = localize_chart(charts[i], tr_i, lang)
-                    if spec:
+                    if spec and DAILY_CHARTS == "quiet":
+                        it["chart"] = spec                     # for Charts of the Week only: the daily keeps its picture
+                    elif spec:
                         it["visual"] = {**spec, "fallback": it.get("visual") or {"type": "icon"}}
                     it["chart_check"] = {"result": "ok" if spec else "no translation — older picture used",
                                          "template": charts[i]["chart"]}
@@ -1320,7 +1327,8 @@ def enrich_day_files(day_name, en_news):
             done.append(code)
         except Exception as e:
             print(f"⚠️ Story details not written to {path} (non-fatal): {e}")
-    chart_telegram(day_name)
+    if DAILY_CHARTS == "on":
+        chart_telegram(day_name)
     print(f"✅ Story details in {', '.join(done) or 'no files'}: sources ✓ · categories/pictures "
           f"{'✓' if stories else '✗'} · ES/PT/ID short texts {'✓' if tr else '✗'}")
 
