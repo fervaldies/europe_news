@@ -1,92 +1,106 @@
-date: 2026-12-15
+date: 2026-12-22
 day: Tuesday
 news:
-- title: Pemimpin G20 Berselisih soal Aturan AI dan Kehadiran Virtual Putin di Resor Florida Milik Trump
-  source: Euronews
-  url: https://www.euronews.com/2026/12/14/europe-tonight-g20-leaders-clash-over-ai-regulation-and-putins-virtual-presence-at-trumps-
+- title: Penyidik Eropa berangkat ke Serbia setelah ledakan pabrik tewaskan 16 orang
+  source: Los Angeles Times
+  url: https://www.latimes.com/world-nation/story/2026-12-21/european-investigators-visit-serbia-after-explosives-factory-blasts-kill-16-people
   good: false
   trending: false
-  why: Aturan AI global berdampak pada keselamatan, privasi, dan akses teknologi bagi semua orang.
+  why: ''
+  cat: WORLD
+  visual:
+    type: map
+    country: Serbia
+    place: Serbia
+    lat: 44.0165
+    lon: 21.0059
+    span: 25
+  photo:
+    url: https://cdn.stocksnap.io/img-thumbs/960w/B144524308.jpg
+    credit: Leeroy · CC0 · Stocksnap
+    page: https://stocksnap.io/photo/industrial-factory-B144524308
+    query: industrial factory
+  chart_check:
+    result: 'not used: 0 isn''t in the article'
+- title: Erdogan bersumpah Turki akan membalas jika dikecualikan dari aturan manufaktur UE
+  source: Devdiscourse
+  url: https://www.devdiscourse.com/article/international/4024126-erdogan-says-turkey-will-have-to-retaliate-if-it-is-excluded-from-eus-made-in-europe-rules
+  good: false
+  trending: false
+  why: Aturan perdagangan UE berdampak langsung pada lapangan kerja dan harga manufaktur Turki.
   cat: POLITICS
   visual:
-    type: icon
-  photo:
-    url: https://upload.wikimedia.org/wikipedia/commons/a/a1/PhotonQ-Demis_Hassabis_on_Artificial_Playful_Intelligence_%2815366514658%29_%282%29.jpg
-    credit: PhOtOnQuAnTiQuE from Earth France · CC BY-SA 2.0 · Wikimedia
-    page: https://commons.wikimedia.org/w/index.php?curid=59031104
-    query: artificial intelligence server
-- title: Intelijen Inggris Sebut Rusia Kemungkinan Tingkatkan Serangan ke Ukraina Sambil Hindari Konflik NATO
-  source: Republic World
-  url: https://www.republicworld.com/global-news/russia-likely-to-escalate-attacks-on-ukraine-and-avoid-war-with-nato-uk-intelligence-says-2026-12-14-143287
-  good: false
-  trending: true
-  why: ''
-  cat: CONFLICT
-  visual:
     type: map
-    country: Ukraine
-    place: Ukraina
-    lat: 48.3794
-    lon: 31.1656
-    span: 25
-    country2: Russia
-    place2: Rusia
-    lat2: 61.524
-    lon2: 105.3188
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Radar_station_on_Russkiy_Island.jpg/1280px-Radar_station_on_Russkiy_Island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Karamanskaya · CC0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Radar_station_on_Russkiy_Island.jpg
-    query: military radar station
-- title: ECB Desain Ulang Uang Kertas Euro dengan Gambar Sungai dan Burung untuk Gantikan Jembatan dan Jendela
-  source: Euronews
-  url: https://www.euronews.com/2026/12/14/ecb-unveils-new-euro-banknotes-featuring-rivers-and-birds-to-replace-bridges-and-windows
-  good: false
-  trending: false
-  why: ''
-  cat: ECONOMY
-  visual:
-    type: map
-    country: Germany
-    place: Frankfurt
-    lat: 50.1109
-    lon: 8.6821
-    span: 12
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/20_and_50_Euro_banknote_straps_delivered_by_G4S.jpg/1280px-20_and_50_Euro_banknote_straps_delivered_by_G4S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: BrayLockBoy · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:20_and_50_Euro_banknote_straps_delivered_by_G4S.jpg
-    query: euro banknotes cash
-- title: Ecovacs Menangkan Sengketa Hukum Lawan Papst Licensing Terkait Paten Penyedot Debu Pintar
-  source: JUVE Patent
-  url: https://www.juve-patent.com/cases/ecovacs-fends-off-papst-licensing-in-upc-dispute-over-smart-vacuum-cleaners/
-  good: false
-  trending: false
-  why: ''
-  cat: BUSINESS
-  visual:
-    type: icon
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/UMAX_U-Smart_Robot_Vacuum_%2850757397567%29.jpg/1280px-UMAX_U-Smart_Robot_Vacuum_%2850757397567%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Jirka Matousek from Brussels Taipei Hong Kong Sing · CC BY 2.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:UMAX_U-Smart_Robot_Vacuum_(50757397567).jpg
-    query: smart robotic vacuum
-- title: Jerman Investasikan hingga $5,3 Miliar untuk Proyek Industri Hijau demi Pangkas Emisi Karbon
-  source: Devdiscourse
-  url: https://www.devdiscourse.com/article/international/4020893-germany-earmarks-up-to-53-billion-for-new-carbon-cfds-across-13-industrial-projects
-  good: false
-  trending: false
-  why: ''
-  cat: CLIMATE
-  visual:
-    type: map
-    country: Germany
-    place: Jerman
-    lat: 51.1657
-    lon: 10.4515
+    country: Turkey
+    place: Turki
+    lat: 38.9637
+    lon: 35.2433
     span: 25
   photo:
-    url: https://upload.wikimedia.org/wikipedia/commons/b/bc/Wind_Turbine_Factory_on_the_banks_of_the_Tees_%28geograph_4017864%29.jpg
-    credit: Ian S · CC BY-SA 2.0 · Wikimedia
-    page: https://commons.wikimedia.org/w/index.php?curid=46998835
-    query: wind turbine factory
+    url: https://live.staticflickr.com/5028/5669492669_fb3a4e60b3_b.jpg
+    credit: wgauthier · CC BY-SA 2.0 · Flickr
+    page: https://www.flickr.com/photos/59442036@N08/5669492669
+    query: Turkish flag
+- title: Pria Inggris dijatuhi hukuman seumur hidup karena bius dan perkosa istrinya
+  source: The Tribune
+  url: https://www.tribuneindia.com/news/world/uk-man-who-drugged-and-raped-wife-and-invited-other-men-to-abuse-her-given-life-sentence/
+  good: false
+  trending: false
+  why: ''
+  cat: JUSTICE
+  visual:
+    type: map
+    country: United Kingdom
+    place: Britania Raya
+    lat: 55.3781
+    lon: -3.436
+    span: 25
+  photo:
+    url: https://live.staticflickr.com/3927/15247453148_64a9368140_b.jpg
+    credit: kevin dooley · CC BY 2.0 · Flickr
+    page: https://www.flickr.com/photos/12836528@N00/15247453148
+    query: court building
+  chart_check:
+    result: 'not used: 33 isn''t in the article; a quoted sentence isn''t in the article; shown as % but the article has no percentage'
+- title: Dompet bisnis UE dan AI hadapi ujian baru seambil alihnya kepemimpinan Lithuania
+  source: Dispatch Times
+  url: https://dispatchtimes.com/lithuania-eu-council-presidency-business-wallets-ai-january-2027/
+  good: false
+  trending: false
+  why: ''
+  cat: TECH
+  visual:
+    type: map
+    country: Lithuania
+    place: Lituania
+    lat: 55.1694
+    lon: 23.8813
+    span: 25
+  photo:
+    url: https://live.staticflickr.com/24/65675213_de819df88d_b.jpg
+    credit: zdw · CC BY-SA 2.0 · Flickr
+    page: https://www.flickr.com/photos/75783104@N00/65675213
+    query: server rack
+  chart_check:
+    result: 'not used: 84 isn''t in the article; 53 isn''t in the article; a quoted sentence isn''t in the article'
+- title: Pengacara ingatkan kekhawatiran atas kebijakan suaka Swiss yang lebih ketat
+  source: Le News
+  url: https://lenews.ch/2026/12/18/lawyers-voice-alarm-at-switzerlands-hardening-asylum-policy/
+  good: false
+  trending: false
+  why: Kebijakan suaka yang lebih ketat mengubah demografi komunitas dan perlindungan hukum.
+  cat: JUSTICE
+  visual:
+    type: map
+    country: Switzerland
+    place: Swiss
+    lat: 46.8182
+    lon: 8.2275
+    span: 25
+  photo:
+    url: https://upload.wikimedia.org/wikipedia/commons/5/5b/Swiss_Parliament_Building_Bern_2011.jpg
+    credit: Futbol vic · CC BY-SA 3.0 · Wikimedia
+    page: https://commons.wikimedia.org/w/index.php?curid=16340575
+    query: Swiss parliament building
+  chart_check:
+    result: 'not used: 0 isn''t in the article'
