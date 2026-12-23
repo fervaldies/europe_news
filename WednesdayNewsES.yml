@@ -1,110 +1,77 @@
-date: 2026-12-16
+date: 2026-12-23
 day: Wednesday
 news:
-- title: La cancelación del acuerdo de defensa de Serbia asesta un duro golpe a su industria armamentística en un momento crítico para Europa
-  source: CNBC TV18
-  url: https://www.cnbctv18.com/world/serbia-blasts-deal-blow-to-its-prized-defence-industry-at-critical-moment-for-europe-20055187.htm
+- title: Trump pide a Europa que llegue a un acuerdo con Putin o se arriesgue a perder el apoyo de EE. UU. en Ucrania
+  source: International Business Times
+  url: https://www.ibtimes.com/trump-ukraine-security-guarantees-russia-deal-3811205
   good: false
   trending: false
-  why: ''
+  why: La seguridad europea depende en gran medida de que continúe el apoyo militar de EE. UU.
   cat: POLITICS
   visual:
     type: map
-    country: Serbia
-    place: Serbia
-    lat: 44.0165
-    lon: 21.0059
+    country: Ukraine
+    place: Ucrania
+    lat: 48.3794
+    lon: 31.1656
     span: 25
-- title: Elon Musk lo celebra mientras los países de la UE aprueban el software de conducción autónoma supervisada de Tesla
-  source: The News International
-  url: https://www.thenews.com.pk/latest/1427817-great-milestone-elon-musk-reacts-as-eu-countries-back-teslas-supervised-fsd
+- title: El Banco Central Europeo insta a tener efectivo a mano ante el aumento de los ciberataques
+  source: The Economic Times
+  url: https://economictimes.indiatimes.com/news/international/world-news/ecb-joins-canada-in-cyberattack-warning-urges-people-to-keep-cash-at-home/articleshow/136958716.cms
   good: false
-  trending: true
-  why: Las aprobaciones de software de conducción autónoma impactan directamente en la seguridad vial y el transporte del futuro.
-  cat: TECH
+  trending: false
+  why: ''
+  cat: ECONOMY
   visual:
     type: icon
   photo:
-    url: https://upload.wikimedia.org/wikipedia/commons/8/86/Waymo_autonomous_car_in_San_Francisco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
-    credit: JirkaBulrush · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Waymo_autonomous_car_in_San_Francisco.jpg
-    query: autonomous car
-  chart_check:
-    result: 'not used: 42 isn''t in the article; 28 isn''t in the article; 19 isn''t in the article'
-- title: La UE revisa los planes para excluir a las startups israelíes de los programas de investigación en medio de cambios políticos
-  source: Euronews
-  url: https://www.euronews.com/2026/12/15/eu-reviews-plan-to-suspend-israeli-start-ups-from-research-programme-as-reset-takes-first-
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/All_Euro_banknotes.png/1280px-All_Euro_banknotes.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Bericht · CC0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:All_Euro_banknotes.png
+    query: EUR banknotes
+- title: Binance registra 3.000 millones de dólares de beneficio en Irlanda mientras paga muy pocos impuestos
+  source: Bloomberg Tax News
+  url: https://news.bloombergtax.com/daily-tax-report/binance-posts-3-billion-in-irish-pretax-profit-with-little-tax
   good: false
   trending: false
   why: ''
-  cat: WORLD
+  cat: BUSINESS
   visual:
     type: map
-    country: Israel
-    place: Israel
-    lat: 31.0461
-    lon: 34.8516
+    country: Ireland
+    place: Irlanda
+    lat: 53.1424
+    lon: -7.6921
     span: 25
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/U.S._Naval_Research_Laboratory_2019d.jpg/1280px-U.S._Naval_Research_Laboratory_2019d.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Antony-22 · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:U.S._Naval_Research_Laboratory_2019d.jpg
-    query: research laboratory
-- title: Microsoft sufre un segundo apagón importante en un mismo día que afecta a Outlook, Excel y Teams
-  source: Times Now
-  url: https://www.timesnownews.com/technology-science/microsoft-hit-by-another-outage-in-a-day-outlook-excel-teams-and-other-services-affected-article-156674063
+  chart_check:
+    result: 'not used: a size comparison needs 2–4 amounts'
+- title: Bavarian Nordic anuncia novedades sobre su programa de recompra de acciones
+  source: The Manila Times
+  url: https://www.manilatimes.net/2026/12/21/tmt-newswire/globenewswire/bavarian-nordic-transactions-in-connection-with-share-buy-back-program/2495628
+  good: false
+  trending: false
+  why: ''
+  cat: BUSINESS
+  visual:
+    type: map
+    country: Denmark
+    place: Dinamarca
+    lat: 56.2639
+    lon: 9.5018
+    span: 25
+  chart_check:
+    result: 'not used: 1.25699e+08 isn''t in the article'
+- title: Lituania asume la presidencia de la UE con las carteras digitales y la inteligencia artificial como prioridades
+  source: Dispatch Times
+  url: https://dispatchtimes.com/lithuania-eu-council-presidency-business-wallets-ai-january-2027/
   good: false
   trending: false
   why: ''
   cat: TECH
   visual:
-    type: chart
-    chart: bars
-    unit: '%'
-    prefix: ''
-    decimals: 1
-    source: Downdetector
-    hedge: false
-    title_en: Microsoft 365 complaints breakdown
-    labels_en:
-    - Excel
-    - login issues
-    - SharePoint
-    values:
-    - 39
-    - 25
-    - 21
-    title_es: Desglose de reclamaciones de Microsoft 365
-    labels_es:
-    - Excel
-    - problemas de inicio de sesión
-    - SharePoint
-    fallback:
-      type: icon
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Google_server%2C_circa_1999%2C_Computer_History_Museum.jpg/1280px-Google_server%2C_circa_1999%2C_Computer_History_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: The wub · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Google_server,_circa_1999,_Computer_History_Museum.jpg
-    query: computer server
-  chart_check:
-    result: ok
-    template: bars
-- title: Trump afirma que Turquía ha abandonado los sistemas de misiles rusos, lo que podría reactivar el acuerdo sobre los cazas F-35
-  source: Pagenews.gr
-  url: https://www.pagenews.gr/2026/12/15/english-edition/trump-says-turkey-has-given-up-s-400s-f-35-deal-opens-new-strategic-questions-for-greece/
-  good: false
-  trending: true
-  why: ''
-  cat: POLITICS
-  visual:
     type: map
-    country: Turkey
-    place: Turquía
-    lat: 38.9637
-    lon: 35.2433
+    country: Lithuania
+    place: Lituania
+    lat: 55.1694
+    lon: 23.8813
     span: 25
-  photo:
-    url: https://live.staticflickr.com/91/276981732_8f92d11187_b.jpg
-    credit: eschipul · CC BY-SA 2.0 · Flickr
-    page: https://www.flickr.com/photos/16638697@N00/276981732
-    query: fighter jet
