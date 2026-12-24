@@ -1,122 +1,115 @@
-date: 2026-12-17
+date: 2026-12-24
 day: Thursday
 news:
-- title: Los vinos europeos pronto serán mucho más baratos al bajar los impuestos a la importación del 150 % al 20 %
-  source: The Economic Times
-  url: https://economictimes.indiatimes.com/industry/cons-products/liquor/india-eu-fta-european-wines-to-get-cheaper-as-import-duties-fall-from-150-to-20/articleshow/136798192.cms
-  good: false
-  trending: false
-  why: Los consumidores ahorrarán dinero en vinos europeos importados.
-  cat: BUSINESS
-  visual:
-    type: icon
-  photo:
-    url: https://live.staticflickr.com/7002/6838210225_c9526bcbac_b.jpg
-    credit: sermoa · CC BY-SA 2.0 · Flickr
-    page: https://www.flickr.com/photos/89953410@N00/6838210225
-    query: wine glasses
-  chart_check:
-    result: 'not used: then vs now needs two dates and 1–3 things; the headline says 150% but the chart doesn''t; the headline says 20% but the chart doesn''t'
-- title: Europa da un paso importante hacia la independencia de la NASA y SpaceX
-  source: Newsweek
-  url: https://www.newsweek.com/europe-takes-major-step-toward-independence-from-nasa-spacex-12830979
-  good: false
-  trending: false
-  why: ''
-  cat: TECH
-  visual:
-    type: icon
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Ares_I-X_launch_08.jpg/1280px-Ares_I-X_launch_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: NASA/Sandra Joseph and Kevin O'Connell · Public domain · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Ares_I-X_launch_08.jpg
-    query: space rocket
-- title: La economía española crece al doble de velocidad que el resto de Europa
-  source: EUROPE SAYS
-  url: https://www.europesays.com/3445294/
-  good: false
-  trending: false
-  why: ''
-  cat: ECONOMY
-  visual:
-    type: chart
-    chart: waffle
-    unit: '%'
-    prefix: ''
-    decimals: 1
-    source: government data
-    hedge: false
-    title_en: Latin American foreign contributors share
-    labels_en:
-    - Latin American foreign contributors
-    values:
-    - 36.4
-    title_es: Porcentaje de cotizantes extranjeros latinoamericanos
-    labels_es:
-    - Cotizantes extranjeros latinoamericanos
-    fallback:
-      type: map
-      country: Spain
-      place: España
-      lat: 40.4637
-      lon: -3.7492
-      span: 12
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Edificios_Skyline_Madrid_03.jpg/1280px-Edificios_Skyline_Madrid_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Luis García ( Zaqarbal ) · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Edificios_Skyline_Madrid_03.jpg
-    query: madrid skyline
-  chart_check:
-    result: ok
-    template: waffle
-- title: Un ex predicador laico de 92 años ha sido condenado a prisión por agredir indecentemente a hermanas huérfanas
-  source: The Irish Times
-  url: https://www.irishtimes.com/crime-law/courts/2026/12/16/former-church-of-ireland-lay-preacher-92-jailed-for-indecent-assault-of-orphan-sisters/
-  good: false
-  trending: false
-  why: ''
-  cat: JUSTICE
-  visual:
-    type: number
-    number: '92'
-    label: años
-  chart_check:
-    result: 'not used: 0 isn''t in the article'
-- title: Lord Dodds dice a Bryant que el freno de Stormont es una pérdida de tiempo total
-  source: Northern Echo
-  url: https://www.thenorthernecho.co.uk/news/national/26824857.stormont-brake-complete-waste-time-lord-dodds-tells-bryant/
+- title: El nuevo Parlamento español se reúne mientras los conservadores y la extrema derecha negocian un pacto de coalición.
+  source: Los Angeles Times
+  url: https://www.latimes.com/world-nation/story/2026-12-23/spains-new-parliament-meets-as-conservatives-far-right-negotiate-coalition-deal
   good: false
   trending: false
   why: ''
   cat: POLITICS
   visual:
+    type: map
+    country: Spain
+    place: Madrid
+    lat: 40.4168
+    lon: -3.7038
+    span: 3
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Parlament_Wien_abends.jpg/1280px-Parlament_Wien_abends.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Thomas Wolf , www.foto-tw.de · CC BY-SA 3.0 de · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Parlament_Wien_abends.jpg
+    query: parliament building
+  chart:
     type: chart
-    chart: waffle
-    unit: '%'
+    chart: bars
+    unit: ''
     prefix: ''
     decimals: 0
-    source: The Irish Times
+    source: Associated Press
     hedge: false
-    title_en: Irish Sea checks to be removed
+    title_en: Parliamentary seats by party
     labels_en:
-    - post-Brexit Irish Sea checks are to be removed
+    - Popular Party
+    - Socialists
+    - Vox
     values:
-    - 90
-    title_es: Se eliminarán los controles en el mar de Irlanda
+    - 132
+    - 116
+    - 52
+    title_es: Escaños parlamentarios por partido
     labels_es:
-    - Los controles en el mar de Irlanda posteriores al Brexit van a eliminarse
-    fallback:
-      type: map
-      country: United Kingdom
-      place: Stormont
-      lat: 54.6037
-      lon: -5.829
-      span: 3
-  photo:
-    url: https://upload.wikimedia.org/wikipedia/commons/a/a0/CNE_Govt_building_1913.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
-    credit: City of Toronto Works Department · Public domain · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:CNE_Govt_building_1913.jpg
-    query: government building
+    - Partido Popular
+    - Socialistas
+    - Vox
   chart_check:
     result: ok
-    template: waffle
+    template: bars
+- title: Las restricciones estadounidenses a los materiales chinos amenazan el acceso de Europa al mercado de defensa.
+  source: Sputnik News
+  url: https://sputnikglobe.com/20261223/us-restrictions-on-chinese-materials-threaten-eus-defense-market-access--reports-1125299310.html
+  good: false
+  trending: false
+  why: Afecta a los puestos de defensa locales y al coste del equipo militar.
+  cat: ECONOMY
+  visual:
+    type: map
+    country: United States of America
+    place: Washington
+    lat: 38.8951
+    lon: -77.0364
+    span: 25
+  photo:
+    url: https://live.staticflickr.com/1510/26007493811_a972041466_b.jpg
+    credit: infomatique · CC BY-SA 2.0 · Flickr
+    page: https://www.flickr.com/photos/80824546@N00/26007493811
+    query: military hardware
+- title: El regulador estadounidense advierte a Europa de que las empresas de satélites extranjeras se enfrentarán a restricciones de trato igualitario.
+  source: Times of India
+  url: https://timesofindia.indiatimes.com/technology/tech-news/fcc-chairman-brendan-carr-sends-a-warning-to-europe-over-treatment-of-us-satellite-companies-we-will-treat-european-operators-doing-business-here-the-same-way-that-/articleshow/136989114.cms
+  good: false
+  trending: false
+  why: ''
+  cat: TECH
+  visual:
+    type: map
+    country: United States of America
+    place: Washington
+    lat: 38.8951
+    lon: -77.0364
+    span: 25
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Satcom%2C_Communication_Satellite_-_GPN-2003-00010.jpg/1280px-Satcom%2C_Communication_Satellite_-_GPN-2003-00010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: NASA · Public domain · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Satcom,_Communication_Satellite_-_GPN-2003-00010.jpg
+    query: communication satellite
+- title: Alemania planea una emisión récord de bonos de 637.000 millones de euros en un contexto de aumento de la deuda.
+  source: Natural News
+  url: https://www.naturalnews.com/2026-12-22-germany-bond-issuance-high-debt-gdp-ratio.html
+  good: false
+  trending: false
+  why: ''
+  cat: ECONOMY
+  visual:
+    type: number
+    number: '637'
+    label: mil millones de euros
+  photo:
+    url: https://live.staticflickr.com/6224/6277208078_ba4346d10a_b.jpg
+    credit: NS Newsflash · CC BY 2.0 · Flickr
+    page: https://www.flickr.com/photos/62693815@N03/6277208078
+    query: financial document
+- title: La federación rusa de biatlón pierde su recurso judicial contra la prohibición relacionada con la guerra.
+  source: WTOP
+  url: https://wtop.com/sports/2026/12/russian-biathlon-federation-fails-in-cas-challenge-over-ban-during-war-on-ukraine/
+  good: false
+  trending: false
+  why: ''
+  cat: SPORT
+  visual:
+    type: icon
+  photo:
+    url: https://upload.wikimedia.org/wikipedia/commons/4/49/Izhmash_7-4_Biathlon_Rifle_in_Gun_Case.jpg
+    credit: Joe Goldberg from Seattle, WA, USA · CC BY 2.0 · Wikimedia
+    page: https://commons.wikimedia.org/w/index.php?curid=82245895
+    query: biathlon rifle
