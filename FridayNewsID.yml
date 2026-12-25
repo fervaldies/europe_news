@@ -1,97 +1,127 @@
-date: 2026-12-18
+date: 2026-12-25
 day: Friday
 news:
-- title: Varian Baru Covid Menyebar di Eropa dan AS
-  source: Stoke Sentinel
-  url: https://www.stokesentinel.co.uk/news/stoke-on-trent-news/new-covid-variant-spreads-across-11284479
+- title: Gencatan senjata Natal terancam setelah Ukraina dan Rusia saling tuduh langgar aturan
+  source: Times Now
+  url: https://www.timesnownews.com/world/europe/russia-ukraine-christmas-ceasefire-violations-donbas-zaporizhzhia-attacks-zelenskyy-putin-article-156722557
   good: false
   trending: false
-  why: Varian virus baru dapat meningkatkan tingkat infeksi dan penerimaan rumah sakit secara lokal.
-  cat: HEALTH
-  visual:
-    type: icon
-  photo:
-    url: https://upload.wikimedia.org/wikipedia/commons/5/52/2cme_sarscov_orf9b.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
-    credit: Opabinia regalis · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:2cme_sarscov_orf9b.png
-    query: coronavirus molecule
-- title: Alasan Eropa Berpacu Bangun Alternatif Sistem Rudal Patriot Buatan AS
-  source: Norfolk Virginian-Pilot
-  url: https://www.pilotonline.com/2026/12/17/europe-patriot-batteries-alternative/
-  good: false
-  trending: false
-  why: ''
+  why: Ini memengaruhi keselamatan dan kelangsungan hidup keluarga di zona perang.
   cat: CONFLICT
   visual:
     type: map
-    country: Germany
-    place: Eropa
-    lat: 50.1109
-    lon: 8.6821
+    country: Ukraine
+    place: Ukraina
+    lat: 48.3794
+    lon: 31.1656
     span: 25
+    country2: Russia
+    place2: Rusia
+    lat2: 61.524
+    lon2: 105.3188
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Ballistic_Missile_Defense_System_%28BMDS%29_Overview.jpg/1280px-Ballistic_Missile_Defense_System_%28BMDS%29_Overview.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Missile Defense Agency, USA (www.mda.mil), first u · Public domain · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Ballistic_Missile_Defense_System_(BMDS)_Overview.jpg
-    query: missile defense system
-- title: Finlandia Sebut Rusia Targetkan Aplikasi Pesan Pegawai Pemerintah
-  source: Breitbart News Network
-  url: https://www.breitbart.com/europe/2026/12/17/finland-says-russian-intelligence-targeted-signal-messenger-accounts-of-govt-employees/
-  good: false
-  trending: false
-  why: Serangan siber asing dapat membahayakan komunikasi pemerintah yang sensitif dan keamanan nasional.
-  cat: TECH
-  visual:
-    type: map
-    country: Finland
-    place: Helsinki
-    lat: 60.1699
-    lon: 24.9384
-    span: 12
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Teddy_bear_that_says_remote-controlled_%28via_smartphone_app%29_sentences.jpg/1280px-Teddy_bear_that_says_remote-controlled_%28via_smartphone_app%29_sentences.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Syced · CC0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Teddy_bear_that_says_remote-controlled_(via_smartphone_app)_sentences.jpg
-    query: smartphone messaging app
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/German_winter_watch_in_the_Vosges._Transporting_logs_for_contruction_of_trenches_and_dug-outs_-_NARA_-_17390236.jpg/1280px-German_winter_watch_in_the_Vosges._Transporting_logs_for_contruction_of_trenches_and_dug-outs_-_NARA_-_17390236.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Unknown author Unknown author or not provided · Public domain · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:German_winter_watch_in_the_Vosges._Transporting_logs_for_contruction_of_trenches_and_dug-outs_-_NARA_-_17390236.jpg
+    query: military trench winter
   chart_check:
     result: 'not used: bars need 2–8 values (got 1)'
-- title: Pengadilan Tinggi UE Dukung Pajak Bank Swedia dalam Sengketa Bantuan Negara
-  source: Bloomberg Tax News
-  url: https://news.bloombergtax.com/daily-tax-report/eu-top-court-lets-swedens-bank-tax-stand-in-state-aid-dispute
+- title: Kacamata pintar Meta dilarang di Belanda di tengah kekhawatiran privasi yang meningkat
+  source: Firstpost
+  url: https://www.firstpost.com/tech/meta-smart-glasses-banned-in-netherlands-as-privacy-concerns-grow-across-europe-and-us-14068963.html
   good: false
   trending: false
   why: ''
-  cat: ECONOMY
+  cat: TECH
   visual:
     type: map
-    country: Sweden
-    place: Stockholm
-    lat: 59.3293
-    lon: 18.0686
+    country: Netherlands
+    place: Belanda
+    lat: 52.1326
+    lon: 5.2913
     span: 12
+  photo:
+    url: https://live.staticflickr.com/5681/30582914536_4bcdc673a5_b.jpg
+    credit: freestocks.org · CC0 · Flickr
+    page: https://www.flickr.com/photos/135396164@N05/30582914536
+    query: smart glasses tech
+- title: Turki dan Irak tandatangani perjanjian besar untuk dongkrak jalur perdagangan
+  source: Middle East Monitor
+  url: https://www.middleeastmonitor.com/20261224-turkiye-iraq-sign-historic-accord-to-advance-development-road-project/
+  good: false
+  trending: false
+  why: ''
+  cat: BUSINESS
+  visual:
+    type: map
+    country: Turkey
+    place: Turki
+    lat: 38.9637
+    lon: 35.2433
+    span: 25
+    country2: Iraq
+    place2: Irak
+    lat2: 33.2232
+    lon2: 43.6793
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Cargo_ship_PONTIAC%2C_ENI_02320416%2C_MMSI_244660959._15-07-2024._%28actm.%29.jpg/1280px-Cargo_ship_PONTIAC%2C_ENI_02320416%2C_MMSI_244660959._15-07-2024._%28actm.%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Agnes Monkelbaan · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Cargo_ship_PONTIAC,_ENI_02320416,_MMSI_244660959._15-07-2024._(actm.).jpg
+    query: cargo ship port
+- title: Italia selidiki Google dan Microsoft terkait pembatasan paket berbayar
+  source: TNW
+  url: https://thenextweb.com/news/italy-google-microsoft-subscription-limits-gemini-xbox
+  good: false
+  trending: false
+  why: ''
+  cat: BUSINESS
+  visual:
+    type: map
+    country: Italy
+    place: Italia
+    lat: 41.8719
+    lon: 12.5674
+    span: 25
   photo:
     url: https://upload.wikimedia.org/wikipedia/commons/9/95/Eastern_Law_Courts_Building_%28facade%29.JPG
     credit: Exploringlife · CC BY-SA 4.0 · Wikimedia
     page: https://commons.wikimedia.org/w/index.php?curid=42565079
     query: court building facade
-- title: Harga Gas Eropa Turun di Bawah €70 untuk Pertama Kalinya Sejak September
-  source: OilPrice
-  url: https://oilprice.com/Latest-Energy-News/World-News/Europes-Gas-Price-Drops-Below-70-for-First-Time-Since-September.html
+  chart:
+    type: chart
+    chart: waffle
+    unit: '%'
+    prefix: ''
+    decimals: 0
+    source: Microsoft
+    hedge: false
+    title_en: Subscribers affected by caps
+    labels_en:
+    - of subscribers affected
+    values:
+    - 4
+    title_id: Pelanggan yang terkena dampak batas
+    labels_id:
+    - dari pelanggan yang terkena dampak
+  chart_check:
+    result: ok
+    template: waffle
+- title: Universitas di India peroleh akses langsung ke hibah riset UE mulai Januari 2027
+  source: India.com
+  url: https://www.india.com/education/good-news-for-students-in-india-as-indian-universities-set-to-gain-direct-access-to-eu-research-grants-from-jan-2027-8555891/
   good: true
   trending: false
   why: ''
   cat: GOOD NEWS
   visual:
     type: map
-    country: Germany
-    place: Eropa
-    lat: 50.1109
-    lon: 8.6821
+    country: India
+    place: India
+    lat: 20.5937
+    lon: 78.9629
     span: 25
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Gasoducto_junto_a_la_B-145%2C_Chile%2C_2016-02-09%2C_DD_32.JPG/1280px-Gasoducto_junto_a_la_B-145%2C_Chile%2C_2016-02-09%2C_DD_32.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Diego Delso · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Gasoducto_junto_a_la_B-145,_Chile,_2016-02-09,_DD_32.JPG
-    query: natural gas pipeline
-  chart_check:
-    result: 'not used: 69.075 isn''t in the article'
+    url: https://upload.wikimedia.org/wikipedia/commons/4/49/Langston_University_-_Campus_Building.jpg
+    credit: 2C2K Photography · CC BY 2.0 · Wikimedia
+    page: https://commons.wikimedia.org/w/index.php?curid=97271731
+    query: university campus building
