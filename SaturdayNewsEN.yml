@@ -1,122 +1,88 @@
-date: 2026-12-19
+date: 2026-12-26
 day: Saturday
 news:
-- title: Ukraine hits the Crimean Bridge again just before a planned holiday ceasefire.
-  source: Times Now
-  url: https://www.timesnownews.com/world/europe/russia-ukraine-war-crimea-bridge-attack-vladimir-putin-christmas-holiday-ceasefire-article-156695717
+- title: Von der Leyen calls Finland airspace violation unacceptable as the EU unveils a new security plan
+  source: Pagenews.gr
+  url: https://www.pagenews.gr/2026/12/25/english-edition/von-der-leyen-finland-airspace-violation-completely-unacceptable-eu-unveils-new-security-agenda/
   good: false
   trending: false
-  why: It threatens civilian safety and prolongs the regional war.
-  cat: CONFLICT
-  visual:
-    type: map
-    country: Ukraine
-    place: Crimean Bridge
-    lat: 45.2517
-    lon: 36.5411
-    span: 3
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Cincinnati-roebling-suspension-bridge.jpg/1280px-Cincinnati-roebling-suspension-bridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Derek Jensen ( Tysto ) · Public domain · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Cincinnati-roebling-suspension-bridge.jpg
-    query: suspension bridge
-- title: China's Geely takes over two Volvo factories to expand European production.
-  source: The Straits Times
-  url: https://www.straitstimes.com/business/companies-markets/chinas-geely-takes-over-two-volvo-cars-factories-expanding-european-production
-  good: false
-  trending: false
-  why: ''
-  cat: BUSINESS
-  visual:
-    type: chart
-    chart: waffle
-    unit: '%'
-    prefix: ''
-    decimals: 0
-    source: Volvo Cars
-    hedge: false
-    title_en: Volvo sells stake in plant
-    labels_en:
-    - of Ghent plant sold to Geely
-    values:
-    - 75
-    fallback:
-      type: icon
-  photo:
-    url: https://live.staticflickr.com/3424/3391637194_fabf83771f_b.jpg
-    credit: jurvetson · CC BY 2.0 · Flickr
-    page: https://www.flickr.com/photos/44124348109@N01/3391637194
-    query: car factory interior
-  chart_check:
-    result: ok
-    template: waffle
-- title: Polish President says the US wants to build a 'Fort Trump' military base.
-  source: Newsweek
-  url: https://www.newsweek.com/polish-president-says-us-wants-to-build-fort-trump-military-base-12839193
-  good: false
-  trending: false
-  why: ''
+  why: European airspace breaches threaten regional security and civilian safety.
   cat: POLITICS
   visual:
-    type: chart
-    chart: bars
-    unit: ''
-    prefix: ''
-    decimals: 0
-    source: Newsweek
-    hedge: false
-    title_en: US Troops in Europe
-    labels_en:
-    - Total in Europe
-    - Stationed in Germany
-    values:
-    - 80000
-    - 38000
-    fallback:
-      type: map
-      country: Poland
-      place: Warsaw
-      lat: 52.2297
-      lon: 21.0122
-      span: 12
+    type: map
+    country: Finland
+    place: Finland
+    lat: 64.9682
+    lon: 25.7538
+    span: 25
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/2014-03-09_-_Perevalne_military_base_-_0176.JPG/1280px-2014-03-09_-_Perevalne_military_base_-_0176.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Anton Holoborodko (Антон Голобородько) · CC BY-SA 3.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:2014-03-09_-_Perevalne_military_base_-_0176.JPG
-    query: military base fence
-  chart_check:
-    result: ok
-    template: bars
-- title: A major European oil company is hacked, disrupting systems and gas trading in three countries.
-  source: Times of India
-  url: https://timesofindia.indiatimes.com/technology/tech-news/one-of-the-largest-oil-companies-in-europe-hacked-it-systems-gas-trading-hit-across-three-countries/articleshow/136830217.cms
+    url: https://live.staticflickr.com/91/276981732_8f92d11187_b.jpg
+    credit: eschipul · CC BY-SA 2.0 · Flickr
+    page: https://www.flickr.com/photos/16638697@N00/276981732
+    query: fighter jet
+- title: China makes a $322 million move to control strategic minerals in Namibia as Europe watches
+  source: EUROPE SAYS
+  url: https://www.europesays.com/3467738/
   good: false
   trending: false
-  why: It can disrupt local fuel supplies and raise prices.
-  cat: TECH
+  why: Global control over critical minerals directly impacts consumer tech prices.
+  cat: BUSINESS
+  visual:
+    type: map
+    country: Namibia
+    place: Namibia
+    lat: -22.9576
+    lon: 18.4904
+    span: 25
+  photo:
+    url: https://upload.wikimedia.org/wikipedia/commons/f/ff/Belaz_haul_truck_and_a_Hitachi_mining_excavator.jpg
+    credit: Sandrerro; Original uploader was Sandrerro at ru.w · CC BY-SA 3.0 · Wikimedia
+    page: https://commons.wikimedia.org/w/index.php?curid=19251314
+    query: mining excavator
+- title: Trump’s new farm law sparks European worries over protected food names
+  source: Euronews
+  url: https://www.euronews.com/2026/12/25/trumps-new-farm-law-sparks-concern-europe-protected-food-names
+  good: false
+  trending: false
+  why: New trade rules may raise food prices and alter grocery availability.
+  cat: BUSINESS
+  visual:
+    type: map
+    country: United States of America
+    place: United States
+    lat: 37.0902
+    lon: -95.7129
+    span: 25
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Farm_workers_with_tractor_in_Namibia.jpg/1280px-Farm_workers_with_tractor_in_Namibia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Tim Brunauer on behalf of Deutsche Gesellschaft fü · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Farm_workers_with_tractor_in_Namibia.jpg
+    query: farm tractor
+- title: The EU’s bland new banknotes show a lack of strength
+  source: The Spectator
+  url: https://spectator.com/article/the-eus-bland-new-banknotes-betray-its-weakness/
+  good: false
+  trending: false
+  why: ''
+  cat: SOCIETY
   visual:
     type: icon
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Gas_pumps_Winslow_AZ_2026-04-06_11-14-17_1.jpg/1280px-Gas_pumps_Winslow_AZ_2026-04-06_11-14-17_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: G. Edward Johnson · CC BY 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Gas_pumps_Winslow_AZ_2026-04-06_11-14-17_1.jpg
-    query: gas station pumps
-- title: EU foreign policy chief Kallas warns that delaying Palestinian elections could jeopardize European aid.
-  source: Middle East Monitor
-  url: https://www.middleeastmonitor.com/20261216-eus-kallas-warns-palestinian-authority-that-election-delays-could-jeopardise-european-aid/
+    url: https://live.staticflickr.com/4158/34442709025_ec1092de6c_b.jpg
+    credit: driver Photographer · CC BY-SA 2.0 · Flickr
+    page: https://www.flickr.com/photos/72334647@N03/34442709025
+    query: euro banknotes
+- title: Britain makes airport security easier while Europe makes it harder
+  source: The Telegraph
+  url: https://www.telegraph.co.uk/travel/news/britain-offers-best-arrival-foreign-visitors/
   good: false
   trending: false
   why: ''
-  cat: POLITICS
+  cat: TRANSPORT
   visual:
     type: map
-    country: Belgium
-    place: Brussels
-    lat: 50.8503
-    lon: 4.3517
-    span: 12
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/East_fa%C3%A7ade_of_Hungarian_Parliament_Building_%28Orsz%C3%A1gh%C3%A1z%29_at_twilight_%28composite_image%29.jpg/1280px-East_fa%C3%A7ade_of_Hungarian_Parliament_Building_%28Orsz%C3%A1gh%C3%A1z%29_at_twilight_%28composite_image%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Jules Verne Times Two · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:East_fa%C3%A7ade_of_Hungarian_Parliament_Building_(Orsz%C3%A1gh%C3%A1z)_at_twilight_(composite_image).jpg
-    query: parliament building facade
+    country: United Kingdom
+    place: Britain
+    lat: 55.3781
+    lon: -3.436
+    span: 25

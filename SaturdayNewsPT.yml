@@ -1,129 +1,88 @@
-date: 2026-12-19
+date: 2026-12-26
 day: Saturday
 news:
-- title: Ucrânia atinge a Ponte da Crimeia novamente pouco antes de cessar-fogo planejado para feriado.
-  source: Times Now
-  url: https://www.timesnownews.com/world/europe/russia-ukraine-war-crimea-bridge-attack-vladimir-putin-christmas-holiday-ceasefire-article-156695717
+- title: Von der Leyen chama violação do espaço aéreo da Finlândia de inaceitável enquanto UE revela novo plano de segurança
+  source: Pagenews.gr
+  url: https://www.pagenews.gr/2026/12/25/english-edition/von-der-leyen-finland-airspace-violation-completely-unacceptable-eu-unveils-new-security-agenda/
   good: false
   trending: false
-  why: Ameaça a segurança civil e prolonga a guerra regional.
-  cat: CONFLICT
-  visual:
-    type: map
-    country: Ukraine
-    place: Ponte da Crimeia
-    lat: 45.2517
-    lon: 36.5411
-    span: 3
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Cincinnati-roebling-suspension-bridge.jpg/1280px-Cincinnati-roebling-suspension-bridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Derek Jensen ( Tysto ) · Public domain · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Cincinnati-roebling-suspension-bridge.jpg
-    query: suspension bridge
-- title: Geely, da China, assume duas fábricas da Volvo para expandir produção europeia.
-  source: The Straits Times
-  url: https://www.straitstimes.com/business/companies-markets/chinas-geely-takes-over-two-volvo-cars-factories-expanding-european-production
-  good: false
-  trending: false
-  why: ''
-  cat: BUSINESS
-  visual:
-    type: chart
-    chart: waffle
-    unit: '%'
-    prefix: ''
-    decimals: 0
-    source: Volvo Cars
-    hedge: false
-    title_en: Volvo sells stake in plant
-    labels_en:
-    - of Ghent plant sold to Geely
-    values:
-    - 75
-    title_pt: Volvo vende participação em fábrica
-    labels_pt:
-    - da fábrica de Gante vendida à Geely
-    fallback:
-      type: icon
-  photo:
-    url: https://live.staticflickr.com/3424/3391637194_fabf83771f_b.jpg
-    credit: jurvetson · CC BY 2.0 · Flickr
-    page: https://www.flickr.com/photos/44124348109@N01/3391637194
-    query: car factory interior
-  chart_check:
-    result: ok
-    template: waffle
-- title: Presidente polonês diz que os EUA querem construir base militar 'Fort Trump'.
-  source: Newsweek
-  url: https://www.newsweek.com/polish-president-says-us-wants-to-build-fort-trump-military-base-12839193
-  good: false
-  trending: false
-  why: ''
+  why: Violações do espaço aéreo europeu ameaçam a segurança regional e a segurança civil.
   cat: POLITICS
   visual:
-    type: chart
-    chart: bars
-    unit: ''
-    prefix: ''
-    decimals: 0
-    source: Newsweek
-    hedge: false
-    title_en: US Troops in Europe
-    labels_en:
-    - Total in Europe
-    - Stationed in Germany
-    values:
-    - 80000
-    - 38000
-    title_pt: Tropas dos EUA na Europa
-    labels_pt:
-    - Total na Europa
-    - Estacionadas na Alemanha
-    fallback:
-      type: map
-      country: Poland
-      place: Varsóvia
-      lat: 52.2297
-      lon: 21.0122
-      span: 12
+    type: map
+    country: Finland
+    place: Finlândia
+    lat: 64.9682
+    lon: 25.7538
+    span: 25
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/2014-03-09_-_Perevalne_military_base_-_0176.JPG/1280px-2014-03-09_-_Perevalne_military_base_-_0176.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Anton Holoborodko (Антон Голобородько) · CC BY-SA 3.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:2014-03-09_-_Perevalne_military_base_-_0176.JPG
-    query: military base fence
-  chart_check:
-    result: ok
-    template: bars
-- title: Grande petrolífera europeia sofre ataque hacker, paralisando sistemas e comércio de gás em três países.
-  source: Times of India
-  url: https://timesofindia.indiatimes.com/technology/tech-news/one-of-the-largest-oil-companies-in-europe-hacked-it-systems-gas-trading-hit-across-three-countries/articleshow/136830217.cms
+    url: https://live.staticflickr.com/91/276981732_8f92d11187_b.jpg
+    credit: eschipul · CC BY-SA 2.0 · Flickr
+    page: https://www.flickr.com/photos/16638697@N00/276981732
+    query: fighter jet
+- title: China faz movimento de US$ 322 milhões para controlar minerais estratégicos na Namíbia enquanto a Europa observa
+  source: EUROPE SAYS
+  url: https://www.europesays.com/3467738/
   good: false
   trending: false
-  why: Pode perturbar o abastecimento local de combustível e subir os preços.
-  cat: TECH
+  why: O controle global sobre minerais críticos impacta diretamente os preços da tecnologia de consumo.
+  cat: BUSINESS
+  visual:
+    type: map
+    country: Namibia
+    place: Namíbia
+    lat: -22.9576
+    lon: 18.4904
+    span: 25
+  photo:
+    url: https://upload.wikimedia.org/wikipedia/commons/f/ff/Belaz_haul_truck_and_a_Hitachi_mining_excavator.jpg
+    credit: Sandrerro; Original uploader was Sandrerro at ru.w · CC BY-SA 3.0 · Wikimedia
+    page: https://commons.wikimedia.org/w/index.php?curid=19251314
+    query: mining excavator
+- title: Nova lei agrícola de Trump gera preocupações europeias sobre nomes de alimentos protegidos
+  source: Euronews
+  url: https://www.euronews.com/2026/12/25/trumps-new-farm-law-sparks-concern-europe-protected-food-names
+  good: false
+  trending: false
+  why: Novas regras comerciais podem aumentar os preços dos alimentos e alterar a disponibilidade nos supermercados.
+  cat: BUSINESS
+  visual:
+    type: map
+    country: United States of America
+    place: Estados Unidos
+    lat: 37.0902
+    lon: -95.7129
+    span: 25
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Farm_workers_with_tractor_in_Namibia.jpg/1280px-Farm_workers_with_tractor_in_Namibia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Tim Brunauer on behalf of Deutsche Gesellschaft fü · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Farm_workers_with_tractor_in_Namibia.jpg
+    query: farm tractor
+- title: Novas cédulas sem graça da UE mostram falta de força
+  source: The Spectator
+  url: https://spectator.com/article/the-eus-bland-new-banknotes-betray-its-weakness/
+  good: false
+  trending: false
+  why: ''
+  cat: SOCIETY
   visual:
     type: icon
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Gas_pumps_Winslow_AZ_2026-04-06_11-14-17_1.jpg/1280px-Gas_pumps_Winslow_AZ_2026-04-06_11-14-17_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: G. Edward Johnson · CC BY 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Gas_pumps_Winslow_AZ_2026-04-06_11-14-17_1.jpg
-    query: gas station pumps
-- title: Chefe de política externa da UE, Kallas, adverte que adiar eleições palestinas pode comprometer ajuda europeia.
-  source: Middle East Monitor
-  url: https://www.middleeastmonitor.com/20261216-eus-kallas-warns-palestinian-authority-that-election-delays-could-jeopardise-european-aid/
+    url: https://live.staticflickr.com/4158/34442709025_ec1092de6c_b.jpg
+    credit: driver Photographer · CC BY-SA 2.0 · Flickr
+    page: https://www.flickr.com/photos/72334647@N03/34442709025
+    query: euro banknotes
+- title: Grã-Bretanha facilita segurança em aeroportos enquanto a Europa dificulta
+  source: The Telegraph
+  url: https://www.telegraph.co.uk/travel/news/britain-offers-best-arrival-foreign-visitors/
   good: false
   trending: false
   why: ''
-  cat: POLITICS
+  cat: TRANSPORT
   visual:
     type: map
-    country: Belgium
-    place: Bruxelas
-    lat: 50.8503
-    lon: 4.3517
-    span: 12
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/East_fa%C3%A7ade_of_Hungarian_Parliament_Building_%28Orsz%C3%A1gh%C3%A1z%29_at_twilight_%28composite_image%29.jpg/1280px-East_fa%C3%A7ade_of_Hungarian_Parliament_Building_%28Orsz%C3%A1gh%C3%A1z%29_at_twilight_%28composite_image%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Jules Verne Times Two · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:East_fa%C3%A7ade_of_Hungarian_Parliament_Building_(Orsz%C3%A1gh%C3%A1z)_at_twilight_(composite_image).jpg
-    query: parliament building facade
+    country: United Kingdom
+    place: Reino Unido
+    lat: 55.3781
+    lon: -3.436
+    span: 25
