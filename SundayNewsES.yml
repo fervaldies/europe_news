@@ -1,138 +1,87 @@
-date: 2026-12-20
+date: 2026-12-27
 day: Sunday
 news:
-- title: La tormenta Diane azota Europa occidental mientras España se prepara para olas gigantes
-  source: Euronews
-  url: https://www.euronews.com/2026/12/19/storm-diane-batters-western-europe-as-spain-braces-for-12-metre-waves
-  good: false
-  trending: false
-  why: ''
-  cat: WEATHER
-  visual:
-    type: map
-    country: Spain
-    place: Europa Occidental
-    lat: 44.97
-    lon: 3.49
-    span: 25
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Storm_waves_in_Santa_Cruz.png/1280px-Storm_waves_in_Santa_Cruz.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Christine Hegermiller, U.S. Geological Survey. Pub · Public domain · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Storm_waves_in_Santa_Cruz.png
-    query: storm waves ocean
-- title: La operadora ferroviaria española Renfe sufre un ciberataque
-  source: The Local Spain
-  url: https://www.thelocal.es/20261219/spains-rail-operator-renfe-hit-by-cyberattack
-  good: false
-  trending: false
-  why: ''
-  cat: TECH
-  visual:
-    type: map
-    country: Spain
-    place: España
-    lat: 40.46
-    lon: -3.75
-    span: 12
-  photo:
-    url: https://live.staticflickr.com/5132/5580348753_b4c5b418a3_b.jpg
-    credit: hisperati · CC BY 2.0 · Flickr
-    page: https://www.flickr.com/photos/40987321@N02/5580348753
-    query: computer server rack
-- title: Mark Carney sufre un revés en las encuestas de fin de año
-  source: Newsweek
-  url: https://www.newsweek.com/mark-carney-suffers-end-of-year-polling-blow-12842688
-  good: false
-  trending: false
-  why: Los cambios en la popularidad del liderazgo afectan a las próximas políticas económicas nacionales y a las elecciones.
-  cat: ECONOMY
-  visual:
-    type: chart
-    chart: line
-    unit: '%'
-    prefix: ''
-    decimals: 0
-    source: Angus Reid Institute
-    hedge: false
-    title_en: Mark Carney's approval rating
-    labels_en: []
-    values:
-    - 52
-    - 60
-    - 63
-    - 59
-    - 58
-    - 55
-    - 51
-    - 58
-    - 58
-    - 56
-    title_es: Índice de aprobación de Mark Carney
-    fallback:
-      type: icon
-  chart_check:
-    result: ok
-    template: line
-- title: Rusia se está preparando para una guerra con la OTAN, según el jefe de defensa estonio
-  source: The Independent
-  url: https://www.independent.co.uk/news/world/europe/estonia-defence-minister-russia-war-nato-b3105675.html
-  good: false
-  trending: false
-  why: La escalada militar regional amenaza directamente la seguridad y la estabilidad de los ciudadanos de a pie.
-  cat: CONFLICT
-  visual:
-    type: chart
-    chart: bars
-    unit: ''
-    prefix: ''
-    decimals: 0
-    source: Estonian police
-    hedge: false
-    title_en: Border crossing nationalities
-    labels_en:
-    - Russian nationals
-    - Estonian citizens
-    - Finnish passports
-    values:
-    - 307000
-    - 175000
-    - 54000
-    title_es: Nacionalidades en cruces fronterizos
-    labels_es:
-    - Ciudadanos rusos
-    - Ciudadanos estonios
-    - Pasaportes finlandeses
-    fallback:
-      type: map
-      country: Estonia
-      place: Estonia
-      lat: 58.59
-      lon: 25.01
-      span: 6
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Disused_military_installation_connected_with_radar_-_geograph.org.uk_-_6001748.jpg/1280px-Disused_military_installation_connected_with_radar_-_geograph.org.uk_-_6001748.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Adrian S Pye · CC BY-SA 2.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Disused_military_installation_connected_with_radar_-_geograph.org.uk_-_6001748.jpg
-    query: military radar installation
-  chart_check:
-    result: ok
-    template: bars
-- title: Los legisladores alemanes aprueban nuevas leyes sobre energías renovables y redes eléctricas
-  source: pv magazine
-  url: https://www.pv-magazine.com/2026/12/18/german-bundesrat-approves-2027-renewables-law-and-grid-package/
+- title: Los petroleros rusos de GNL se apresuran hacia Europa antes de que entre en vigor la prohibición de importación de enero
+  source: Moneycontrol
+  url: https://www.moneycontrol.com/world/russian-lng-tankers-race-to-reach-europe-before-january-1-import-ban-article-14111725.html
   good: false
   trending: false
   why: ''
   cat: ENERGY
   visual:
+    type: icon
+  photo:
+    url: https://upload.wikimedia.org/wikipedia/commons/9/90/LNG_tanker_Christophe_de_Margerie.jpg
+    credit: kremlin.ru website team · CC BY-SA 4.0 · Wikimedia
+    page: https://commons.wikimedia.org/w/index.php?curid=64685844
+    query: LNG carrier tanker
+- title: Los líderes de seguridad europeos rompen por fin un bloqueo que amenazaba su misión de vigilancia en Ucrania
+  source: PBS News
+  url: https://www.pbs.org/newshour/world/european-security-body-breaks-leadership-stalemate-that-threatened-its-monitoring-role-in-ukraine
+  good: false
+  trending: false
+  why: Afecta a la estabilidad regional y a la seguridad de las fronteras europeas.
+  cat: POLITICS
+  visual:
+    type: icon
+  chart_check:
+    result: 'not used: the year 2028 isn''t in the article; the year 2029 isn''t in the article'
+- title: Ford pone fin a un siglo de fabricación de automóviles en Colonia
+  source: The Guardian
+  url: https://www.theguardian.com/business/2026/dec/26/factory-closure-ford-cologne-niehl-germany
+  good: false
+  trending: false
+  why: ''
+  cat: BUSINESS
+  visual:
     type: map
     country: Germany
-    place: Alemania
-    lat: 51.17
-    lon: 10.45
-    span: 12
+    place: Colonia
+    lat: 50.9383
+    lon: 6.9599
+    span: 3
   photo:
-    url: https://upload.wikimedia.org/wikipedia/commons/b/bc/Wind_turbine_and_cereal_field_%28geograph_5835209%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
-    credit: David Lally · CC BY-SA 2.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Wind_turbine_and_cereal_field_(geograph_5835209).jpg
-    query: wind turbine fields
+    url: https://live.staticflickr.com/65535/6858583426_2e3d8e493a_b.jpg
+    credit: jurvetson · CC BY 2.0 · Flickr
+    page: https://www.flickr.com/photos/44124348109@N01/6858583426
+    query: car assembly factory
+- title: Polonia exige un reforzamiento de las defensas orientales de la OTAN tras un incidente en Finlandia
+  source: Ukrinform
+  url: https://www.ukrinform.net/rubric-polytics/4199155-poland-calls-for-stronger-nato-eastern-flank-defense-following-incident-in-finland.html
+  good: false
+  trending: false
+  why: ''
+  cat: CONFLICT
+  visual:
+    type: map
+    country: Poland
+    place: Polonia
+    lat: 51.9194
+    lon: 19.1451
+    span: 25
+  photo:
+    url: https://live.staticflickr.com/7051/6957485362_77c91568f5_b.jpg
+    credit: Matt Hecht · Public domain · Flickr
+    page: https://www.flickr.com/photos/76858203@N04/6957485362
+    query: NATO military flag
+- title: Polonia prepara un nuevo paquete de ayuda militar para Ucrania centrado en la defensa aérea
+  source: EUROPE SAYS
+  url: https://www.europesays.com/3466486/
+  good: false
+  trending: false
+  why: ''
+  cat: CONFLICT
+  visual:
+    type: map
+    country: Poland
+    place: Polonia
+    lat: 51.9194
+    lon: 19.1451
+    span: 25
+  photo:
+    url: https://live.staticflickr.com/2862/8880612232_b5f50992d1_b.jpg
+    credit: Defence Images · CC BY-SA 2.0 · Flickr
+    page: https://www.flickr.com/photos/48399297@N04/8880612232
+    query: military air defense
+  chart_check:
+    result: 'not used: 10 isn''t in the article'
