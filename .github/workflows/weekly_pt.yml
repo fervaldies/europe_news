@@ -96,8 +96,12 @@ jobs:
           fi
           rm -rf nm
 
+      # off / weekly / daily per account: world_news/pt_id_accounts.yml
+      - name: Is this account switched on?
+        run: python3 pt_id.py gate europe pt weekly
+
       - name: Tell Telegram it was skipped
-        if: env.ALL_DONE == 'true'
+        if: env.ALL_DONE == 'true' && env.PAUSED != 'true'
         env:
           BOT: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           CHAT: ${{ secrets.TELEGRAM_CHAT_ID }}
