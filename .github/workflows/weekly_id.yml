@@ -7,6 +7,10 @@ on:
         description: "Post even if it was already posted (Newsdesk or earlier run)"
         type: boolean
         default: false
+      test:
+        description: "TEST: make the video and send it to Telegram, post nothing"
+        type: boolean
+        default: false
   # AUTOMATIC POSTING IS OFF — to turn it on, remove the # from the next two lines and commit:
   # schedule:
   #   - cron: "40 11 * * 0"   # 18:00 Jakarta (Sundays)
@@ -98,7 +102,14 @@ jobs:
 
       # off / weekly / daily per account: world_news/pt_id_accounts.yml
       - name: Is this account switched on?
-        run: python3 pt_id.py gate europe id weekly
+        env:
+          TEST: ${{ inputs.test }}
+        run: |
+          if [ "$TEST" = "true" ]; then
+            for k in YT_DONE=true IG_DONE=true MAIN_DONE=false ALL_DONE=false TEST=true; do echo $k >> $GITHUB_ENV; done
+          else
+            python3 pt_id.py gate europe id weekly
+          fi
 
       - name: Tell Telegram it was skipped
         if: env.ALL_DONE == 'true' && env.PAUSED != 'true'
@@ -160,11 +171,13 @@ jobs:
           echo "Selected music: $MUSIC_FILE"
           echo "music_file=$MUSIC_FILE" >> $GITHUB_OUTPUT
 
-      - name: Build weekly current.yml from Europe news repo
+      # the week's 5 most important stories, checked again today (Gemini's free tier + GNews; never the Claude API)
+      - name: Choose and check the week's stories
         if: env.ALL_DONE != 'true'
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: python build_weekly.py
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GNEWS_API_KEY: ${{ secrets.GNEWS_API_KEY }}
+        run: python weekly_ptid.py europe id
 
       - name: Verify inputs exist
         if: env.ALL_DONE != 'true'
@@ -174,6 +187,8 @@ jobs:
 
       - name: Generate ID video
         if: env.MAIN_DONE != 'true'
+        env:
+          VOICE_REQUIRED: "1"          # no voice = no video: tried again an hour later
         run: |
           python make_reels_es_en.py \
             --yml weeks/current.yml \
@@ -241,7 +256,7 @@ jobs:
           curl -s -X POST "https://api.telegram.org/bot${BOT}/sendDocument" \
             -F chat_id="${CHAT}" \
             -F document=@"${OUT_FINAL}" \
-            -F caption="🇪🇺 Weekly Europe News ID ✅"
+            -F caption="${TEST:+🧪 TEST, not posted · }🇪🇺 Weekly Europe News ID ✅"
           curl -s -X POST "https://api.telegram.org/bot${BOT}/sendMessage" \
             -d chat_id="${CHAT}" \
             --data-urlencode text="${OUT_CAP_TEXT}"
