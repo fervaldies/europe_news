@@ -2,121 +2,104 @@ date: 2026-12-21
 day: Monday
 news:
 - title: Variante de vírus potencialmente mortal é detectada na Europa pela primeira vez.
-  source: LADbible
-  url: https://www.ladbible.com/news/world-news/who-warning-deadly-virus-strain-europe-first-238324-20261220
+  source: EUROPE SAYS
+  url: https://www.europesays.com/3471971/
   good: false
   trending: true
-  why: Ameaça a saúde pública e a segurança pessoal nas comunidades europeias.
-  cat: HEALTH
+  why: Isso afeta a segurança europeia, o abastecimento de energia e o custo de vida.
+  cat: CONFLICT
   visual:
     type: map
-    country: Belgium
-    place: Europa
-    lat: 54.526
-    lon: 15.255
+    country: Russia
+    place: Moscou
+    lat: 55.7558
+    lon: 37.6173
     span: 25
   photo:
-    url: https://live.staticflickr.com/4468/37482483921_8d773f5b9b_b.jpg
-    credit: USDA Forest Service · Public domain · Flickr
-    page: https://www.flickr.com/photos/151887236@N05/37482483921
-    query: microscope laboratory virus
+    url: https://live.staticflickr.com/65535/51892018377_a858e0185f_b.jpg
+    credit: szeke · CC BY-SA 2.0 · Flickr
+    page: https://www.flickr.com/photos/43355249@N00/51892018377
+    query: Kremlin Moscow
 - title: Especialistas alertam que IA pode reduzir significativamente as receitas fiscais da Europa.
-  source: TNW
-  url: https://thenextweb.com/news/europe-ai-tax-revenues-labour-tax-base-ft
+  source: The Telegraph
+  url: https://www.telegraph.co.uk/world-news/2026/12/27/ukraine-ambassador-accuses-germanys-afd-of-serving-putin/
   good: false
-  trending: false
+  trending: true
   why: ''
-  cat: ECONOMY
+  cat: POLITICS
   visual:
     type: map
-    country: Belgium
-    place: Europa
-    lat: 54.526
-    lon: 15.255
-    span: 25
+    country: Germany
+    place: Berlim
+    lat: 52.52
+    lon: 13.405
+    span: 12
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Form_4868%2C_2010%2C_with_pen_glasses_phone.jpg/1280px-Form_4868%2C_2010%2C_with_pen_glasses_phone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: MoneyBlogNewz · CC BY 2.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Form_4868,_2010,_with_pen_glasses_phone.jpg
-    query: tax form calculator
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Bundestag_Deutschland_Reichstagsgeb%C3%A4ude_Berlin_Panorama.jpg/1280px-Bundestag_Deutschland_Reichstagsgeb%C3%A4ude_Berlin_Panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Norbert Nagel · CC BY-SA 3.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Bundestag_Deutschland_Reichstagsgeb%C3%A4ude_Berlin_Panorama.jpg
+    query: Bundestag building
   chart_check:
     result: 'not used: 2 isn''t in the article'
 - title: Bélgica apreende várias obras de arte em grande investigação internacional sobre falsificação.
-  source: The Straits Times
-  url: https://www.straitstimes.com/world/europe/belgium-seizes-thousands-of-artworks-in-international-forgery-probe
+  source: Breitbart News Network
+  url: https://www.breitbart.com/politics/2026/12/27/quelle-horreur-european-food-producers-slam-u-s-law-permitting-american-brie/
   good: false
   trending: false
   why: ''
-  cat: JUSTICE
+  cat: BUSINESS
   visual:
-    type: chart
-    chart: bignum
-    unit: ''
-    prefix: ''
-    decimals: 0
-    source: Liege prosecutor’s office
-    hedge: false
-    title_en: Artworks seized in Belgium
-    value: 6500
-    label_en: Artworks seized
-    change_unit: ''
-    previous: 5500
-    change: 0
-    period_prev: ''
-    title_pt: Obras de arte apreendidas na Bélgica
-    label_pt: Obras de arte apreendidas
-    fallback:
-      type: map
-      country: Belgium
-      place: Bruxelas
-      lat: 50.8503
-      lon: 4.3517
-      span: 3
+    type: map
+    country: United States of America
+    place: Washington
+    lat: 38.8951
+    lon: -77.0364
+    span: 12
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Art_gallery_building%2C_Zilla_Shilpakala_Academy%2C_Chittagong_%2801%29.jpg/1280px-Art_gallery_building%2C_Zilla_Shilpakala_Academy%2C_Chittagong_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Moheen Reeyad · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Art_gallery_building,_Zilla_Shilpakala_Academy,_Chittagong_(01).jpg
-    query: art gallery painting
+    url: https://upload.wikimedia.org/wikipedia/commons/4/49/Half_wheel_parmesan_cheese.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit: Melissa Highton · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Half_wheel_parmesan_cheese.jpg
+    query: wheel of cheese
   chart_check:
     result: ok
     template: bignum
 - title: Novas pesquisas, tecnologia e aprendizado contínuo podem fechar a lacuna de produtividade da Europa?
-  source: Devdiscourse
-  url: https://www.devdiscourse.com/article/business/4022712-europes-productivity-gap-can-research-technology-and-lifelong-learning-close-it
-  good: false
-  trending: false
-  why: ''
-  cat: ECONOMY
-  visual:
-    type: map
-    country: Belgium
-    place: Europa
-    lat: 54.526
-    lon: 15.255
-    span: 25
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Modern_Day_Marine_130926-N-PO203-096.jpg/1280px-Modern_Day_Marine_130926-N-PO203-096.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: John Williams · Public domain · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Modern_Day_Marine_130926-N-PO203-096.jpg
-    query: modern office technology
-  chart_check:
-    result: 'not used: 0.845 isn''t in the article; 0.705 isn''t in the article; 0.609 isn''t in the article'
-- title: Europa prorroga sanções a Moscou até 2029 e mira alternativa russa ao Starlink.
-  source: International Business Times
-  url: https://www.ibtimes.com/eu-extends-russia-sanctions-starlink-rival-developer-3811027
+  source: Euronews
+  url: https://www.euronews.com/2026/12/25/finland-says-downed-unmanned-object-likely-russian-missile
   good: false
   trending: false
   why: ''
   cat: CONFLICT
   visual:
     type: map
-    country: Russia
-    place: Moscovo
-    lat: 55.7558
-    lon: 37.6173
+    country: Finland
+    place: Helsinki
+    lat: 60.1699
+    lon: 24.9384
     span: 12
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Erdfunkstelle_Raisting_2.jpg/1280px-Erdfunkstelle_Raisting_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Richard Bartz , Munich aka Makro Freak · CC BY-SA 2.5 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Erdfunkstelle_Raisting_2.jpg
-    query: satellite dish antenna
+    url: https://live.staticflickr.com/91/276981732_8f92d11187_b.jpg
+    credit: eschipul · CC BY-SA 2.0 · Flickr
+    page: https://www.flickr.com/photos/16638697@N00/276981732
+    query: fighter jet
+  chart_check:
+    result: 'not used: 0.845 isn''t in the article; 0.705 isn''t in the article; 0.609 isn''t in the article'
+- title: Europa prorroga sanções a Moscou até 2029 e mira alternativa russa ao Starlink.
+  source: Times Now
+  url: https://www.timesnownews.com/world/europe/poland-east-shield-explained-russia-ukraine-war-putin-nato-war-threat-article-156709273
+  good: false
+  trending: false
+  why: ''
+  cat: CONFLICT
+  visual:
+    type: map
+    country: Poland
+    place: Varsóvia
+    lat: 52.2297
+    lon: 21.0122
+    span: 12
+  photo:
+    url: https://live.staticflickr.com/3240/3073143387_4e7359b43e_b.jpg
+    credit: Wonderlane · CC BY 2.0 · Flickr
+    page: https://www.flickr.com/photos/71401718@N00/3073143387
+    query: barbed wire fence
