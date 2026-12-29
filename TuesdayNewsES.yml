@@ -1,106 +1,113 @@
-date: 2026-12-22
+date: 2026-12-29
 day: Tuesday
 news:
-- title: Investigadores europeos viajan a Serbia tras las explosiones en una fábrica que mataron a 16 personas
-  source: Los Angeles Times
-  url: https://www.latimes.com/world-nation/story/2026-12-21/european-investigators-visit-serbia-after-explosives-factory-blasts-kill-16-people
+- title: La UE importa cantidades récord de gas natural licuado antes de que se prohibiten los suministros rusos.
+  source: Sputnik News
+  url: https://sputnikglobe.com/20261228/eus-lng-imports-hit-record-high-in-december-ahead-of-ban-on-russian-supplies-gie-1125315347.html
   good: false
   trending: false
   why: ''
-  cat: WORLD
+  cat: ENERGY
   visual:
-    type: map
-    country: Serbia
-    place: Serbia
-    lat: 44.0165
-    lon: 21.0059
-    span: 25
-  photo:
-    url: https://cdn.stocksnap.io/img-thumbs/960w/B144524308.jpg
-    credit: Leeroy · CC0 · Stocksnap
-    page: https://stocksnap.io/photo/industrial-factory-B144524308
-    query: industrial factory
-  chart_check:
-    result: 'not used: 0 isn''t in the article'
-- title: Erdogan promete que Turquía tomará represalias si es excluida de las normas de fabricación de la UE
-  source: Devdiscourse
-  url: https://www.devdiscourse.com/article/international/4024126-erdogan-says-turkey-will-have-to-retaliate-if-it-is-excluded-from-eus-made-in-europe-rules
-  good: false
-  trending: false
-  why: Las normas comerciales de la UE afectan directamente a los empleos y precios de la fabricación turca.
-  cat: POLITICS
-  visual:
-    type: map
-    country: Turkey
-    place: Turquía
-    lat: 38.9637
-    lon: 35.2433
-    span: 25
-  photo:
-    url: https://live.staticflickr.com/5028/5669492669_fb3a4e60b3_b.jpg
-    credit: wgauthier · CC BY-SA 2.0 · Flickr
-    page: https://www.flickr.com/photos/59442036@N08/5669492669
-    query: Turkish flag
-- title: Un hombre en el Reino Unido es condenado a cadena perpetua por drogar y violar a su esposa
-  source: The Tribune
-  url: https://www.tribuneindia.com/news/world/uk-man-who-drugged-and-raped-wife-and-invited-other-men-to-abuse-her-given-life-sentence/
-  good: false
-  trending: false
-  why: ''
-  cat: JUSTICE
-  visual:
-    type: map
-    country: United Kingdom
-    place: Reino Unido
-    lat: 55.3781
-    lon: -3.436
-    span: 25
-  photo:
-    url: https://live.staticflickr.com/3927/15247453148_64a9368140_b.jpg
-    credit: kevin dooley · CC BY 2.0 · Flickr
-    page: https://www.flickr.com/photos/12836528@N00/15247453148
-    query: court building
-  chart_check:
-    result: 'not used: 33 isn''t in the article; a quoted sentence isn''t in the article; shown as % but the article has no percentage'
-- title: Los monederos de empresas de la UE y la IA se enfrentan a nuevas pruebas mientras Lituania asume la presidencia
-  source: Dispatch Times
-  url: https://dispatchtimes.com/lithuania-eu-council-presidency-business-wallets-ai-january-2027/
+    type: icon
+- title: Un tribunal neerlandés prohíbe la venta de las gafas de Meta por motivos de privacidad.
+  source: The Hindu
+  url: https://www.thehindu.com/sci-tech/technology/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/article71864387.ece
   good: false
   trending: false
   why: ''
   cat: TECH
   visual:
     type: map
-    country: Lithuania
-    place: Lituania
-    lat: 55.1694
-    lon: 23.8813
+    country: Netherlands
+    place: Países Bajos
+    lat: 52.1326
+    lon: 5.2913
     span: 25
   photo:
-    url: https://live.staticflickr.com/24/65675213_de819df88d_b.jpg
-    credit: zdw · CC BY-SA 2.0 · Flickr
-    page: https://www.flickr.com/photos/75783104@N00/65675213
-    query: server rack
-  chart_check:
-    result: 'not used: 84 isn''t in the article; 53 isn''t in the article; a quoted sentence isn''t in the article'
-- title: Los abogados encienden las alarmas por las estrictas políticas de asilo de Suiza
-  source: Le News
-  url: https://lenews.ch/2026/12/18/lawyers-voice-alarm-at-switzerlands-hardening-asylum-policy/
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/COP30_-_Smart_Glasses_01.jpg/1280px-COP30_-_Smart_Glasses_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Xuthoria · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:COP30_-_Smart_Glasses_01.jpg
+    query: smart glasses
+- title: Países Bajos se une a fabricantes de armas ucranianos.
+  source: Sputnik News
+  url: https://sputnikglobe.com/20261228/netherlands-deepening-cooperation-with-ukrainian-arms-makers---russian-ambassador-1125311554.html
   good: false
   trending: false
-  why: Las políticas de asilo más estrictas cambian la demografía de la comunidad y las protecciones legales.
-  cat: JUSTICE
+  why: La asociación militar directa con Ucrania afecta a la estabilidad regional y a la seguridad nacional.
+  cat: CONFLICT
   visual:
     type: map
-    country: Switzerland
-    place: Suiza
-    lat: 46.8182
-    lon: 8.2275
+    country: Netherlands
+    place: Países Bajos
+    lat: 52.1326
+    lon: 5.2913
+    span: 25
+    country2: Ukraine
+    place2: Ucrania
+    lat2: 48.3794
+    lon2: 31.1656
+    span2: 25
+- title: El gobernador del banco central de Grecia aconseja tener efectivo a mano ante los ciberataques a bancos.
+  source: TNW
+  url: https://thenextweb.com/news/greece-cyberattacks-dias-snappi-cash-stournaras
+  good: false
+  trending: true
+  why: Los ciberataques bancarios amenazan el acceso diario de los ciudadanos a sus fondos personales.
+  cat: ECONOMY
+  visual:
+    type: map
+    country: Greece
+    place: Grecia
+    lat: 39.0742
+    lon: 21.8243
     span: 25
   photo:
-    url: https://upload.wikimedia.org/wikipedia/commons/5/5b/Swiss_Parliament_Building_Bern_2011.jpg
-    credit: Futbol vic · CC BY-SA 3.0 · Wikimedia
-    page: https://commons.wikimedia.org/w/index.php?curid=16340575
-    query: Swiss parliament building
+    url: https://live.staticflickr.com/65535/52376896525_e962967953_b.jpg
+    credit: BiblioArchives / LibraryArchives · CC BY 2.0 · Flickr
+    page: https://www.flickr.com/photos/28853433@N02/52376896525
+    query: bank building
   chart_check:
-    result: 'not used: 0 isn''t in the article'
+    result: 'not used: the year 2024 isn''t in the article'
+- title: Grecia desplegará subidas salariales y bajadas de impuestos en tres fases en 2027.
+  source: Proto Thema
+  url: https://en.protothema.gr/2026/12/28/greece-rolls-out-pay-rises-and-tax-cuts-in-three-stages-in-2027-who-will-save-up-to-e1200/
+  good: false
+  trending: true
+  why: ''
+  cat: ECONOMY
+  visual:
+    type: map
+    country: Greece
+    place: Grecia
+    lat: 39.0742
+    lon: 21.8243
+    span: 25
+  photo:
+    url: https://live.staticflickr.com/4107/5605638288_341ca37aaf_b.jpg
+    credit: tjuel · CC BY 2.0 · Flickr
+    page: https://www.flickr.com/photos/61580828@N03/5605638288
+    query: Greek flag
+  chart:
+    type: chart
+    chart: slope
+    unit: euros
+    prefix: €
+    decimals: 0
+    source: en.protothema.gr
+    hedge: true
+    title_en: Minimum wage increases in Greece
+    periods:
+    - '2019'
+    - '2027'
+    series:
+    - label_en: Minimum wage increases in Greece
+      from: 650
+      to: 960
+      label_es: Aumentos del salario mínimo en Grecia
+    highlight: 0
+    title_es: Aumentos del salario mínimo en Grecia
+    unit_es: euros
+  chart_check:
+    result: ok
+    template: slope
