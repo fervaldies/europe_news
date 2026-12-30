@@ -2,76 +2,132 @@ date: 2026-12-23
 day: Wednesday
 news:
 - title: Trump diz à Europa para fechar acordo com Putin ou correr risco de perder apoio dos EUA na Ucrânia
-  source: International Business Times
-  url: https://www.ibtimes.com/trump-ukraine-security-guarantees-russia-deal-3811205
+  source: ZeroHedge
+  url: https://www.zerohedge.com/geopolitical/carriers-cancel-cuba-flights-en-masse-after-us-strikes-copa-cites-situation-beyond-our
   good: false
   trending: false
-  why: A segurança europeia depende fortemente da continuação do apoio militar dos EUA.
+  why: ''
+  cat: TRANSPORT
+  visual:
+    type: map
+    country: Cuba
+    place: Cuba
+    lat: 21.521757
+    lon: -77.781167
+    span: 25
+  photo:
+    url: https://live.staticflickr.com/65535/51758959213_8c40908b7a_b.jpg
+    credit: CapeHatterasNPS · Public domain · Flickr
+    page: https://www.flickr.com/photos/106602675@N05/51758959213
+    query: airplane on runway
+- title: Banco Central Europeu insta população a manter dinheiro em espécie à mão com aumento de ataques cibernéticos
+  source: Breitbart News Network
+  url: https://www.breitbart.com/latin-america/2026/12/29/spains-vox-leader-santiago-abascal-parts-with-europe-to-support-u-s-strike-on-cuba/
+  good: false
+  trending: false
+  why: ''
   cat: POLITICS
   visual:
     type: map
-    country: Ukraine
-    place: Ucrânia
-    lat: 48.3794
-    lon: 31.1656
+    country: Spain
+    place: Espanha
+    lat: 40.463667
+    lon: -3.74922
     span: 25
-- title: Banco Central Europeu insta população a manter dinheiro em espécie à mão com aumento de ataques cibernéticos
-  source: The Economic Times
-  url: https://economictimes.indiatimes.com/news/international/world-news/ecb-joins-canada-in-cyberattack-warning-urges-people-to-keep-cash-at-home/articleshow/136958716.cms
-  good: false
-  trending: false
-  why: ''
-  cat: ECONOMY
-  visual:
-    type: icon
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/All_Euro_banknotes.png/1280px-All_Euro_banknotes.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Bericht · CC0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:All_Euro_banknotes.png
-    query: EUR banknotes
 - title: Binance registra US$ 3 bilhões em lucro irlandês enquanto paga pouquíssimo imposto
-  source: Bloomberg Tax News
-  url: https://news.bloombergtax.com/daily-tax-report/binance-posts-3-billion-in-irish-pretax-profit-with-little-tax
+  source: LBC
+  url: https://www.lbc.co.uk/article/britain-passport-ranking-decline-5Hjdq2L_2/
   good: false
   trending: false
-  why: ''
-  cat: BUSINESS
+  why: As mudanças no ranking de passaportes afetam diretamente a facilidade com que os cidadãos podem viajar para o exterior.
+  cat: SOCIETY
   visual:
     type: map
-    country: Ireland
-    place: Irlanda
-    lat: 53.1424
-    lon: -7.6921
-    span: 25
+    country: United Kingdom
+    place: Londres
+    lat: 51.5074
+    lon: -0.1278
+    span: 12
   chart_check:
-    result: 'not used: a size comparison needs 2–4 amounts'
+    result: 'not used: a ranking needs the place to follow (highlight)'
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Malev_ticket%2C_rubel_vouchers%2C_Hungarian_passport._Fortepan_34.jpg/1280px-Malev_ticket%2C_rubel_vouchers%2C_Hungarian_passport._Fortepan_34.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: 'FOTO:Fortepan — ID 34 : Adományozó/Donor: Fortepan · CC BY-SA 3.0 · Wikimedia Commons'
+    page: https://commons.wikimedia.org/wiki/File:Malev_ticket,_rubel_vouchers,_Hungarian_passport._Fortepan_34.jpg
+    query: passport and tickets
 - title: Bavarian Nordic anuncia atualizações sobre seu programa de recompra de ações
-  source: The Manila Times
-  url: https://www.manilatimes.net/2026/12/21/tmt-newswire/globenewswire/bavarian-nordic-transactions-in-connection-with-share-buy-back-program/2495628
+  source: Proto Thema
+  url: https://en.protothema.gr/2026/12/29/germany-almost-one-in-two-citizens-expect-merz-to-be-out-of-the-chancellorship-by-2027/
   good: false
   trending: false
-  why: ''
-  cat: BUSINESS
+  why: As expectativas dos eleitores sobre uma mudança antecipada de liderança podem causar instabilidade governamental e mudanças nas políticas.
+  cat: POLITICS
   visual:
     type: map
-    country: Denmark
-    place: Dinamarca
-    lat: 56.2639
-    lon: 9.5018
-    span: 25
+    country: Germany
+    place: Berlim
+    lat: 52.52
+    lon: 13.405
+    span: 12
   chart_check:
-    result: 'not used: 1.25699e+08 isn''t in the article'
+    result: ok
+    template: waffle
+  photo:
+    url: https://upload.wikimedia.org/wikipedia/commons/0/06/Bundestag_buildings_in_Berlin0526.JPG
+    credit: MaryG90 · CC BY-SA 3.0 · Wikimedia
+    page: https://commons.wikimedia.org/w/index.php?curid=21046070
+    query: Bundestag building
+  chart:
+    type: chart
+    chart: waffle
+    unit: '%'
+    prefix: ''
+    decimals: 0
+    source: YouGov
+    hedge: false
+    title_en: Germans expect Merz to leave office
+    labels_en:
+    - expect Merz to lose his position next year
+    - believe he will remain Chancellor
+    values:
+    - 48
+    - 32
+    title_pt: Alemães esperam que Merz deixe o cargo
+    labels_pt:
+    - esperam que Merz perca seu cargo no próximo ano
+    - acreditam que ele continuará como chanceler
 - title: Lituânia assume liderança da UE com carteiras digitais e IA no topo da agenda
-  source: Dispatch Times
-  url: https://dispatchtimes.com/lithuania-eu-council-presidency-business-wallets-ai-january-2027/
+  source: The News International
+  url: https://www.thenews.com.pk/latest/1429500-recuse-teams-double-efforts-after-day-two-of-the-german-building-collapse
   good: false
   trending: false
   why: ''
-  cat: TECH
+  cat: JUSTICE
   visual:
-    type: map
-    country: Lithuania
-    place: Lituânia
-    lat: 55.1694
-    lon: 23.8813
-    span: 25
+    type: number
+    number: two
+    label: dias de resgate
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/2020_Aegean_Sea_earthquake_collapsed_building.jpg/1280px-2020_Aegean_Sea_earthquake_collapsed_building.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Oğulcan Bakiler (VOA) · Public domain · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:2020_Aegean_Sea_earthquake_collapsed_building.jpg
+    query: collapsed building rubble
+  chart:
+    type: chart
+    chart: bignum
+    unit: ''
+    prefix: ''
+    decimals: 0
+    source: ARD
+    hedge: false
+    title_en: German building collapse missing people
+    value: 6
+    label_en: missing people
+    change_unit: ''
+    previous: 10
+    change: -4
+    title_pt: Desaparecidos em desabamento de prédio na Alemanha
+    label_pt: pessoas desaparecidas
+  chart_check:
+    result: ok
+    template: bignum
