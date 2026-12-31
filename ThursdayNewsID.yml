@@ -2,24 +2,24 @@ date: 2026-12-24
 day: Thursday
 news:
 - title: Parlemen baru Spanyol bersidang saat konservatif dan sayap kanan negosiasi koalisi.
-  source: Los Angeles Times
-  url: https://www.latimes.com/world-nation/story/2026-12-23/spains-new-parliament-meets-as-conservatives-far-right-negotiate-coalition-deal
+  source: Times Now
+  url: https://www.timesnownews.com/world/europe/rescuers-end-search-after-suspected-intentional-blast-kills-8-in-german-flats-article-156742167
   good: false
   trending: false
-  why: ''
-  cat: POLITICS
+  why: Ledakan perumahan menewaskan warga sipil dan mengancam keselamatan publik di mana-mana.
+  cat: CONFLICT
   visual:
     type: map
-    country: Spain
-    place: Madrid
-    lat: 40.4168
-    lon: -3.7038
-    span: 3
+    country: Germany
+    place: Jerman
+    lat: 51.1657
+    lon: 10.4515
+    span: 25
   photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Parlament_Wien_abends.jpg/1280px-Parlament_Wien_abends.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Thomas Wolf , www.foto-tw.de · CC BY-SA 3.0 de · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Parlament_Wien_abends.jpg
-    query: parliament building
+    url: https://upload.wikimedia.org/wikipedia/commons/9/9e/Damaged_apartment_building_28-64_Buchmy_Street%2C_Kharkiv_after_Russian_shelling_28.02.2022_%2803%29.jpg
+    credit: Kharkivian (Сергій Петров)If you have any question · CC BY-SA 4.0 · Wikimedia
+    page: https://commons.wikimedia.org/w/index.php?curid=115899104
+    query: damaged apartment building
   chart:
     type: chart
     chart: bars
@@ -46,70 +46,100 @@ news:
     result: ok
     template: bars
 - title: Pembatasan AS pada material China ancam akses Eropa ke pasar pertahanan.
-  source: Sputnik News
-  url: https://sputnikglobe.com/20261223/us-restrictions-on-chinese-materials-threaten-eus-defense-market-access--reports-1125299310.html
+  source: The Star
+  url: https://www.thestar.com.my/business/business-news/2026/12/31/tesla-poised-to-end-slump-on-european-rebound
   good: false
   trending: false
-  why: Ini mempengaruhi pekerjaan pertahanan lokal dan biaya peralatan militer.
-  cat: ECONOMY
-  visual:
-    type: map
-    country: United States of America
-    place: Washington
-    lat: 38.8951
-    lon: -77.0364
-    span: 25
-  photo:
-    url: https://live.staticflickr.com/1510/26007493811_a972041466_b.jpg
-    credit: infomatique · CC BY-SA 2.0 · Flickr
-    page: https://www.flickr.com/photos/80824546@N00/26007493811
-    query: military hardware
-- title: Regulator AS peringatkan Eropa bahwa perusahaan satelit asing hadapi pembatasan perlakuan setara.
-  source: Times of India
-  url: https://timesofindia.indiatimes.com/technology/tech-news/fcc-chairman-brendan-carr-sends-a-warning-to-europe-over-treatment-of-us-satellite-companies-we-will-treat-european-operators-doing-business-here-the-same-way-that-/articleshow/136989114.cms
-  good: false
-  trending: false
-  why: ''
-  cat: TECH
-  visual:
-    type: map
-    country: United States of America
-    place: Washington
-    lat: 38.8951
-    lon: -77.0364
-    span: 25
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Satcom%2C_Communication_Satellite_-_GPN-2003-00010.jpg/1280px-Satcom%2C_Communication_Satellite_-_GPN-2003-00010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: NASA · Public domain · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Satcom,_Communication_Satellite_-_GPN-2003-00010.jpg
-    query: communication satellite
-- title: Jerman berencana cetak rekor penerbitan obligasi 637 miliar euro di tengah kenaikan utang.
-  source: Natural News
-  url: https://www.naturalnews.com/2026-12-22-germany-bond-issuance-high-debt-gdp-ratio.html
-  good: false
-  trending: false
-  why: ''
-  cat: ECONOMY
-  visual:
-    type: number
-    number: '637'
-    label: miliar euro
-  photo:
-    url: https://live.staticflickr.com/6224/6277208078_ba4346d10a_b.jpg
-    credit: NS Newsflash · CC BY 2.0 · Flickr
-    page: https://www.flickr.com/photos/62693815@N03/6277208078
-    query: financial document
-- title: Federasi biatlon Rusia kalahkan banding pengadilan atas larangan terkait perang.
-  source: WTOP
-  url: https://wtop.com/sports/2026/12/russian-biathlon-federation-fails-in-cas-challenge-over-ban-during-war-on-ukraine/
-  good: false
-  trending: false
-  why: ''
-  cat: SPORT
+  why: Tren penjualan mobil berdampak pada pekerjaan manufaktur lokal dan perekonomian secara luas.
+  cat: BUSINESS
   visual:
     type: icon
   photo:
-    url: https://upload.wikimedia.org/wikipedia/commons/4/49/Izhmash_7-4_Biathlon_Rifle_in_Gun_Case.jpg
-    credit: Joe Goldberg from Seattle, WA, USA · CC BY 2.0 · Wikimedia
-    page: https://commons.wikimedia.org/w/index.php?curid=82245895
-    query: biathlon rifle
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/At_an_Electric_Car_Factory_in_Tianjin%2C_China.jpg/1280px-At_an_Electric_Car_Factory_in_Tianjin%2C_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Nancy Pelosi · CC BY 2.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:At_an_Electric_Car_Factory_in_Tianjin,_China.jpg
+    query: electric car factory
+- title: Regulator AS peringatkan Eropa bahwa perusahaan satelit asing hadapi pembatasan perlakuan setara.
+  source: EUROPE SAYS
+  url: https://www.europesays.com/3478282/
+  good: false
+  trending: false
+  why: ''
+  cat: WORLD
+  visual:
+    type: map
+    country: Denmark
+    place: Denmark & Greenland
+    lat: 64.9631
+    lon: -37.6944
+    span: 25
+  photo:
+    url: https://live.staticflickr.com/4025/4683448795_6e82c2e9da_b.jpg
+    credit: Polar Cruises · CC BY 2.0 · Flickr
+    page: https://www.flickr.com/photos/46666134@N07/4683448795
+    query: arctic landscape
+- title: Jerman berencana cetak rekor penerbitan obligasi 637 miliar euro di tengah kenaikan utang.
+  source: EUROPE SAYS
+  url: https://www.europesays.com/3478169/
+  good: false
+  trending: false
+  why: ''
+  cat: WORLD
+  visual:
+    type: map
+    country: Sweden
+    place: Swedia
+    lat: 60.1282
+    lon: 18.6435
+    span: 25
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Government_buildings_by_Norrstr%C3%B6m_in_Stockholm_Sweden_01.jpg/1280px-Government_buildings_by_Norrstr%C3%B6m_in_Stockholm_Sweden_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Sinikka Halme · CC BY-SA 4.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Government_buildings_by_Norrstr%C3%B6m_in_Stockholm_Sweden_01.jpg
+    query: stockholm government building
+- title: Federasi biatlon Rusia kalahkan banding pengadilan atas larangan terkait perang.
+  source: RTE.ie
+  url: https://www.rte.ie/news/business/2026/1229/1604245-64-of-irish-people-want-to-scrap-1-and-2-cent-coins/
+  good: false
+  trending: false
+  why: ''
+  cat: ECONOMY
+  visual:
+    type: map
+    country: Ireland
+    place: Irlandia
+    lat: 53.1424
+    lon: -7.6921
+    span: 12
+  photo:
+    url: https://live.staticflickr.com/6005/5929574223_f3c14cea73_b.jpg
+    credit: Images_of_Money · CC BY 2.0 · Flickr
+    page: https://www.flickr.com/photos/59937401@N07/5929574223
+    query: euro coins
+  chart:
+    type: chart
+    chart: ladder
+    unit: '%'
+    prefix: ''
+    decimals: 1
+    source: European Commission
+    hedge: false
+    title_en: Irish support for scrapping coins
+    labels_en:
+    - Slovakia
+    - Ireland
+    - Bulgaria
+    values:
+    - 80
+    - 64
+    - 39
+    highlight: 1
+    ascending: false
+    title_id: Dukungan Irlandia untuk penghapusan koin
+    labels_id:
+    - Slowakia
+    - Irlandia
+    - Bulgaria
+  chart_check:
+    result: ok
+    template: ladder
