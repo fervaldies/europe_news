@@ -2,91 +2,89 @@ date: 2026-12-25
 day: Friday
 news:
 - title: Gencatan senjata Natal terancam setelah Ukraina dan Rusia saling tuduh langgar aturan
-  source: Times Now
-  url: https://www.timesnownews.com/world/europe/russia-ukraine-christmas-ceasefire-violations-donbas-zaporizhzhia-attacks-zelenskyy-putin-article-156722557
+  source: The Irish Times
+  url: https://www.irishtimes.com/business/markets/2026/12/31/markets-in-europe-leave-2026-behind-with-strong-gains-over-the-year/
   good: false
-  trending: false
-  why: Ini memengaruhi keselamatan dan kelangsungan hidup keluarga di zona perang.
+  trending: true
+  why: ''
+  cat: BUSINESS
+  visual:
+    type: icon
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Stock_market_charts_illustration.jpg/1280px-Stock_market_charts_illustration.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Unknown author Unknown author · CC0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Stock_market_charts_illustration.jpg
+    query: stock market chart
+  chart_check:
+    result: 'not used: bars need 2–8 values (got 14)'
+- title: Kacamata pintar Meta dilarang di Belanda di tengah kekhawatiran privasi yang meningkat
+  source: TNW
+  url: https://thenextweb.com/news/european-crew-capsule-esa-contest-three-companies
+  good: false
+  trending: true
+  why: ''
+  cat: SCIENCE
+  visual:
+    type: icon
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Saturn_Rocket_with_Apollo_Space_Capsule_%2810531722586%29.jpg/1280px-Saturn_Rocket_with_Apollo_Space_Capsule_%2810531722586%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Gary Todd from Xinzheng, China · CC0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Saturn_Rocket_with_Apollo_Space_Capsule_(10531722586).jpg
+    query: space rocket capsule
+  chart:
+    type: chart
+    chart: bignum
+    unit: million
+    prefix: €
+    decimals: 0
+    source: European Spaceflight
+    hedge: false
+    title_en: Exploration funds
+    value: 100
+    label_en: for studies and early technology
+    change_unit: ''
+    previous: 260
+    period_prev: total
+    title_id: Dana eksplorasi
+    label_id: untuk studi dan teknologi awal
+    unit_id: juta
+    period_prev_id: total
+  chart_check:
+    result: ok
+    template: bignum
+- title: Turki dan Irak tandatangani perjanjian besar untuk dongkrak jalur perdagangan
+  source: TIME
+  url: https://time.com/article/2026/12/31/why-2027-is-a-pivotal-election-year-for-europe/
+  good: false
+  trending: true
+  why: Pertumbuhan sayap kanan di Eropa akan berdampak langsung pada imigrasi dan kebijakan sosial.
+  cat: POLITICS
+  visual:
+    type: map
+    country: France
+    place: Eropa
+    lat: 54.526
+    lon: 15.2551
+    span: 25
+  photo:
+    url: https://live.staticflickr.com/1103/5130997962_b4b17a3b66_b.jpg
+    credit: aarongunnar · CC BY-SA 2.0 · Flickr
+    page: https://www.flickr.com/photos/59003943@N00/5130997962
+    query: parliament building dome
+- title: Italia selidiki Google dan Microsoft terkait pembatasan paket berbayar
+  source: OilPrice
+  url: https://oilprice.com/Geopolitics/Europe/Europes-New-Russia-Sanctions-Reveal-a-Deeper-Security-Fear.html
+  good: false
+  trending: true
+  why: Sanksi baru terhadap Rusia dapat meningkatkan harga energi dan konsumen.
   cat: CONFLICT
   visual:
     type: map
-    country: Ukraine
-    place: Ukraina
-    lat: 48.3794
-    lon: 31.1656
+    country: Russia
+    place: Rusia
+    lat: 61.524
+    lon: 105.3188
     span: 25
-    country2: Russia
-    place2: Rusia
-    lat2: 61.524
-    lon2: 105.3188
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/German_winter_watch_in_the_Vosges._Transporting_logs_for_contruction_of_trenches_and_dug-outs_-_NARA_-_17390236.jpg/1280px-German_winter_watch_in_the_Vosges._Transporting_logs_for_contruction_of_trenches_and_dug-outs_-_NARA_-_17390236.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Unknown author Unknown author or not provided · Public domain · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:German_winter_watch_in_the_Vosges._Transporting_logs_for_contruction_of_trenches_and_dug-outs_-_NARA_-_17390236.jpg
-    query: military trench winter
-  chart_check:
-    result: 'not used: bars need 2–8 values (got 1)'
-- title: Kacamata pintar Meta dilarang di Belanda di tengah kekhawatiran privasi yang meningkat
-  source: Firstpost
-  url: https://www.firstpost.com/tech/meta-smart-glasses-banned-in-netherlands-as-privacy-concerns-grow-across-europe-and-us-14068963.html
-  good: false
-  trending: false
-  why: ''
-  cat: TECH
-  visual:
-    type: map
-    country: Netherlands
-    place: Belanda
-    lat: 52.1326
-    lon: 5.2913
-    span: 12
-  photo:
-    url: https://live.staticflickr.com/5681/30582914536_4bcdc673a5_b.jpg
-    credit: freestocks.org · CC0 · Flickr
-    page: https://www.flickr.com/photos/135396164@N05/30582914536
-    query: smart glasses tech
-- title: Turki dan Irak tandatangani perjanjian besar untuk dongkrak jalur perdagangan
-  source: Middle East Monitor
-  url: https://www.middleeastmonitor.com/20261224-turkiye-iraq-sign-historic-accord-to-advance-development-road-project/
-  good: false
-  trending: false
-  why: ''
-  cat: BUSINESS
-  visual:
-    type: map
-    country: Turkey
-    place: Turki
-    lat: 38.9637
-    lon: 35.2433
-    span: 25
-    country2: Iraq
-    place2: Irak
-    lat2: 33.2232
-    lon2: 43.6793
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Cargo_ship_PONTIAC%2C_ENI_02320416%2C_MMSI_244660959._15-07-2024._%28actm.%29.jpg/1280px-Cargo_ship_PONTIAC%2C_ENI_02320416%2C_MMSI_244660959._15-07-2024._%28actm.%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Agnes Monkelbaan · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Cargo_ship_PONTIAC,_ENI_02320416,_MMSI_244660959._15-07-2024._(actm.).jpg
-    query: cargo ship port
-- title: Italia selidiki Google dan Microsoft terkait pembatasan paket berbayar
-  source: TNW
-  url: https://thenextweb.com/news/italy-google-microsoft-subscription-limits-gemini-xbox
-  good: false
-  trending: false
-  why: ''
-  cat: BUSINESS
-  visual:
-    type: map
-    country: Italy
-    place: Italia
-    lat: 41.8719
-    lon: 12.5674
-    span: 25
-  photo:
-    url: https://upload.wikimedia.org/wikipedia/commons/9/95/Eastern_Law_Courts_Building_%28facade%29.JPG
-    credit: Exploringlife · CC BY-SA 4.0 · Wikimedia
-    page: https://commons.wikimedia.org/w/index.php?curid=42565079
-    query: court building facade
   chart:
     type: chart
     chart: waffle
@@ -107,8 +105,8 @@ news:
     result: ok
     template: waffle
 - title: Universitas di India peroleh akses langsung ke hibah riset UE mulai Januari 2027
-  source: India.com
-  url: https://www.india.com/education/good-news-for-students-in-india-as-indian-universities-set-to-gain-direct-access-to-eu-research-grants-from-jan-2027-8555891/
+  source: The Economic Times
+  url: https://economictimes.indiatimes.com/industry/transportation/railways/indian-bridge-taller-than-a-46-storey-building-worlds-tallest-railway-pier-bridge-noney-bridge-surpasses-europes-record/articleshow/137137480.cms
   good: true
   trending: false
   why: ''
@@ -116,12 +114,12 @@ news:
   visual:
     type: map
     country: India
-    place: India
-    lat: 20.5937
-    lon: 78.9629
-    span: 25
+    place: Noney Bridge
+    lat: 24.817
+    lon: 93.9368
+    span: 3
   photo:
-    url: https://upload.wikimedia.org/wikipedia/commons/4/49/Langston_University_-_Campus_Building.jpg
-    credit: 2C2K Photography · CC BY 2.0 · Wikimedia
-    page: https://commons.wikimedia.org/w/index.php?curid=97271731
-    query: university campus building
+    url: https://upload.wikimedia.org/wikipedia/commons/3/3b/Piers_of_the_old_Blackfriars_railway_bridge_-_geograph.org.uk_-_3291238.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit: Stephen Craven · CC BY-SA 2.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Piers_of_the_old_Blackfriars_railway_bridge_-_geograph.org.uk_-_3291238.jpg
+    query: railway bridge pier
