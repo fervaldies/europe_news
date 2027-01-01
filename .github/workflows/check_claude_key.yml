@@ -1,0 +1,32 @@
+name: Check the Claude Code key
+
+# By hand only. One short question to Claude Code (Pro plan); shows only "works" or "doesn't work". No news, no posts.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    environment: { name: claude, deployment: false }
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ask one question
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import sys, time
+          import claude_pro
+          t = time.time()
+          try:
+              ok = claude_pro.on() and "391" in claude_pro.ask("What is 17 x 23? Reply with the number only.")
+              why = "" if ok else " (no key, or a wrong answer)"
+          except Exception as e:
+              ok, why = False, f" ({type(e).__name__})"
+          print("Claude Code key:", "works" if ok else "doesn't work" + why, f"- {time.time() - t:.0f} s")
+          sys.exit(0 if ok else 1)
+          PY
