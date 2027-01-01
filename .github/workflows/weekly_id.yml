@@ -256,7 +256,7 @@ jobs:
           curl -s -X POST "https://api.telegram.org/bot${BOT}/sendDocument" \
             -F chat_id="${CHAT}" \
             -F document=@"${OUT_FINAL}" \
-            -F caption="${TEST:+🧪 TEST, not posted · }🇪🇺 Weekly Europe News ID ✅"
+            -F caption="${TEST:+🧪 TEST, not posted · }🇪🇺 Weekly Europe News ID ✅" > /dev/null
           curl -s -X POST "https://api.telegram.org/bot${BOT}/sendMessage" \
             -d chat_id="${CHAT}" \
-            --data-urlencode text="${OUT_CAP_TEXT}"
+            --data-urlencode text="${OUT_CAP_TEXT}" > /dev/null
