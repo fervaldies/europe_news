@@ -8,6 +8,7 @@ on:
 jobs:
   fetch-news:
     runs-on: ubuntu-latest
+    environment: { name: claude, deployment: false }
     steps:
       - uses: actions/checkout@v4
 
@@ -38,7 +39,8 @@ jobs:
         env:
           GNEWS_API_KEY: ${{ secrets.GNEWS_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}      # reserve after Gemini: Claude Code on the Pro plan
+          ANTHROPIC_API_KEY: ${{ !secrets.CLAUDE_CODE_OAUTH_TOKEN && secrets.ANTHROPIC_API_KEY || '' }}      # paid: only while the line above is empty
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}   # message when a chart fails the number check
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python fetch_news.py "${{ steps.day.outputs.DAY_NAME }}"

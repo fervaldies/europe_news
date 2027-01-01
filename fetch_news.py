@@ -99,7 +99,10 @@ def gemini_call(messages, max_tokens=600):
 
 
 def claude_call(messages, max_tokens=600):
-    """Fallback: call Claude Haiku via the Anthropic API."""
+    """Fallback: Claude Code on the Pro plan (claude_pro.py). The paid API only where its key isn't there yet."""
+    import claude_pro
+    if claude_pro.on():
+        return claude_pro.ask("\n\n".join(m["content"] for m in messages))
     if not ANTHROPIC_API_KEY:
         raise ValueError("ANTHROPIC_API_KEY is not set")
 
@@ -126,12 +129,12 @@ def claude_call(messages, max_tokens=600):
 
 
 def github_models_call(messages, max_tokens=600):
-    """Try Gemini first (free); fall back to Claude Haiku if Gemini is down.
+    """Try Gemini first (free); fall back to Claude if Gemini is down.
     Keeps the same function name/interface so callers don't need to change."""
     try:
         return gemini_call(messages, max_tokens)
     except Exception as e:
-        print(f"  ⚠️ Gemini unavailable after retries ({e}) — falling back to Claude Haiku...")
+        print(f"  ⚠️ Gemini unavailable after retries ({e}) — falling back to Claude...")
         return claude_call(messages, max_tokens)
 
 
