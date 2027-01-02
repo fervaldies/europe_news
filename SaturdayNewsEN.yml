@@ -1,88 +1,129 @@
-date: 2026-12-26
+date: 2027-01-02
 day: Saturday
 news:
-- title: Von der Leyen calls Finland airspace violation unacceptable as the EU unveils a new security plan
-  source: Pagenews.gr
-  url: https://www.pagenews.gr/2026/12/25/english-edition/von-der-leyen-finland-airspace-violation-completely-unacceptable-eu-unveils-new-security-agenda/
+- title: Britain is now the first in Europe to ban tobacco sales for the next generation
+  source: The Daily Star
+  url: https://www.thedailystar.net/news/world/europe/news/britain-becomes-first-europe-enforce-generational-tobacco-sales-ban-4375326
   good: false
   trending: false
-  why: European airspace breaches threaten regional security and civilian safety.
-  cat: POLITICS
-  visual:
-    type: map
-    country: Finland
-    place: Finland
-    lat: 64.9682
-    lon: 25.7538
-    span: 25
-  photo:
-    url: https://live.staticflickr.com/91/276981732_8f92d11187_b.jpg
-    credit: eschipul · CC BY-SA 2.0 · Flickr
-    page: https://www.flickr.com/photos/16638697@N00/276981732
-    query: fighter jet
-- title: China makes a $322 million move to control strategic minerals in Namibia as Europe watches
-  source: EUROPE SAYS
-  url: https://www.europesays.com/3467738/
-  good: false
-  trending: false
-  why: Global control over critical minerals directly impacts consumer tech prices.
-  cat: BUSINESS
-  visual:
-    type: map
-    country: Namibia
-    place: Namibia
-    lat: -22.9576
-    lon: 18.4904
-    span: 25
-  photo:
-    url: https://upload.wikimedia.org/wikipedia/commons/f/ff/Belaz_haul_truck_and_a_Hitachi_mining_excavator.jpg
-    credit: Sandrerro; Original uploader was Sandrerro at ru.w · CC BY-SA 3.0 · Wikimedia
-    page: https://commons.wikimedia.org/w/index.php?curid=19251314
-    query: mining excavator
-- title: Trump’s new farm law sparks European worries over protected food names
-  source: Euronews
-  url: https://www.euronews.com/2026/12/25/trumps-new-farm-law-sparks-concern-europe-protected-food-names
-  good: false
-  trending: false
-  why: New trade rules may raise food prices and alter grocery availability.
-  cat: BUSINESS
-  visual:
-    type: map
-    country: United States of America
-    place: United States
-    lat: 37.0902
-    lon: -95.7129
-    span: 25
-  photo:
-    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Farm_workers_with_tractor_in_Namibia.jpg/1280px-Farm_workers_with_tractor_in_Namibia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
-    credit: Tim Brunauer on behalf of Deutsche Gesellschaft fü · CC BY-SA 4.0 · Wikimedia Commons
-    page: https://commons.wikimedia.org/wiki/File:Farm_workers_with_tractor_in_Namibia.jpg
-    query: farm tractor
-- title: The EU’s bland new banknotes show a lack of strength
-  source: The Spectator
-  url: https://spectator.com/article/the-eus-bland-new-banknotes-betray-its-weakness/
-  good: false
-  trending: false
-  why: ''
-  cat: SOCIETY
-  visual:
-    type: icon
-  photo:
-    url: https://live.staticflickr.com/4158/34442709025_ec1092de6c_b.jpg
-    credit: driver Photographer · CC BY-SA 2.0 · Flickr
-    page: https://www.flickr.com/photos/72334647@N03/34442709025
-    query: euro banknotes
-- title: Britain makes airport security easier while Europe makes it harder
-  source: The Telegraph
-  url: https://www.telegraph.co.uk/travel/news/britain-offers-best-arrival-foreign-visitors/
-  good: false
-  trending: false
-  why: ''
-  cat: TRANSPORT
+  why: It permanently changes tobacco access for future generations.
+  cat: HEALTH
   visual:
     type: map
     country: United Kingdom
-    place: Britain
-    lat: 55.3781
-    lon: -3.436
+    place: London
+    lat: 51.5074
+    lon: -0.1278
+    span: 12
+  photo:
+    url: https://live.staticflickr.com/2489/4029540911_7119a85094_b.jpg
+    credit: julio.garciah · CC BY 2.0 · Flickr
+    page: https://www.flickr.com/photos/26010466@N07/4029540911
+    query: cigarette pack warning
+  chart:
+    type: chart
+    chart: bars
+    unit: £
+    prefix: £
+    decimals: 0
+    source: The Daily Star
+    hedge: false
+    title_en: Enforcement Fines for Convenience Stores
+    labels_en:
+    - On-the-spot fine
+    - Prosecuted fine
+    values:
+    - 200
+    - 2500
+  chart_check:
+    result: ok
+    template: bars
+- title: Greece becomes the first EU nation to ban social media for children under 15
+  source: Free Press Journal
+  url: https://www.freepressjournal.in/tech/greece-becomes-first-eu-country-to-enforce-social-media-ban-for-children-under-15-as-europe-pushes-for-online-safety
+  good: false
+  trending: false
+  why: It restricts social media access for children nationwide.
+  cat: SOCIETY
+  visual:
+    type: map
+    country: Greece
+    place: Athens
+    lat: 37.9838
+    lon: 23.7275
+    span: 12
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Smartphone_display_screen.jpg/1280px-Smartphone_display_screen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Skitterphoto · CC0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Smartphone_display_screen.jpg
+    query: smartphone screen display
+  chart_check:
+    result: 'not used: bars need 2–8 values (got 0)'
+- title: Russia and Ukraine trade blame over thousands of drone attacks violating the New Year ceasefire
+  source: Times Now
+  url: https://www.timesnownews.com/world/europe/4681-drone-attacks-russia-ukraine-trade-blame-over-new-year-ceasefire-violations-article-156748269
+  good: false
+  trending: false
+  why: ''
+  cat: CONFLICT
+  visual:
+    type: map
+    country: Ukraine
+    place: Kyiv
+    lat: 50.4501
+    lon: 30.5234
     span: 25
+    country2: Russia
+    place2: Moscow
+    lat2: 55.7558
+    lon2: 37.6173
+  photo:
+    url: https://upload.wikimedia.org/wikipedia/commons/a/a3/F7F-2D_Tigercat_of_VU-6_in_flight_with_KD2R_drone_in_1953.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled
+    credit: USN · Public domain · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:F7F-2D_Tigercat_of_VU-6_in_flight_with_KD2R_drone_in_1953.jpg
+    query: military drone flight
+  chart:
+    type: chart
+    chart: scale
+    unit: ''
+    prefix: ''
+    decimals: 0
+    source: Times Now
+    hedge: false
+    title_en: New Year Ceasefire Violations Reported
+    items:
+    - label_en: Ukraine's General Staff
+      value: 4681
+    - label_en: Russia's Defence Ministry
+      value: 4007
+  chart_check:
+    result: ok
+    template: scale
+- title: Storm Éric hits France and threatens holiday travel plans
+  source: CP24 Toronto
+  url: https://www.cp24.com/news/world/2027/01/01/storm-eric-slams-france-snarling-holiday-travel-with-wind-rain-and-snow/
+  good: false
+  trending: true
+  why: ''
+  cat: WEATHER
+  visual:
+    type: map
+    country: France
+    place: Paris
+    lat: 48.8566
+    lon: 2.3522
+    span: 12
+  photo:
+    url: https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Mammatus_Clouds_and_Lightning_ahead_of_a_Severe_Storm.jpg/1280px-Mammatus_Clouds_and_Lightning_ahead_of_a_Severe_Storm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+    credit: Jim Vajda · CC BY 2.0 · Wikimedia Commons
+    page: https://commons.wikimedia.org/wiki/File:Mammatus_Clouds_and_Lightning_ahead_of_a_Severe_Storm.jpg
+    query: severe storm clouds
+- title: Macron bids farewell after a decade in office
+  source: The Manila Times
+  url: https://www.manilatimes.net/2027/01/02/world/americas-emea/macron-bids-farewell-after-10-years-in-office/2499840
+  good: false
+  trending: false
+  why: ''
+  cat: POLITICS
+  visual:
+    type: icon
