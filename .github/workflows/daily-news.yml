@@ -52,4 +52,5 @@ jobs:
           git config --local user.name "GitHub Action"
           git add "*NewsEN.yml" "*NewsES.yml" "*NewsPT.yml" "*NewsID.yml"
           git diff --staged --quiet || git commit -m "Europe news update: ${{ steps.day.outputs.DAY_NAME }}"
-          git push
+          # another job may have saved something in the meantime: take it in and try again
+          for n in 1 2 3 4 5; do git push && exit 0; sleep $((n * 3)); git pull -q --rebase --autostash || true; done; exit 1
